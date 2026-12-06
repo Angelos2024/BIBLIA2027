@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Génesis 1–28 · visor (solo lectura)</title>
+<title>Génesis 1–29 · visor (solo lectura)</title>
 <style>
 :root {
   --morph-lang-size: 1.08rem;
@@ -225,7 +225,7 @@ select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-ra
 </head>
 <body>
 <div class="top">
-  <b>Génesis 1–28</b><span class="badge-ro">solo lectura</span>
+  <b>Génesis 1–29</b><span class="badge-ro">solo lectura</span>
   <label>Cap. <select id="ch"></select></label>
   <label>v. <select id="vs"></select></label>
   <div class="nav-verse">
@@ -243,7 +243,7 @@ select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-ra
 </div>
 <div id="leyenda" role="tooltip" hidden></div>
 <script>
-const DATA_URL = 'genesis_1_28.json';
+const DATA_URL = 'genesis_1_29.json';
 const card = document.getElementById('card');
 const chSel = document.getElementById('ch');
 const vsSel = document.getElementById('vs');
@@ -263,7 +263,7 @@ const LEYENDA = {
 };
 const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
 let data = null;
-/** Instantánea de solo lectura (Génesis 1–28). Sin sync de editor. */
+/** Instantánea de solo lectura (Génesis 1–29). Sin sync de editor. */
 let payloadStamp = '';
 
 function stampPayload(json) {
