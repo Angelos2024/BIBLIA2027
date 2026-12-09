@@ -79,6 +79,7 @@ select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-ra
 }
 .es { font-size: calc(var(--morph-lang-size) * .78); margin-top: 3px; min-height: 1.15em; direction: ltr; unicode-bidi: isolate; }
 .es-sp { color: var(--sp); font-weight: 700; }
+.sp.vacia { color: #9a9a9a; font-weight: 400; }
 .hide-sp .es-sp { display: none; }
 .gr {
   font-family: "SBL Greek","GFS Didot","Times New Roman",serif;
@@ -205,6 +206,93 @@ select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-ra
 @media (max-width: 640px) {
   .consulta-fuentes { display: none; }
 }
+/* ---- aparato critico de Florentin-Tal (anadido) ----------------------
+   La palabra solo se ilumina al pasar por encima: el diseno no cambia. */
+.tiene-ap { cursor: pointer; border-radius: 4px; transition: background .12s; }
+.tiene-ap:hover { background: rgba(180,35,24,.10); }
+/* Marca permanente: el mismo punteado de .personal [data-caso]. Sin ella no
+   hay modo de ver que palabras abren el aparato. Para quitarla, borra las
+   tres reglas siguientes. */
+.tiene-ap .sp, .tiene-ap .sp-add-he {
+  border-bottom: 1px dotted rgba(180,35,24,.55); padding-bottom: 1px;
+}
+.hide-sp .tiene-ap .he { border-bottom: 1px dotted rgba(180,35,24,.32); }
+.tiene-ap.col.add .marker, .tiene-ap.col.spadd .marker {
+  border-bottom: 1px dotted rgba(180,35,24,.45);
+}
+.tiene-ap:focus-visible { outline: 2px solid rgba(180,35,24,.45); outline-offset: 1px; }
+.col.ap-abierta { background: #fff6f3; }
+#panel {
+  position: fixed; top: 0; right: 0; bottom: 0; z-index: 60;
+  width: min(25rem, 92vw); display: flex; flex-direction: column;
+  background: #fffaf4; border-left: 1px solid var(--bd);
+  box-shadow: -14px 0 34px rgba(44,29,31,.16);
+  transform: translateX(101%); transition: transform .18s ease-out;
+}
+#panel.abierto { transform: none; }
+/* El panel EMPUJA el contenido en vez de taparlo: la tira va en RTL, asi
+   que un panel flotante esconde justo el principio del verso. */
+body { transition: padding-right .18s ease-out; }
+body.con-panel { padding-right: min(25rem, 92vw); }
+@media (max-width: 760px) { body.con-panel { padding-right: 0; } }
+#panel .p-top {
+  display: flex; align-items: center; gap: 10px;
+  padding: .7rem .9rem .6rem; border-bottom: 1px solid var(--bd);
+  background: #fff;
+}
+#panel .p-ref { font-weight: 700; font-size: .95rem; }
+#panel .p-cerrar {
+  margin-left: auto; font: inherit; font-size: 1.1rem; line-height: 1;
+  padding: 2px 9px 4px; cursor: pointer;
+  border: 1px solid var(--bd); border-radius: 6px; background: #fff; color: var(--muted);
+}
+#panel .p-cerrar:hover { background: #fff4ea; color: var(--text); }
+#panel .p-cuerpo { overflow: auto; padding: .85rem .95rem 1rem; }
+#panel .p-pal {
+  font-family: "SBL Hebrew","Ezra SIL","Times New Roman",serif;
+  font-size: 1.9rem; direction: rtl; color: var(--sp); line-height: 1.25;
+}
+#panel .p-lee { font-size: .95rem; color: var(--text); margin-top: 2px; }
+#panel .p-lee b { color: var(--sp); font-weight: 700; }
+#panel .p-aviso { font-size: .74rem; color: var(--muted); margin-top: 3px; line-height: 1.35; }
+#panel .p-bloque { margin-top: .95rem; padding-top: .7rem; border-top: 1px solid rgba(75,39,67,.12); }
+#panel .p-rot {
+  font-size: .68rem; font-weight: 700; letter-spacing: .09em;
+  text-transform: uppercase; color: var(--muted); margin-bottom: 4px;
+}
+#panel .p-he {
+  font-family: "SBL Hebrew","Ezra SIL","Times New Roman",serif;
+  font-size: 1.3rem; direction: rtl; color: #24181a;
+}
+#panel .p-morph { font-size: .74rem; color: #9a6b3a; font-weight: 600; letter-spacing: .02em; }
+#panel .p-gr { font-family: "SBL Greek","GFS Didot","Times New Roman",serif; color: var(--gr); font-size: 1rem; }
+#panel .p-es { font-size: .95rem; }
+#panel .p-es-sp { color: var(--sp); font-weight: 700; }
+#panel .p-caso {
+  display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .05em;
+  text-transform: uppercase; color: var(--sp);
+  border: 1px solid rgba(180,35,24,.4); border-radius: 999px; padding: 1px 8px;
+}
+#panel .p-leyenda { font-size: .88rem; line-height: 1.45; margin-top: 5px; }
+#panel .p-crit { font-size: .9rem; line-height: 1.5; }
+#panel .p-crit + .p-crit { margin-top: .5rem; padding-top: .5rem; border-top: 1px dotted rgba(75,39,67,.18); }
+#panel .p-orig {
+  font-size: .76rem; color: var(--muted); margin-top: 3px;
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace; line-height: 1.4;
+}
+#panel .p-en { font-size: .9rem; line-height: 1.5; direction: ltr; }
+#panel .p-sin { font-size: .88rem; color: var(--muted); font-style: italic; }
+#panel .p-cred {
+  padding: .6rem .95rem .7rem; border-top: 1px solid var(--bd);
+  font-size: .7rem; line-height: 1.4; color: var(--muted); background: #fff;
+}
+#panel .p-cred a { color: var(--primary); }
+.creditos {
+  max-width: 1180px; margin: 0 auto; padding: 0 18px 16px;
+  font-size: .7rem; line-height: 1.45; color: var(--muted);
+}
+.creditos a { color: var(--primary); }
+@media (max-width: 640px) { #panel { width: 100vw; } }
 #leyenda {
   position: fixed; z-index: 40; display: none;
   max-width: 16rem; padding: .55rem .7rem;
@@ -240,6 +328,30 @@ select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-ra
 </div>
 <div class="wrap">
   <div class="card" id="card"></div>
+</div>
+<aside id="panel" hidden aria-label="Aparato crítico">
+  <div class="p-top">
+    <span class="p-ref" id="p-ref"></span>
+    <button type="button" class="p-cerrar" id="p-cerrar" title="Cerrar (Esc)" aria-label="Cerrar">×</button>
+  </div>
+  <div class="p-cuerpo" id="p-cuerpo"></div>
+  <div class="p-cred">
+    Aparato y traducción inglesa: Moshe Florentin &amp; Abraham Tal,
+    <i>The Samaritan Pentateuch: An English Translation with a Parallel
+    Annotated Hebrew Text</i>, Open Book Publishers, 2024.
+    CC BY-NC 4.0 · <a href="https://doi.org/10.11647/OBP.0415.01"
+    target="_blank" rel="noopener">doi.org/10.11647/OBP.0415.01</a>
+  </div>
+</aside>
+<div class="creditos">
+  Texto samaritano, aparato crítico y traducción inglesa tomados de
+  Moshe Florentin &amp; Abraham Tal, <i>The Samaritan Pentateuch: An English
+  Translation with a Parallel Annotated Hebrew Text</i>, Open Book Publishers,
+  2024, bajo licencia CC BY-NC 4.0
+  (<a href="https://doi.org/10.11647/OBP.0415.01" target="_blank"
+  rel="noopener">doi.org/10.11647/OBP.0415.01</a>).
+  El texto masorético, la morfología, la LXX y la traducción al español
+  son trabajo propio.
 </div>
 <div id="leyenda" role="tooltip" hidden></div>
 <script>
@@ -543,6 +655,296 @@ function marca(caso, inner, palabra, nota) {
   return `<span data-caso="${caso}"${extra} tabindex="0">${inner}</span>`;
 }
 
+const AP_URL = 'aparato_sp.json';
+let AP = null;
+
+/** Consonantes puras, para que la clave cuadre con la del archivo lateral:
+ *  se quitan diacriticos y se normalizan las finales. */
+function consSp(s) {
+  return String(s || '')
+    .replace(/[\u0591-\u05C7\u05BE\u05C0\u05F3\u05F4]/g, '')
+    .replace(/[\u05da\u05dd\u05df\u05e3\u05e5]/g, c => FIN[c] || c)
+    .replace(/[^\u05d0-\u05ea]/g, '');
+}
+
+/** Clave de palabra por token: run de 'pre' + su 'he'; 'spadd' va solo.
+ *  Asi el prefijo y el lexema abren la misma entrada del aparato. */
+const _clavesCache = new WeakMap();
+function palabrasDe(tokens) {
+  let m = _clavesCache.get(tokens);
+  if (m) return m;
+  const claves = new Array(tokens.length).fill('');
+  const grupo = new Array(tokens.length).fill(null);
+  const cerrar = idxs => {
+    let k = '';
+    idxs.forEach(i => { k += consSp(tokens[i].sp || ''); });
+    const g = idxs.slice();
+    idxs.forEach(i => { claves[i] = k; grupo[i] = g; });
+  };
+  let buf = [];
+  for (let i = 0; i < tokens.length; i++) {
+    const k = tokens[i].k;
+    // Un 'add' de la LXX cuenta como palabra cuando lleva el samaritano
+    // montado encima: el plus lo comparten la LXX y el samaritano
+    // (Gn 4:8 נלכה sobre διέλθωμεν). Son 38 en Génesis.
+    if (k === 'add' && !String(tokens[i].sp || '').trim()) continue;
+    if (k === 'spadd' || k === 'add') { if (buf.length) { cerrar(buf); buf = []; } cerrar([i]); continue; }
+    if (k === 'pre') { buf.push(i); continue; }
+    buf.push(i); cerrar(buf); buf = [];
+  }
+  if (buf.length) cerrar(buf);
+  m = { claves: claves, grupo: grupo };
+  _clavesCache.set(tokens, m);
+  return m;
+}
+function clavesPalabra(tokens) { return palabrasDe(tokens).claves; }
+
+/** Cuantas palabras distintas de este verso abren el aparato. Sirve para
+ *  saber de un vistazo si el verso trae algo, sin ir probando. */
+function conAparato(tokens) {
+  if (!AP) return '';
+  const P = palabrasDe(tokens || []);
+  // Se cuentan APARICIONES, no palabras distintas: si זריע sale dos veces
+  // el lector ve dos subrayadas y el numero debe cuadrar con lo que ve.
+  const grupos = new Set();
+  let n = 0;
+  (tokens || []).forEach((t, i) => {
+    const g = P.grupo[i];
+    if (!g || grupos.has(g)) return;
+    grupos.add(g);
+    if (P.claves[i] && infoAp(P.claves[i])) n += 1;
+  });
+  const b = bloqueAp(ch, vs);
+  const extra = ((b && b.mas) || []).length;
+  let out = n ? ` \u00b7 ${n} con aparato` : '';
+  if (extra) {
+    out += ` <span class="p-chip" id="p-chip-verso" role="button" tabindex="0"`
+         + ` title="Aparato de este verso que no va sobre una palabra">`
+         + `+${extra} del verso</span>`;
+  }
+  return out;
+}
+
+/** Indices del grupo de palabra al que pertenece este token. */
+function idxTok(t, tokens) {
+  const i = tokens.indexOf(t);
+  if (i < 0) return [];
+  const g = palabrasDe(tokens).grupo[i];
+  return g || [i];
+}
+
+function bloqueAp(chapter, verse) {
+  if (!AP || !AP.versos) return null;
+  const c = AP.versos[String(chapter)];
+  return (c && c[String(verse)]) || null;
+}
+
+/** Que sabemos de esta palabra: aparato, divergencia, o nada. */
+function infoAp(palabra, chapter, verse) {
+  if (!palabra) return null;
+  const b = bloqueAp(chapter === undefined ? ch : chapter,
+                     verse === undefined ? vs : verse);
+  if (!b) return null;
+  const ap = (b.ap && b.ap[palabra]) || null;
+  const dif = (b.dif && b.dif[palabra]) || null;
+  if (!ap && !dif) return null;
+  return { ap: ap, dif: dif, en: b.en || '' };
+}
+
+async function cargarAparato() {
+  try {
+    const res = await fetch(AP_URL, { cache: 'no-store' });
+    if (!res.ok) return;
+    AP = await res.json();
+  } catch (_) { AP = null; }
+}
+
+const panel = document.getElementById('panel');
+let apAbierta = null;
+
+function cerrarPanel() {
+  if (!panel) return;
+  panel.classList.remove('abierto');
+  document.body.classList.remove('con-panel');
+  panel.hidden = true;
+  if (apAbierta) { apAbierta.classList.remove('ap-abierta'); apAbierta = null; }
+}
+
+/** El aparato de este verso que no cruza con ninguna palabra concreta.
+ *  Va igual: el aparato tiene que salir completo. */
+function masDelVerso() {
+  const b = bloqueAp(ch, vs);
+  const m = (b && b.mas) || [];
+  if (!m.length) return '';
+  let h = '<div class="p-bloque"><div class="p-rot">M\u00e1s del aparato en '
+        + 'este verso</div><div class="p-verso">';
+  m.forEach(e => {
+    h += '<div class="p-crit">';
+    if (e.lema) h += `<span class="p-lema" dir="rtl">${esc(e.lema)}</span>`;
+    if (e.lectura) h += `<b>${esc(e.lectura)}</b> `;
+    h += e.critica ? esc(e.critica)
+       : (e.sinTexto ? '<span class="p-sin">La edici\u00f3n marca esta palabra en el aparato, pero el comentario no se pudo extraer del documento.</span>'
+                     : '<span class="p-sin">sin comentario</span>');
+    if (e.orig && e.orig !== e.critica) {
+      h += `<div class="p-orig" dir="ltr">tal cual: ${esc(e.orig)}</div>`;
+    }
+    h += '</div>';
+  });
+  return h + '</div></div>';
+}
+
+/** Abre el panel con lo del verso, sin palabra concreta. */
+function abrirPanelVerso() {
+  if (!panel) return;
+  const b = bloqueAp(ch, vs);
+  if (!b) return;
+  let h = masDelVerso();
+  if (b.en) {
+    h += '<div class="p-bloque"><div class="p-rot">Traducci\u00f3n inglesa del '
+       + `verso</div><div class="p-en" lang="en">${esc(b.en)}</div></div>`;
+  }
+  if (!h) return;
+  document.getElementById('p-ref').textContent = `G\u00e9nesis ${ch}:${vs}`;
+  document.getElementById('p-cuerpo').innerHTML = h;
+  document.getElementById('p-cuerpo').scrollTop = 0;
+  if (apAbierta) { apAbierta.classList.remove('ap-abierta'); apAbierta = null; }
+  panel.hidden = false;
+  document.body.classList.add('con-panel');
+  requestAnimationFrame(() => panel.classList.add('abierto'));
+}
+
+function abrirPanel(palabra, col, tokIdx) {
+  if (!panel || !palabra) return;
+  const v = data.chapters[String(ch)][String(vs)];
+  if (!v) return;
+  const tokens = v.tokens || [];
+  const P = palabrasDe(tokens);
+  // La palabra puede repetirse en el verso (Gn 1:29 lleva dos veces la misma):
+  // se abre LA OCURRENCIA PULSADA, no la union de todas.
+  let idxs = null;
+  const ti = Number(tokIdx);
+  if (Number.isInteger(ti) && ti >= 0 && ti < tokens.length && P.grupo[ti]) {
+    idxs = P.grupo[ti];
+  } else {
+    P.claves.forEach((k, i) => {
+      if (!idxs && k === palabra && P.grupo[i]) idxs = P.grupo[i];
+    });
+  }
+  if (!idxs) return;
+  const info = infoAp(palabra);
+  const t = tokens[idxs[0]] || {};
+  const caso = casoDe(t, tokens);
+  const lect = (info && info.ap || []).map(e => e.lectura).filter(Boolean)[0] || '';
+  const he = idxs.map(i => tokens[i].he || '').filter(Boolean).join(' ');
+  const morph = idxs.map(i => tokens[i].morph || '').filter(Boolean).join(' + ');
+  const esMt = idxs.map(i => tokens[i].es || '').filter(Boolean).join(' ');
+  const esSp = idxs.map(i => tokens[i].esSp || '').filter(Boolean).join(' ');
+  const gr = idxs.map(i => tokens[i].gr || '').filter(Boolean)
+                 .filter(x => x !== '----' && x !== '—').join(' ');
+  const spSurf = idxs.map(i => tokens[i].sp || '').join('') || '·';
+  // El masorético para la confrontación sale del propio token; `dif` solo
+  // lo trae cuando la palabra no tiene entrada de aparato.
+  const mtTok = idxs.map(i => consSp(tokens[i].cons || '')).join('');
+  const spCons = idxs.map(i => consSp(tokens[i].sp || '')).join('');
+  const mtCons = (info && info.dif && info.dif.mt)
+              || (mtTok && mtTok !== spCons ? mtTok : '');
+  let h = '';
+  h += `<div class="p-pal" dir="rtl">${esc(spSurf)}</div>`;
+  if (lect) {
+    h += `<div class="p-lee">Se lee <b>${esc(lect)}</b></div>`;
+    h += '<div class="p-aviso">Transcripci\u00f3n de la tradici\u00f3n oral samaritana '
+       + 'seg\u00fan el aparato. El samaritano no vocaliza como el masor\u00e9tico: '
+       + 'no se le pone niqqud.</div>';
+  }
+  if (caso || mtCons) {
+    h += '<div class="p-bloque"><div class="p-rot">Diferencia</div>';
+    if (caso) h += `<span class="p-caso">${esc(caso)}</span>`;
+    if (caso && LEYENDA[caso]) h += `<div class="p-leyenda">${esc(LEYENDA[caso])}</div>`;
+    if (!caso && mtCons) {
+      h += '<span class="p-caso">sin marcar</span>'
+         + '<div class="p-leyenda">Difiere del masor\u00e9tico, pero la edici\u00f3n '
+         + 'no lo imprimi\u00f3 en rojo.</div>';
+    }
+    // Cara a cara: que dice uno y que dice el otro, con su espanol.
+    // Cuando difieren en sentido Y palabra hace falta verlo junto.
+    const mtPal = he || mtCons;
+    const spPal = (spSurf && spSurf !== '\u00b7') ? spSurf : '';
+    if (mtPal || spPal) {
+      h += '<table class="p-frente">';
+      if (mtPal) {
+        h += '<tr><td class="p-lado">masor\u00e9tico</td>'
+           + `<td class="p-pal2" dir="rtl">${esc(mtPal)}</td>`
+           + `<td class="p-glosa">${esMt ? '\u00ab' + esc(esMt) + '\u00bb' : ''}</td></tr>`;
+      }
+      h += '<tr class="sp"><td class="p-lado">samaritano</td>'
+         + `<td class="p-pal2" dir="rtl">${spPal ? esc(spPal) : '\u2014'}</td>`
+         + `<td class="p-glosa">${esSp ? '\u00ab' + esc(esSp) + '\u00bb'
+              : (spPal ? '' : 'no trae esta palabra')}</td></tr>`;
+      if (lect) {
+        h += '<tr class="sp"><td class="p-lado">se lee</td>'
+           + `<td class="p-pal2" dir="ltr" style="text-align:left">${esc(lect)}</td>`
+           + '<td></td></tr>';
+      }
+      h += '</table>';
+    }
+    h += '</div>';
+  }
+  // Tus notas (spNota): 532 escritas y el panel no las ense\u00f1aba.
+  const nota = idxs.map(i => String(tokens[i].spNota || '').trim())
+                   .filter(Boolean)
+                   .filter((x, k, a) => a.indexOf(x) === k).join(' ');
+  if (nota) {
+    h += '<div class="p-bloque"><div class="p-rot">Nota</div>'
+       + `<div class="p-leyenda">${esc(nota)}</div></div>`;
+  }
+  if (info && info.ap && info.ap.length) {
+    h += '<div class="p-bloque"><div class="p-rot">Aparato cr\u00edtico</div>';
+    info.ap.forEach(e => {
+      h += '<div class="p-crit">';
+      h += e.critica ? esc(e.critica)
+         : (e.sinTexto ? '<span class="p-sin">La edici\u00f3n marca esta palabra en el aparato, pero el comentario no se pudo extraer del documento.</span>'
+                       : '<span class="p-sin">sin comentario</span>');
+      if (e.orig && e.orig !== e.critica) {
+        h += `<div class="p-orig" dir="ltr">tal cual: ${esc(e.orig)}</div>`;
+      }
+      h += '</div>';
+    });
+    h += '</div>';
+  }
+  if (he) {
+    h += '<div class="p-bloque"><div class="p-rot">Masor\u00e9tico</div>'
+       + `<div class="p-he" dir="rtl">${esc(he)}</div>`
+       + `<div class="p-morph">${esc(morph || '\u2014')}</div></div>`;
+  }
+  if (esMt || esSp) {
+    h += '<div class="p-bloque"><div class="p-rot">Espa\u00f1ol</div>';
+    if (esMt) h += `<div class="p-es">${esc(esMt)}</div>`;
+    // si la glosa samaritana repite la masoretica no se pinta dos veces
+    if (esSp && !mismaGlosa(esMt, esSp)) {
+      h += `<div class="p-es p-es-sp">${esc(esSp)}</div>`;
+    }
+    h += '</div>';
+  }
+  if (gr) {
+    h += '<div class="p-bloque"><div class="p-rot">LXX</div>'
+       + `<div class="p-gr" dir="ltr" lang="el">${esc(gr)}</div></div>`;
+  }
+  h += masDelVerso();
+  if (info && info.en) {
+    h += '<div class="p-bloque"><div class="p-rot">Traducci\u00f3n inglesa del verso</div>'
+       + `<div class="p-en" lang="en">${esc(info.en)}</div></div>`;
+  }
+  document.getElementById('p-ref').textContent = `G\u00e9nesis ${ch}:${vs}`;
+  document.getElementById('p-cuerpo').innerHTML = h;
+  document.getElementById('p-cuerpo').scrollTop = 0;
+  if (apAbierta) apAbierta.classList.remove('ap-abierta');
+  apAbierta = col || null;
+  if (apAbierta) apAbierta.classList.add('ap-abierta');
+  panel.hidden = false;
+  document.body.classList.add('con-panel');
+  requestAnimationFrame(() => panel.classList.add('abierto'));
+}
+
 function tokenHtml(t, tokens) {
   const caso = casoDe(t, tokens);
   const isPlus = !!(t.esSp || t.spRed);
@@ -564,22 +966,39 @@ function tokenHtml(t, tokens) {
     sp = '';
   } else if (isPlus && t.sp) {
     sp = `<div class="sp-add"><div class="sp-add-he">${marca(caso, esc(t.sp), palabra, nota)}</div></div>`;
-  } else if (isPlus && t.spOmit) {
-    sp = `<div class="sp-add"><div class="sp-add-he">${marca(caso, '·', '', nota)}</div></div>`;
+  } else if (t.spOmit) {
+    // El samaritano NO trae esta palabra: sale vacia con raya. Sin depender de
+    // spRed, para que una omision nunca caiga en el "=" de "igual al masoretico".
+    sp = `<div class="sp-add"><div class="sp-add-he">${marca(caso, '—', '', nota)}</div></div>`;
   } else if (t.spUnida) {
     sp = '<div class="sp-add sp-unida"></div>';
   } else if (t.k === 'he' || t.k === 'pre') {
+    // Cuando el samaritano concuerda, el motor SI rellena sp con la palabra:
+    // asi que un sp vacio no significa "igual al masoretico", significa que
+    // ahi el samaritano no trae nada. Antes ponia "=" y afirmaba lo contrario.
     sp = t.sp
       ? `<div class="sp">${esc(t.sp)}</div>`
-      : '<div class="sp eq">＝</div>';
+      : '<div class="sp vacia" title="El samaritano no trae nada aquí">—</div>';
   }
   const glosas = difiere ? `${esMt}${esSp}` : `${esSp}${esMt}`;
+  // Aparato critico: la palabra se vuelve clickeable. No cambia de aspecto
+  // hasta que se pasa por encima.
+  const _i = tokens.indexOf(t);
+  const _pal = _i >= 0 ? clavesPalabra(tokens)[_i] : '';
+  // Clickeable tambien si el token lleva una nota tuya: la nota es
+  // informacion y no debe quedarse sin ficha.
+  const _nota = idxTok(t, tokens).some(j => String(tokens[j].spNota || '').trim());
+  const _ap = infoAp(_pal) || (_nota ? { ap: null, dif: null, en: '' } : null);
   const cls = (t.k === 'add' ? 'col add' : t.k === 'spadd' ? 'col spadd' : 'col')
             + (isPlus && !glosaRepetida ? ' has-sp-plus' : '')
             + (difiere ? ' caso-difiere' : '')
             + (caso === 'omite' || caso === 'sinart' ? ' caso-omite' : '')
-            + (caso === 'orden' ? ' caso-orden' : '');
-  return `<div class="${cls}">${marker}${glosas}${gr}${sp}</div>`;
+            + (caso === 'orden' ? ' caso-orden' : '')
+            + (_ap ? ' tiene-ap' : '');
+  const _attr = _ap ? ` data-ap="${escAttr(_pal)}" data-tok="${_i}"`
+                      + ` tabindex="0" role="button"`
+                      + ` title="Aparato crítico de Florentin-Tal"` : '';
+  return `<div class="${cls}"${_attr}>${marker}${glosas}${gr}${sp}</div>`;
 }
 
 const tip = document.getElementById('leyenda');
@@ -671,7 +1090,7 @@ function render() {
     <div class="head">
       <div>
         <div class="ref">Génesis ${ch}:${vs}</div>
-        <div class="meta">${nAdd ? nAdd + ' ADD LXX · ' : ''}${v.tokens.length} unidades</div>
+        <div class="meta">${nAdd ? nAdd + ' ADD LXX · ' : ''}${v.tokens.length} unidades${conAparato(v.tokens)}</div>
       </div>
       <div class="lxx-chip" dir="ltr" lang="el">
         <span>LXX (GEN) ${ch}:${vs}</span>
@@ -686,6 +1105,7 @@ function render() {
   pintarConsulta();
   pinEl = null;
   hideTip();
+  cerrarPanel();
 }
 
 function chapterNums() {
@@ -761,6 +1181,7 @@ function pintarConsulta() {}
 function pintarCandado() {}
 async function refreshPayloadIfNeeded() {}
 async function init() {
+  await cargarAparato();
   try {
     const res = await fetch(DATA_URL + '?_=' + Date.now(), { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
@@ -819,6 +1240,38 @@ async function init() {
       pinEl = null;
       hideTip();
     }
+  });
+  // --- aparato critico: click en la palabra -> panel lateral ---
+  card.addEventListener('click', ev => {
+    const col = ev.target.closest('[data-ap]');
+    if (!col) return;
+    // el panel sustituye al globo de la leyenda
+    pinEl = null;
+    hideTip();
+    abrirPanel(col.getAttribute('data-ap'), col, col.getAttribute('data-tok'));
+  });
+  card.addEventListener('keydown', ev => {
+    if (ev.key !== 'Enter' && ev.key !== ' ') return;
+    const col = ev.target.closest('[data-ap]');
+    if (!col) return;
+    ev.preventDefault();
+    abrirPanel(col.getAttribute('data-ap'), col, col.getAttribute('data-tok'));
+  });
+  card.addEventListener('click', ev => {
+    if (ev.target.closest('#p-chip-verso')) abrirPanelVerso();
+  });
+  document.getElementById('p-cerrar').addEventListener('click', cerrarPanel);
+  // Pulsar fuera lo cierra. Se ignora el click dentro del propio panel y el
+  // que acaba de abrirlo (una palabra con aparato).
+  document.addEventListener('mousedown', ev => {
+    if (!panel || !panel.classList.contains('abierto')) return;
+    if (ev.target.closest('#panel')) return;
+    if (ev.target.closest('[data-ap]')) return;
+    if (ev.target.closest('#p-chip-verso')) return;
+    cerrarPanel();
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') cerrarPanel();
   });
 }
 init();
