@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Génesis 1–29 · visor (solo lectura)</title>
+<title>Génesis 1–30 · visor (solo lectura)</title>
 <style>
 :root {
   --morph-lang-size: 1.08rem;
@@ -313,7 +313,7 @@ body.con-panel { padding-right: min(25rem, 92vw); }
 </head>
 <body>
 <div class="top">
-  <b>Génesis 1–29</b><span class="badge-ro">solo lectura</span>
+  <b>Génesis 1–30</b><span class="badge-ro">solo lectura</span>
   <label>Cap. <select id="ch"></select></label>
   <label>v. <select id="vs"></select></label>
   <div class="nav-verse">
@@ -355,7 +355,7 @@ body.con-panel { padding-right: min(25rem, 92vw); }
 </div>
 <div id="leyenda" role="tooltip" hidden></div>
 <script>
-const DATA_URL = 'genesis_1_29.json';
+const DATA_URL = 'genesis_1_30.json';
 const card = document.getElementById('card');
 const chSel = document.getElementById('ch');
 const vsSel = document.getElementById('vs');
@@ -375,7 +375,7 @@ const LEYENDA = {
 };
 const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
 let data = null;
-/** Instantánea de solo lectura (Génesis 1–29). Sin sync de editor. */
+/** Instantánea de solo lectura (Génesis 1–30). Sin sync de editor. */
 let payloadStamp = '';
 
 function stampPayload(json) {
@@ -782,9 +782,11 @@ function masDelVerso() {
     h += '<div class="p-crit">';
     if (e.lema) h += `<span class="p-lema" dir="rtl">${esc(e.lema)}</span>`;
     if (e.lectura) h += `<b>${esc(e.lectura)}</b> `;
-    h += e.critica ? esc(e.critica)
-       : (e.sinTexto ? '<span class="p-sin">La edici\u00f3n marca esta palabra en el aparato, pero el comentario no se pudo extraer del documento.</span>'
-                     : '<span class="p-sin">sin comentario</span>');
+    // Una entrada sin comentario no llega al panel: aparato_sp.json ya no
+    // las trae. Si la palabra no tiene comentario de Florentin-Tal, no figura
+    // con aparato y la ficha muestra la diferencia y su nota, sin atribuirle
+    // a la edicion un comentario que no existe.
+    h += esc(e.critica || '');
     if (e.orig && e.orig !== e.critica) {
       h += `<div class="p-orig" dir="ltr">tal cual: ${esc(e.orig)}</div>`;
     }
@@ -901,9 +903,7 @@ function abrirPanel(palabra, col, tokIdx) {
     h += '<div class="p-bloque"><div class="p-rot">Aparato cr\u00edtico</div>';
     info.ap.forEach(e => {
       h += '<div class="p-crit">';
-      h += e.critica ? esc(e.critica)
-         : (e.sinTexto ? '<span class="p-sin">La edici\u00f3n marca esta palabra en el aparato, pero el comentario no se pudo extraer del documento.</span>'
-                       : '<span class="p-sin">sin comentario</span>');
+      h += esc(e.critica || '');
       if (e.orig && e.orig !== e.critica) {
         h += `<div class="p-orig" dir="ltr">tal cual: ${esc(e.orig)}</div>`;
       }
@@ -995,9 +995,9 @@ function tokenHtml(t, tokens) {
             + (caso === 'omite' || caso === 'sinart' ? ' caso-omite' : '')
             + (caso === 'orden' ? ' caso-orden' : '')
             + (_ap ? ' tiene-ap' : '');
+  // Sin title nativo: la fuente Florentin–Tal ya figura abajo del verso.
   const _attr = _ap ? ` data-ap="${escAttr(_pal)}" data-tok="${_i}"`
-                      + ` tabindex="0" role="button"`
-                      + ` title="Aparato crítico de Florentin-Tal"` : '';
+                      + ` tabindex="0" role="button"` : '';
   return `<div class="${cls}"${_attr}>${marker}${glosas}${gr}${sp}</div>`;
 }
 
@@ -1263,8 +1263,19 @@ async function init() {
   document.getElementById('p-cerrar').addEventListener('click', cerrarPanel);
   // Pulsar fuera lo cierra. Se ignora el click dentro del propio panel y el
   // que acaba de abrirlo (una palabra con aparato).
+  // Un click en la BARRA DE DESPLAZAMIENTO no es un click fuera. El navegador
+  // lo entrega con target = <html>, asi que pasaba los tres filtros de abajo y
+  // cerraba la ficha en cuanto intentabas desplazarte por ella.
+  // Se reconoce porque cae pasado el ancho (o el alto) util del documento, que
+  // es justo donde vive la barra.
+  function enLaBarra(ev) {
+    const d = document.documentElement;
+    return ev.clientX > d.clientWidth || ev.clientY > d.clientHeight;
+  }
+
   document.addEventListener('mousedown', ev => {
     if (!panel || !panel.classList.contains('abierto')) return;
+    if (enLaBarra(ev)) return;
     if (ev.target.closest('#panel')) return;
     if (ev.target.closest('[data-ap]')) return;
     if (ev.target.closest('#p-chip-verso')) return;

@@ -6,7 +6,7 @@
   "doi": "https://doi.org/10.11647/OBP.0415.01",
   "nota": "El texto masorético, la morfología, la LXX y la traducción al español son trabajo propio de Angelos."
  },
- "_generado": "2026-12-09T17:47:52Z",
+ "_generado": "2026-12-12T04:20:01Z",
  "_leyenda": {
   "SP-": "nota del panel",
   "GL-": "glosa española del samaritano (la que resalta)",
@@ -35,6 +35,38 @@
    "regla": "solo-escritura"
   },
   "SP-1.14.2": {
+   "ref": "1:14",
+   "palabra": "להאיר",
+   "masoretico": "",
+   "texto": "El samaritano añade להאיר על הארץ y vav ante להבדיל; el masorético pasa de השמים a להבדיל.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-1.14.3": {
+   "ref": "1:14",
+   "palabra": "על",
+   "masoretico": "",
+   "texto": "El samaritano añade להאיר על הארץ y vav ante להבדיל; el masorético pasa de השמים a להבדיל.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-1.14.4": {
+   "ref": "1:14",
+   "palabra": "הארצ",
+   "masoretico": "",
+   "texto": "El samaritano añade להאיר על הארץ y vav ante להבדיל; el masorético pasa de השמים a להבדיל.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-1.14.5": {
+   "ref": "1:14",
+   "palabra": "ו",
+   "masoretico": "",
+   "texto": "El samaritano añade להאיר על הארץ y vav ante להבדיל; el masorético pasa de השמים a להבדיל.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-1.14.6": {
    "ref": "1:14",
    "palabra": "אתות",
    "masoretico": "אתת",
@@ -138,6 +170,14 @@
    "origen": "regla",
    "regla": "solo-escritura"
   },
+  "SP-2.9.2": {
+   "ref": "2:9",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «todo árbol»; el masorético va sin את ahí.",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-2.11.1": {
    "ref": "2:11",
    "palabra": "סובב",
@@ -170,6 +210,14 @@
    "origen": "regla",
    "regla": "nombre-propio-sin-transcripcion"
   },
+  "SP-2.19.1": {
+   "ref": "2:19",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «toda bestia del campo»; el masorético va sin את ahí.",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-2.21.1": {
    "ref": "2:21",
    "palabra": "צלעותיו",
@@ -199,6 +247,14 @@
    "palabra": "היה",
    "masoretico": "היו",
    "texto": "El samaritano lee והיה (singular «será»); el masorético והיו («serán»).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-2.24.2": {
+   "ref": "2:24",
+   "palabra": "משניהמ",
+   "masoretico": "",
+   "texto": "El samaritano añade משניהם («de ellos dos») ante לבשר אחד.",
    "origen": "angelos",
    "regla": null
   },
@@ -386,6 +442,30 @@
    "origen": "regla",
    "regla": "solo-escritura"
   },
+  "SP-4.8.1": {
+   "ref": "4:8",
+   "palabra": "נלכה",
+   "masoretico": "",
+   "texto": "El samaritano añade נלכה השדה («vamos al campo») tras «su hermano»; el masorético omite el discurso.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-4.8.2": {
+   "ref": "4:8",
+   "palabra": "ה",
+   "masoretico": "",
+   "texto": "El samaritano añade נלכה השדה («vamos al campo») tras «su hermano»; el masorético omite el discurso.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-4.8.3": {
+   "ref": "4:8",
+   "palabra": "שדה",
+   "masoretico": "",
+   "texto": "El samaritano añade נלכה השדה («vamos al campo») tras «su hermano»; el masorético omite el discurso.",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-4.10.1": {
    "ref": "4:10",
    "palabra": "דמ",
@@ -415,6 +495,14 @@
    "palabra": "נד",
    "masoretico": "נוד",
    "texto": "La nota samaritana lo lee «nad».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-4.17.1": {
+   "ref": "4:17",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «el nombre de la ciudad»; el masorético va sin את ahí.",
    "origen": "angelos",
    "regla": null
   },
@@ -1076,6 +1164,22 @@
   },
   "SP-6.20.4": {
    "ref": "6:20",
+   "palabra": "אשר",
+   "masoretico": "",
+   "texto": "El samaritano añade «que» (אשר).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-6.20.5": {
+   "ref": "6:20",
+   "palabra": "על",
+   "masoretico": "",
+   "texto": "El samaritano añade «sobre» (על).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-6.20.6": {
+   "ref": "6:20",
    "palabra": "מיניהמ",
    "masoretico": "מינהו",
    "texto": "El samaritano lee «según sus especies».",
@@ -1135,6 +1239,14 @@
    "palabra": "וגמ",
    "masoretico": "גמ",
    "texto": "El samaritano lee «y también».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-7.3.2": {
+   "ref": "7:3",
+   "palabra": "הטהור",
+   "masoretico": "",
+   "texto": "El samaritano añade «las puras» (aves).",
    "origen": "angelos",
    "regla": null
   },
@@ -1281,6 +1393,14 @@
    "texto": "El samaritano escribe el nombre «הררט» donde el masorético escribe «אררט»: es otro nombre, no una variante de la grafía. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
    "origen": "regla",
    "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-8.9.1": {
+   "ref": "8:9",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade el marcador de objeto את ante «su mano».",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-8.11.1": {
    "ref": "8:11",
@@ -1583,6 +1703,22 @@
    "palabra": "החיה",
    "masoretico": "חיה",
    "texto": "El samaritano lee «lo viviente» con artículo.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-9.15.3": {
+   "ref": "9:15",
+   "palabra": "אשר",
+   "masoretico": "",
+   "texto": "El samaritano añade אשר («que»).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-9.15.4": {
+   "ref": "9:15",
+   "palabra": "אתכמ",
+   "masoretico": "",
+   "texto": "El samaritano añade אתכם («con ustedes»).",
    "origen": "angelos",
    "regla": null
   },
@@ -2042,6 +2178,14 @@
    "origen": "regla",
    "regla": "solo-escritura"
   },
+  "SP-10.32.2": {
+   "ref": "10:32",
+   "palabra": "איי",
+   "masoretico": "",
+   "texto": "El samaritano añade «islas» ante «las naciones».",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-11.3.1": {
    "ref": "11:3",
    "palabra": "חימר",
@@ -2090,6 +2234,14 @@
    "origen": "angelos",
    "regla": null
   },
+  "SP-11.7.3": {
+   "ref": "11:7",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «lenguaje».",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-11.8.1": {
    "ref": "11:8",
    "palabra": "בנות",
@@ -2097,6 +2249,38 @@
    "texto": "El samaritano escribe «לבנות» donde el masorético escribe «לבנת». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
+  },
+  "SP-11.8.2": {
+   "ref": "11:8",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «la ciudad».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.8.3": {
+   "ref": "11:8",
+   "palabra": "ואת",
+   "masoretico": "",
+   "texto": "El samaritano añade ואת ante «la torre».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.8.4": {
+   "ref": "11:8",
+   "palabra": "המגדל",
+   "masoretico": "",
+   "texto": "El samaritano añade «la torre» tras la ciudad.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.9.1": {
+   "ref": "11:9",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «lenguaje».",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-11.10.1": {
    "ref": "11:10",
@@ -2113,6 +2297,70 @@
    "texto": "El samaritano escribe «ויוליד» donde el masorético escribe «ויולד». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
+  },
+  "SP-11.11.2": {
+   "ref": "11:11",
+   "palabra": "ויהיו",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shem: seiscientos años, y murió.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.11.3": {
+   "ref": "11:11",
+   "palabra": "כל",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shem: seiscientos años, y murió.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.11.4": {
+   "ref": "11:11",
+   "palabra": "ימי",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shem: seiscientos años, y murió.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.11.5": {
+   "ref": "11:11",
+   "palabra": "שמ",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shem: seiscientos años, y murió.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.11.6": {
+   "ref": "11:11",
+   "palabra": "שש",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shem: seiscientos años, y murió.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.11.7": {
+   "ref": "11:11",
+   "palabra": "מאות",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shem: seiscientos años, y murió.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.11.8": {
+   "ref": "11:11",
+   "palabra": "שנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shem: seiscientos años, y murió.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.11.9": {
+   "ref": "11:11",
+   "palabra": "וימת",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shem: seiscientos años, y murió.",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-11.12.1": {
    "ref": "11:12",
@@ -2153,6 +2401,94 @@
    "texto": "El samaritano escribe «ויוליד» donde el masorético escribe «ויולד». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
+  },
+  "SP-11.13.3": {
+   "ref": "11:13",
+   "palabra": "ויהיו",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Arpajshad: cuatrocientos treinta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.13.4": {
+   "ref": "11:13",
+   "palabra": "כל",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Arpajshad: cuatrocientos treinta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.13.5": {
+   "ref": "11:13",
+   "palabra": "ימי",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Arpajshad: cuatrocientos treinta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.13.6": {
+   "ref": "11:13",
+   "palabra": "ארפכשד",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Arpajshad: cuatrocientos treinta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.13.7": {
+   "ref": "11:13",
+   "palabra": "שמנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Arpajshad: cuatrocientos treinta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.13.8": {
+   "ref": "11:13",
+   "palabra": "ושלשימ",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Arpajshad: cuatrocientos treinta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.13.9": {
+   "ref": "11:13",
+   "palabra": "שנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Arpajshad: cuatrocientos treinta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.13.10": {
+   "ref": "11:13",
+   "palabra": "וארבע",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Arpajshad: cuatrocientos treinta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.13.11": {
+   "ref": "11:13",
+   "palabra": "מאות",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Arpajshad: cuatrocientos treinta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.13.12": {
+   "ref": "11:13",
+   "palabra": "שנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Arpajshad: cuatrocientos treinta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.13.13": {
+   "ref": "11:13",
+   "palabra": "וימת",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Arpajshad: cuatrocientos treinta y ocho años.",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-11.14.1": {
    "ref": "11:14",
@@ -2201,6 +2537,94 @@
    "texto": "El samaritano escribe «ויוליד» donde el masorético escribe «ויולד». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
+  },
+  "SP-11.15.3": {
+   "ref": "11:15",
+   "palabra": "ויהיו",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shélaj: cuatrocientos treinta y tres años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.15.4": {
+   "ref": "11:15",
+   "palabra": "כל",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shélaj: cuatrocientos treinta y tres años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.15.5": {
+   "ref": "11:15",
+   "palabra": "ימי",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shélaj: cuatrocientos treinta y tres años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.15.6": {
+   "ref": "11:15",
+   "palabra": "שלח",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shélaj: cuatrocientos treinta y tres años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.15.7": {
+   "ref": "11:15",
+   "palabra": "שלש",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shélaj: cuatrocientos treinta y tres años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.15.8": {
+   "ref": "11:15",
+   "palabra": "ושלשימ",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shélaj: cuatrocientos treinta y tres años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.15.9": {
+   "ref": "11:15",
+   "palabra": "שנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shélaj: cuatrocientos treinta y tres años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.15.10": {
+   "ref": "11:15",
+   "palabra": "וארבע",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shélaj: cuatrocientos treinta y tres años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.15.11": {
+   "ref": "11:15",
+   "palabra": "מאות",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shélaj: cuatrocientos treinta y tres años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.15.12": {
+   "ref": "11:15",
+   "palabra": "שנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shélaj: cuatrocientos treinta y tres años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.15.13": {
+   "ref": "11:15",
+   "palabra": "וימת",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Shélaj: cuatrocientos treinta y tres años.",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-11.16.1": {
    "ref": "11:16",
@@ -2266,6 +2690,86 @@
    "origen": "regla",
    "regla": "solo-escritura"
   },
+  "SP-11.17.6": {
+   "ref": "11:17",
+   "palabra": "ויהיו",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Éver: cuatrocientos cuatro años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.17.7": {
+   "ref": "11:17",
+   "palabra": "כל",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Éver: cuatrocientos cuatro años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.17.8": {
+   "ref": "11:17",
+   "palabra": "ימי",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Éver: cuatrocientos cuatro años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.17.9": {
+   "ref": "11:17",
+   "palabra": "עבר",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Éver: cuatrocientos cuatro años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.17.10": {
+   "ref": "11:17",
+   "palabra": "ארבע",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Éver: cuatrocientos cuatro años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.17.11": {
+   "ref": "11:17",
+   "palabra": "שנימ",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Éver: cuatrocientos cuatro años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.17.12": {
+   "ref": "11:17",
+   "palabra": "וארבע",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Éver: cuatrocientos cuatro años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.17.13": {
+   "ref": "11:17",
+   "palabra": "מאות",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Éver: cuatrocientos cuatro años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.17.14": {
+   "ref": "11:17",
+   "palabra": "שנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Éver: cuatrocientos cuatro años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.17.15": {
+   "ref": "11:17",
+   "palabra": "וימת",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de 'Éver: cuatrocientos cuatro años.",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-11.18.1": {
    "ref": "11:18",
    "palabra": "שנה",
@@ -2314,6 +2818,78 @@
    "origen": "regla",
    "regla": "solo-escritura"
   },
+  "SP-11.19.3": {
+   "ref": "11:19",
+   "palabra": "ויהיו",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Péleg: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.19.4": {
+   "ref": "11:19",
+   "palabra": "כל",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Péleg: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.19.5": {
+   "ref": "11:19",
+   "palabra": "ימי",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Péleg: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.19.6": {
+   "ref": "11:19",
+   "palabra": "פלג",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Péleg: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.19.7": {
+   "ref": "11:19",
+   "palabra": "תשע",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Péleg: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.19.8": {
+   "ref": "11:19",
+   "palabra": "ושלשימ",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Péleg: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.19.9": {
+   "ref": "11:19",
+   "palabra": "ומאתימ",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Péleg: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.19.10": {
+   "ref": "11:19",
+   "palabra": "שנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Péleg: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.19.11": {
+   "ref": "11:19",
+   "palabra": "וימת",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Péleg: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-11.20.1": {
    "ref": "11:20",
    "palabra": "ומאת",
@@ -2354,6 +2930,78 @@
    "origen": "regla",
    "regla": "solo-escritura"
   },
+  "SP-11.21.3": {
+   "ref": "11:21",
+   "palabra": "ויהיו",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Re'ú: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.21.4": {
+   "ref": "11:21",
+   "palabra": "כל",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Re'ú: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.21.5": {
+   "ref": "11:21",
+   "palabra": "ימי",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Re'ú: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.21.6": {
+   "ref": "11:21",
+   "palabra": "רעו",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Re'ú: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.21.7": {
+   "ref": "11:21",
+   "palabra": "תשע",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Re'ú: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.21.8": {
+   "ref": "11:21",
+   "palabra": "ושלשימ",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Re'ú: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.21.9": {
+   "ref": "11:21",
+   "palabra": "ומאתימ",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Re'ú: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.21.10": {
+   "ref": "11:21",
+   "palabra": "שנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Re'ú: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.21.11": {
+   "ref": "11:21",
+   "palabra": "וימת",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Re'ú: doscientos treinta y nueve años.",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-11.22.1": {
    "ref": "11:22",
    "palabra": "שנה",
@@ -2393,6 +3041,78 @@
    "texto": "El samaritano escribe «ויוליד» donde el masorético escribe «ויולד». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
+  },
+  "SP-11.23.3": {
+   "ref": "11:23",
+   "palabra": "ויהיו",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Serug: doscientos treinta años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.23.4": {
+   "ref": "11:23",
+   "palabra": "כל",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Serug: doscientos treinta años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.23.5": {
+   "ref": "11:23",
+   "palabra": "ימי",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Serug: doscientos treinta años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.23.6": {
+   "ref": "11:23",
+   "palabra": "שרוג",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Serug: doscientos treinta años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.23.7": {
+   "ref": "11:23",
+   "palabra": "שלשימ",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Serug: doscientos treinta años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.23.8": {
+   "ref": "11:23",
+   "palabra": "שנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Serug: doscientos treinta años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.23.9": {
+   "ref": "11:23",
+   "palabra": "ומאתימ",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Serug: doscientos treinta años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.23.10": {
+   "ref": "11:23",
+   "palabra": "שנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Serug: doscientos treinta años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.23.11": {
+   "ref": "11:23",
+   "palabra": "וימת",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Serug: doscientos treinta años.",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-11.24.1": {
    "ref": "11:24",
@@ -2474,6 +3194,86 @@
    "origen": "regla",
    "regla": "solo-escritura"
   },
+  "SP-11.25.9": {
+   "ref": "11:25",
+   "palabra": "ויהיו",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Najor: ciento cuarenta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.25.10": {
+   "ref": "11:25",
+   "palabra": "כל",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Najor: ciento cuarenta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.25.11": {
+   "ref": "11:25",
+   "palabra": "ימי",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Najor: ciento cuarenta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.25.12": {
+   "ref": "11:25",
+   "palabra": "נחור",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Najor: ciento cuarenta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.25.13": {
+   "ref": "11:25",
+   "palabra": "שמנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Najor: ciento cuarenta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.25.14": {
+   "ref": "11:25",
+   "palabra": "וארבעימ",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Najor: ciento cuarenta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.25.15": {
+   "ref": "11:25",
+   "palabra": "שנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Najor: ciento cuarenta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.25.16": {
+   "ref": "11:25",
+   "palabra": "ומאת",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Najor: ciento cuarenta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.25.17": {
+   "ref": "11:25",
+   "palabra": "שנה",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Najor: ciento cuarenta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.25.18": {
+   "ref": "11:25",
+   "palabra": "וימת",
+   "masoretico": "",
+   "texto": "El samaritano añade el total de días de Najor: ciento cuarenta y ocho años.",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-11.26.1": {
    "ref": "11:26",
    "palabra": "יוליד",
@@ -2492,13 +3292,21 @@
   },
   "SP-11.31.1": {
    "ref": "11:31",
+   "palabra": "ואת",
+   "masoretico": "",
+   "texto": "El samaritano añade ואת ante Milkáh.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-11.31.2": {
+   "ref": "11:31",
    "palabra": "מלכה",
    "masoretico": "",
    "texto": "El samaritano incluye a Milkáh (nuera).",
    "origen": "angelos",
    "regla": null
   },
-  "SP-11.31.2": {
+  "SP-11.31.3": {
    "ref": "11:31",
    "palabra": "ונחור",
    "masoretico": "",
@@ -2506,7 +3314,7 @@
    "origen": "angelos",
    "regla": null
   },
-  "SP-11.31.3": {
+  "SP-11.31.4": {
    "ref": "11:31",
    "palabra": "בניו",
    "masoretico": "בנו",
@@ -2514,7 +3322,7 @@
    "origen": "angelos",
    "regla": null
   },
-  "SP-11.31.4": {
+  "SP-11.31.5": {
    "ref": "11:31",
    "palabra": "יוצא",
    "masoretico": "יצאו",
@@ -2522,7 +3330,7 @@
    "origen": "angelos",
    "regla": null
   },
-  "SP-11.31.5": {
+  "SP-11.31.6": {
    "ref": "11:31",
    "palabra": "אתמ",
    "masoretico": "אתמ",
@@ -2530,7 +3338,7 @@
    "origen": "angelos",
    "regla": null
   },
-  "SP-11.31.6": {
+  "SP-11.31.7": {
    "ref": "11:31",
    "palabra": "הרנ",
    "masoretico": "חרנ",
@@ -2602,6 +3410,14 @@
    "origen": "regla",
    "regla": "nombre-propio-sin-transcripcion"
   },
+  "SP-12.7.1": {
+   "ref": "12:7",
+   "palabra": "לו",
+   "masoretico": "",
+   "texto": "El samaritano añade «a él» (לו) tras «y dijo».",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-12.8.1": {
    "ref": "12:8",
    "palabra": "אהלו",
@@ -2660,13 +3476,37 @@
   },
   "SP-12.16.1": {
    "ref": "12:16",
+   "palabra": "מקנה",
+   "masoretico": "",
+   "texto": "El samaritano añade «ganado pesado en gran manera».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-12.16.2": {
+   "ref": "12:16",
+   "palabra": "כבד",
+   "masoretico": "",
+   "texto": "El samaritano añade «ganado pesado en gran manera».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-12.16.3": {
+   "ref": "12:16",
+   "palabra": "מאד",
+   "masoretico": "",
+   "texto": "El samaritano añade «ganado pesado en gran manera».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-12.16.4": {
+   "ref": "12:16",
    "palabra": "ו",
    "masoretico": "ו",
    "texto": "El samaritano pone «asnos» tras «siervas» (reorden).",
    "origen": "angelos",
    "regla": null
   },
-  "SP-12.16.2": {
+  "SP-12.16.5": {
    "ref": "12:16",
    "palabra": "חמרימ",
    "masoretico": "חמרימ",
@@ -2674,7 +3514,7 @@
    "origen": "angelos",
    "regla": null
   },
-  "SP-12.16.3": {
+  "SP-12.16.6": {
    "ref": "12:16",
    "palabra": "חמורימ",
    "masoretico": "",
@@ -2682,7 +3522,7 @@
    "origen": "angelos",
    "regla": null
   },
-  "SP-12.16.4": {
+  "SP-12.16.7": {
    "ref": "12:16",
    "palabra": "אתנות",
    "masoretico": "אתנת",
@@ -2713,6 +3553,22 @@
    "texto": "El samaritano escribe «היא» donde el masorético escribe «הוא». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
+  },
+  "SP-12.20.1": {
+   "ref": "12:20",
+   "palabra": "ולוט",
+   "masoretico": "",
+   "texto": "El samaritano añade «y Lot con él».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-12.20.2": {
+   "ref": "12:20",
+   "palabra": "עמו",
+   "masoretico": "",
+   "texto": "El samaritano añade «y Lot con él».",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-13.4.1": {
    "ref": "13:4",
@@ -2924,6 +3780,14 @@
   },
   "SP-14.10.5": {
    "ref": "14:10",
+   "palabra": "ומלכ",
+   "masoretico": "",
+   "texto": "El samaritano añade «rey de» ante 'Amoráh.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-14.10.6": {
+   "ref": "14:10",
    "palabra": "שמ",
    "masoretico": "שמה",
    "texto": "El samaritano pierde el he direccional. En español se dice igual.",
@@ -2940,13 +3804,21 @@
   },
   "SP-14.12.1": {
    "ref": "14:12",
+   "palabra": "כל",
+   "masoretico": "",
+   "texto": "El samaritano añade «todo» ante «sus bienes».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-14.12.2": {
+   "ref": "14:12",
    "palabra": "רכושו",
    "masoretico": "רכשו",
    "texto": "El samaritano escribe «רכושו» donde el masorético escribe «רכשו». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
   },
-  "SP-14.12.2": {
+  "SP-14.12.3": {
    "ref": "14:12",
    "palabra": "ילכ",
    "masoretico": "ילכו",
@@ -3020,6 +3892,14 @@
   },
   "SP-14.19.2": {
    "ref": "14:19",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante 'Avram.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-14.19.3": {
+   "ref": "14:19",
    "palabra": "אברמ",
    "masoretico": "",
    "texto": "El samaritano nombra a 'Avram (MT: «le»).",
@@ -3051,6 +3931,14 @@
    "regla": "solo-escritura"
   },
   "SP-14.22.2": {
+   "ref": "14:22",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «mi mano».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-14.22.3": {
    "ref": "14:22",
    "palabra": "האלהימ",
    "masoretico": "יהוה",
@@ -3132,6 +4020,14 @@
   },
   "SP-15.10.1": {
    "ref": "15:10",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «su mitad».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-15.10.2": {
+   "ref": "15:10",
    "palabra": "צפורימ",
    "masoretico": "צפר",
    "texto": "El samaritano lee «las aves» (plural). El masorético es singular.",
@@ -3169,6 +4065,22 @@
    "texto": "El samaritano escribe el nombre «הקדמוני» donde el masorético escribe «הקדמני»: el samaritano añade 1 letra. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
    "origen": "regla",
    "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-15.21.1": {
+   "ref": "15:21",
+   "palabra": "ואת",
+   "masoretico": "",
+   "texto": "El samaritano añade ואת ante «el Jiví».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-15.21.2": {
+   "ref": "15:21",
+   "palabra": "החוי",
+   "masoretico": "",
+   "texto": "El samaritano añade «el Jiví» ante el Yevusí.",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-16.5.1": {
    "ref": "16:5",
@@ -3228,6 +4140,14 @@
   },
   "SP-16.11.1": {
    "ref": "16:11",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «su nombre».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-16.11.2": {
+   "ref": "16:11",
    "palabra": "ענייכ",
    "masoretico": "עניכ",
    "texto": "El samaritano escribe «ענייכ» donde el masorético escribe «עניכ». Es solo la escritura: el sentido es el mismo.",
@@ -3247,6 +4167,14 @@
    "palabra": "קראה",
    "masoretico": "קרא",
    "texto": "El samaritano lee «ella llamó» (קראה). El masorético es masculino (קרא).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-16.15.1": {
+   "ref": "16:15",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «nombre de».",
    "origen": "angelos",
    "regla": null
   },
@@ -3340,6 +4268,22 @@
   },
   "SP-17.14.1": {
    "ref": "17:14",
+   "palabra": "ביומ",
+   "masoretico": "",
+   "texto": "El samaritano añade «en el día» ante «octavo».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-17.14.2": {
+   "ref": "17:14",
+   "palabra": "השמיני",
+   "masoretico": "",
+   "texto": "El samaritano añade «octavo» ante «será cortada».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-17.14.3": {
+   "ref": "17:14",
    "palabra": "היא",
    "masoretico": "הוא",
    "texto": "El samaritano escribe «ההיא» donde el masorético escribe «ההוא». Es solo la escritura: el sentido es el mismo.",
@@ -3380,6 +4324,14 @@
   },
   "SP-17.19.1": {
    "ref": "17:19",
+   "palabra": "הנה",
+   "masoretico": "",
+   "texto": "El samaritano añade «he aquí» (הנה) ante Saráh.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-17.19.2": {
+   "ref": "17:19",
    "palabra": "ולזרעיו",
    "masoretico": "זרעו",
    "texto": "El samaritano escribe «ולזרעיו» donde el masorético escribe «לזרעו». Difiere en la pronunciación: solo cambian las letras de lectura (א ה ו י): se escribe distinto y se lee casi igual. Florentin-Tal no lo comenta.",
@@ -3407,6 +4359,14 @@
    "palabra": "שנימ",
    "masoretico": "שנה",
    "texto": "El samaritano lee «años» (plural). El masorético es שנה.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-17.24.2": {
+   "ref": "17:24",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «carne de».",
    "origen": "angelos",
    "regla": null
   },
@@ -3474,6 +4434,14 @@
    "origen": "aparato",
    "regla": "aparato-sin-sentido"
   },
+  "SP-18.8.1": {
+   "ref": "18:8",
+   "palabra": "ואת",
+   "masoretico": "",
+   "texto": "El samaritano añade ואת ante «cría del becerro».",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-18.13.1": {
    "ref": "18:13",
    "palabra": "צעקה",
@@ -3483,6 +4451,14 @@
    "regla": "aparato-sin-sentido"
   },
   "SP-18.15.1": {
+   "ref": "18:15",
+   "palabra": "לה",
+   "masoretico": "",
+   "texto": "El samaritano añade «a ella» (לה) tras «dijo».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-18.15.2": {
    "ref": "18:15",
    "palabra": "צחקתי",
    "masoretico": "צחקת",
@@ -3555,6 +4531,14 @@
    "regla": "solo-escritura"
   },
   "SP-18.29.1": {
+   "ref": "18:29",
+   "palabra": "אליו",
+   "masoretico": "",
+   "texto": "El samaritano añade «a él» (אליו) tras «dijo».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-18.29.2": {
    "ref": "18:29",
    "palabra": "אשחית",
    "masoretico": "אעשה",
@@ -3644,13 +4628,21 @@
   },
   "SP-19.9.2": {
    "ref": "19:9",
+   "palabra": "גמ",
+   "masoretico": "",
+   "texto": "El samaritano añade «también» (גם) ante «juzgando».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-19.9.3": {
+   "ref": "19:9",
    "palabra": "שפט",
    "masoretico": "שפוט",
    "texto": "El samaritano escribe «שפט» donde el masorético escribe «שפוט». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
   },
-  "SP-19.9.3": {
+  "SP-19.9.4": {
    "ref": "19:9",
    "palabra": "נריע",
    "masoretico": "נרע",
@@ -3681,6 +4673,14 @@
    "texto": "El samaritano escribe «הוציא» donde el masorético escribe «הוצא». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
+  },
+  "SP-19.12.4": {
+   "ref": "19:12",
+   "palabra": "הזה",
+   "masoretico": "",
+   "texto": "El samaritano añade «este» (הזה) tras «lugar».",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-19.13.1": {
    "ref": "19:13",
@@ -3802,6 +4802,14 @@
    "origen": "regla",
    "regla": "nombre-propio-sin-transcripcion"
   },
+  "SP-19.30.3": {
+   "ref": "19:30",
+   "palabra": "עמו",
+   "masoretico": "",
+   "texto": "El samaritano añade «con él» (עמו) al cierre del verso.",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-19.33.1": {
    "ref": "19:33",
    "palabra": "תשקינה",
@@ -3868,13 +4876,21 @@
   },
   "SP-20.3.1": {
    "ref": "20:3",
+   "palabra": "אדות",
+   "masoretico": "",
+   "texto": "El samaritano añade אדות tras על: «por causa de».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-20.3.2": {
+   "ref": "20:3",
    "palabra": "היא",
    "masoretico": "הוא",
    "texto": "El samaritano escribe «והיא» donde el masorético escribe «והוא». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
   },
-  "SP-20.3.2": {
+  "SP-20.3.3": {
    "ref": "20:3",
    "palabra": "בעילת",
    "masoretico": "בעלת",
@@ -3930,6 +4946,22 @@
    "origen": "regla",
    "regla": "solo-escritura"
   },
+  "SP-20.7.2": {
+   "ref": "20:7",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «la mujer».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-20.8.1": {
+   "ref": "20:8",
+   "palabra": "כל",
+   "masoretico": "",
+   "texto": "El samaritano añade «todos» (כל) ante «los hombres».",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-20.9.1": {
    "ref": "20:9",
    "palabra": "יעשונ",
@@ -3938,7 +4970,39 @@
    "origen": "regla",
    "regla": "sin-aparato-forma"
   },
+  "SP-20.11.1": {
+   "ref": "20:11",
+   "palabra": "כי",
+   "masoretico": "",
+   "texto": "El samaritano añade «porque» ante «temí».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-20.11.2": {
+   "ref": "20:11",
+   "palabra": "יראתי",
+   "masoretico": "",
+   "texto": "El samaritano añade «temí» ante «porque dije».",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-20.13.1": {
+   "ref": "20:13",
+   "palabra": "ומארצ",
+   "masoretico": "",
+   "texto": "El samaritano añade «y de la tierra de» tras «mi padre».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-20.13.2": {
+   "ref": "20:13",
+   "palabra": "מולדתי",
+   "masoretico": "",
+   "texto": "El samaritano añade «mi parentela» tras «tierra de».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-20.13.3": {
    "ref": "20:13",
    "palabra": "חסדיכ",
    "masoretico": "חסדכ",
@@ -3946,7 +5010,7 @@
    "origen": "regla",
    "regla": "solo-escritura"
   },
-  "SP-20.13.2": {
+  "SP-20.13.4": {
    "ref": "20:13",
    "palabra": "תעשינ",
    "masoretico": "תעשי",
@@ -3955,6 +5019,30 @@
    "regla": "sin-aparato-forma"
   },
   "SP-20.14.1": {
+   "ref": "20:14",
+   "palabra": "אלפ",
+   "masoretico": "",
+   "texto": "El samaritano añade «mil» ante la plata.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-20.14.2": {
+   "ref": "20:14",
+   "palabra": "כספ",
+   "masoretico": "",
+   "texto": "El samaritano añade «plata» ante el rebaño.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-20.14.3": {
+   "ref": "20:14",
+   "palabra": "וצאנ",
+   "masoretico": "",
+   "texto": "El samaritano añade «y rebaño» ante el ganado.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-20.14.4": {
    "ref": "20:14",
    "palabra": "שפחות",
    "masoretico": "שפחת",
@@ -4010,6 +5098,30 @@
    "origen": "angelos",
    "regla": null
   },
+  "SP-21.7.1": {
+   "ref": "21:7",
+   "palabra": "לו",
+   "masoretico": "",
+   "texto": "El samaritano añade «a él» (לו) ante «hijo».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-21.8.1": {
+   "ref": "21:8",
+   "palabra": "בנו",
+   "masoretico": "",
+   "texto": "El samaritano añade «su hijo» (בנו) tras Yitzjaq.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-21.10.1": {
+   "ref": "21:10",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «la sierva».",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-21.11.1": {
    "ref": "21:11",
    "palabra": "אדות",
@@ -4025,6 +5137,22 @@
    "texto": "El samaritano escribe «בקולה» donde el masorético escribe «בקלה». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
+  },
+  "SP-21.13.1": {
+   "ref": "21:13",
+   "palabra": "הזאת",
+   "masoretico": "",
+   "texto": "El samaritano añade «esta» (הזאת) tras «sierva».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-21.13.2": {
+   "ref": "21:13",
+   "palabra": "גדול",
+   "masoretico": "",
+   "texto": "El samaritano añade «grande» (גדול) tras «Goy».",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-21.15.1": {
    "ref": "21:15",
@@ -4250,6 +5378,14 @@
    "origen": "angelos",
    "regla": null
   },
+  "SP-22.14.1": {
+   "ref": "22:14",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «nombre».",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-22.16.1": {
    "ref": "22:16",
    "palabra": "יאחידכ",
@@ -4257,6 +5393,14 @@
    "texto": "El aparato lo da por morfología: el samaritano escribe «יאחידכ» y el masorético «יחידכ», pero el sentido es el mismo.",
    "origen": "aparato",
    "regla": "aparato-sin-sentido"
+  },
+  "SP-22.16.2": {
+   "ref": "22:16",
+   "palabra": "ממני",
+   "masoretico": "",
+   "texto": "El samaritano añade «de mí» (ממני) al cierre.",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-22.17.1": {
    "ref": "22:17",
@@ -4332,19 +5476,43 @@
   },
   "SP-23.2.2": {
    "ref": "23:2",
+   "palabra": "אל",
+   "masoretico": "",
+   "texto": "El samaritano añade אל ante «valle».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-23.2.3": {
+   "ref": "23:2",
+   "palabra": "עמק",
+   "masoretico": "",
+   "texto": "El samaritano añade «valle» (עמק) tras Qiryat ha-'Arba'.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-23.2.4": {
+   "ref": "23:2",
    "palabra": "היא",
    "masoretico": "הוא",
    "texto": "El samaritano escribe «היא» donde el masorético escribe «הוא». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
   },
-  "SP-23.2.3": {
+  "SP-23.2.5": {
    "ref": "23:2",
    "palabra": "בכותה",
    "masoretico": "בכתה",
    "texto": "El samaritano escribe «ולבכותה» donde el masorético escribe «ולבכתה». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
+  },
+  "SP-23.4.1": {
+   "ref": "23:4",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «mi difunta».",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-23.5.1": {
    "ref": "23:5",
@@ -4377,6 +5545,14 @@
    "texto": "El samaritano escribe el nombre «צהר» donde el masorético escribe «צחר»: cambia «ח» por «ה», mismas consonantes. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
    "origen": "regla",
    "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-23.8.3": {
+   "ref": "23:8",
+   "palabra": "החתי",
+   "masoretico": "",
+   "texto": "El samaritano añade «el Jití» (החתי) tras Tzójar.",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-23.12.1": {
    "ref": "23:12",
@@ -4450,6 +5626,14 @@
    "origen": "regla",
    "regla": "solo-escritura"
   },
+  "SP-24.4.1": {
+   "ref": "24:4",
+   "palabra": "אמ",
+   "masoretico": "",
+   "texto": "El samaritano añade «si» (אם) tras «sino».",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-24.8.1": {
    "ref": "24:8",
    "palabra": "שבועתי",
@@ -4521,6 +5705,30 @@
    "texto": "El samaritano escribe «הוכחת» donde el masorético escribe «הכחת». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
+  },
+  "SP-24.14.4": {
+   "ref": "24:14",
+   "palabra": "אברהמ",
+   "masoretico": "",
+   "texto": "El samaritano añade «'Avraham» al cierre del verso.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-24.15.1": {
+   "ref": "24:15",
+   "palabra": "אל",
+   "masoretico": "",
+   "texto": "El samaritano añade אל ante «su corazón».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-24.15.2": {
+   "ref": "24:15",
+   "palabra": "לבו",
+   "masoretico": "",
+   "texto": "El samaritano añade «su corazón» tras «hablar».",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-24.16.1": {
    "ref": "24:16",
@@ -4610,6 +5818,38 @@
    "origen": "regla",
    "regla": "solo-escritura"
   },
+  "SP-24.21.1": {
+   "ref": "24:21",
+   "palabra": "צליח",
+   "masoretico": "הצליח",
+   "texto": "El masorético lleva el he interrogativo y pregunta; el samaritano va sin él y lo afirma.",
+   "origen": "regla",
+   "regla": "he-interrogativo"
+  },
+  "SP-24.22.1": {
+   "ref": "24:22",
+   "palabra": "וישמ",
+   "masoretico": "",
+   "texto": "El samaritano añade «y puso» tras el peso.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-24.22.2": {
+   "ref": "24:22",
+   "palabra": "על",
+   "masoretico": "",
+   "texto": "El samaritano añade «sobre» ante «su nariz».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-24.22.3": {
+   "ref": "24:22",
+   "palabra": "אפה",
+   "masoretico": "",
+   "texto": "El samaritano añade «su nariz» (אפה).",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-24.23.1": {
    "ref": "24:23",
    "palabra": "אתי",
@@ -4649,6 +5889,14 @@
    "texto": "El aparato solo remite a otro verso. El samaritano escribe «וישתחוי» y el masorético «וישתחו»; no señala cambio de sentido.",
    "origen": "aparato",
    "regla": "aparato-solo-transcripcion"
+  },
+  "SP-24.27.1": {
+   "ref": "24:27",
+   "palabra": "אברהמ",
+   "masoretico": "",
+   "texto": "El samaritano añade «'Avraham» tras «mi señor».",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-24.28.1": {
    "ref": "24:28",
@@ -4742,7 +5990,7 @@
    "ref": "24:38",
    "palabra": "",
    "masoretico": "",
-   "texto": "El samaritano lee «sino» (כי אם). El masorético es אם־לא «si no».",
+   "texto": "El samaritano lee «sino» (כי אם). El masorético es אם־לא «si no». Repetida: el samaritano ya trae esta palabra en su sitio dentro del verso. Tu espanol se movio a esa columna.",
    "origen": "angelos",
    "regla": null
   },
@@ -4809,6 +6057,30 @@
    "texto": "El samaritano escribe «הוכיח» donde el masorético escribe «הכיח». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
+  },
+  "SP-24.45.1": {
+   "ref": "24:45",
+   "palabra": "מעט",
+   "masoretico": "",
+   "texto": "El samaritano añade «un poco de».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-24.45.2": {
+   "ref": "24:45",
+   "palabra": "מימ",
+   "masoretico": "",
+   "texto": "El samaritano añade «agua».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-24.45.3": {
+   "ref": "24:45",
+   "palabra": "מכדיכ",
+   "masoretico": "",
+   "texto": "El samaritano añade «de tu cántaro».",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-24.46.1": {
    "ref": "24:46",
@@ -4938,6 +6210,14 @@
    "origen": "regla",
    "regla": "solo-escritura"
   },
+  "SP-24.56.2": {
+   "ref": "24:56",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «mi camino».",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-24.57.1": {
    "ref": "24:57",
    "palabra": "נערה",
@@ -5066,6 +6346,14 @@
    "origen": "regla",
    "regla": "nombre-propio-sin-transcripcion"
   },
+  "SP-25.5.1": {
+   "ref": "25:5",
+   "palabra": "בנו",
+   "masoretico": "",
+   "texto": "El samaritano añade «su hijo» (בנו) tras Yitzjaq.",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-25.6.1": {
    "ref": "25:6",
    "palabra": "מתנות",
@@ -5081,6 +6369,14 @@
    "texto": "El samaritano escribe «קדמה» donde el masorético escribe «קדמ». Difiere en la forma: es la forma larga frente a la breve, que se dice igual. Florentin-Tal no lo comenta.",
    "origen": "regla",
    "regla": "sin-aparato-forma"
+  },
+  "SP-25.8.1": {
+   "ref": "25:8",
+   "palabra": "ימימ",
+   "masoretico": "",
+   "texto": "El samaritano añade «días» (ימים) tras «lleno».",
+   "origen": "angelos",
+   "regla": null
   },
   "SP-25.9.1": {
    "ref": "25:9",
@@ -5110,9 +6406,9 @@
    "ref": "25:11",
    "palabra": "ראה",
    "masoretico": "ראי",
-   "texto": "El aparato transcribe la lectura samaritana «rā̊ʾi». El samaritano lo escribe «ראה» donde el masorético escribe «ראי».",
-   "origen": "aparato",
-   "regla": "nombre-propio-con-transcripcion"
+   "texto": "El samaritano escribe el nombre «ראה» donde el masorético escribe «ראי»: cambia «י» por «ה», mismas consonantes. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
   },
   "SP-25.12.1": {
    "ref": "25:12",
@@ -5364,6 +6660,14 @@
   },
   "SP-26.5.1": {
    "ref": "26:5",
+   "palabra": "אביכ",
+   "masoretico": "",
+   "texto": "El samaritano añade «tu padre» (אביך) tras «'Avraham»; el masorético omite el epíteto aquí.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-26.5.2": {
+   "ref": "26:5",
    "palabra": "קולי",
    "masoretico": "קלי",
    "texto": "El samaritano escribe «בקולי» donde el masorético escribe «בקלי». Es solo la escritura: el sentido es el mismo.",
@@ -5387,6 +6691,14 @@
    "regla": "solo-escritura"
   },
   "SP-26.7.3": {
+   "ref": "26:7",
+   "palabra": "היא",
+   "masoretico": "",
+   "texto": "El samaritano añade «ella» (היא) tras «mi mujer»; el masorético pasa a «no sea que».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-26.7.4": {
    "ref": "26:7",
    "palabra": "יהרגוני",
    "masoretico": "יהרגני",
@@ -5780,6 +7092,14 @@
   },
   "SP-27.27.2": {
    "ref": "27:27",
+   "palabra": "מלא",
+   "masoretico": "",
+   "texto": "El samaritano añade «lleno» (מלא) tras «campo»; el masorético omite el adjetivo.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-27.27.3": {
+   "ref": "27:27",
    "palabra": "ברכהו",
    "masoretico": "ברכו",
    "texto": "El samaritano escribe «ברכהו» donde el masorético escribe «ברכו». Difiere en la pronunciación: solo cambian las letras de lectura (א ה ו י): se escribe distinto y se lee casi igual. Florentin-Tal no lo comenta.",
@@ -5815,6 +7135,14 @@
    "palabra": "וגמ",
    "masoretico": "גמ",
    "texto": "El samaritano lee «y también» (וגם); el masorético tiene גם sin la conjunción.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-27.35.1": {
+   "ref": "27:35",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante ברכתך.",
    "origen": "angelos",
    "regla": null
   },
@@ -5907,6 +7235,14 @@
    "regla": "he-direccional"
   },
   "SP-28.4.1": {
+   "ref": "28:4",
+   "palabra": "אביכ",
+   "masoretico": "",
+   "texto": "El samaritano añade «tu padre» (אביך) tras «'Avraham»; el masorético omite el epíteto aquí.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-28.4.2": {
    "ref": "28:4",
    "palabra": "יהוה",
    "masoretico": "אלהימ",
@@ -6042,6 +7378,14 @@
    "origen": "regla",
    "regla": "solo-escritura"
   },
+  "SP-29.7.1": {
+   "ref": "29:7",
+   "palabra": "להמ",
+   "masoretico": "",
+   "texto": "El samaritano añade «a ellos» (להם) tras «y dijo»; el masorético omite el dativo.",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-29.8.1": {
    "ref": "29:8",
    "palabra": "רעימ",
@@ -6098,6 +7442,14 @@
    "origen": "regla",
    "regla": "modo-largo-vs-breve"
   },
+  "SP-29.23.1": {
+   "ref": "29:23",
+   "palabra": "יעקב",
+   "masoretico": "",
+   "texto": "El samaritano añade «Ya'aqov» al final; el masorético omite el sujeto explícito.",
+   "origen": "angelos",
+   "regla": null
+  },
   "SP-29.25.1": {
    "ref": "29:25",
    "palabra": "היא",
@@ -6129,6 +7481,846 @@
    "texto": "El samaritano escribe «שבוע» donde el masorético escribe «שבע». Es solo la escritura: el sentido es el mismo.",
    "origen": "regla",
    "regla": "solo-escritura"
+  },
+  "SP-29.32.1": {
+   "ref": "29:32",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «su nombre».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-29.33.1": {
+   "ref": "29:33",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «su nombre».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.1.1": {
+   "ref": "30:1",
+   "palabra": "אחותה",
+   "masoretico": "אחתה",
+   "texto": "El samaritano escribe «באחותה» donde el masorético escribe «באחתה». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.6.1": {
+   "ref": "30:6",
+   "palabra": "קולי",
+   "masoretico": "קלי",
+   "texto": "El samaritano escribe «בקולי» donde el masorético escribe «בקלי». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.8.1": {
+   "ref": "30:8",
+   "palabra": "נפתלי",
+   "masoretico": "נפתולי",
+   "texto": "El aparato da el samaritano como variante del mismo binyan: admite la lectura del masorético. «נפתלי» frente a «נפתולי», sin cambio de sentido.",
+   "origen": "regla",
+   "regla": "binyan-alternativo"
+  },
+  "SP-30.8.2": {
+   "ref": "30:8",
+   "palabra": "אחותי",
+   "masoretico": "אחתי",
+   "texto": "El samaritano escribe «אחותי» donde el masorético escribe «אחתי». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.8.3": {
+   "ref": "30:8",
+   "palabra": "וגמ",
+   "masoretico": "גמ",
+   "texto": "El samaritano lee וגם donde el masorético tiene una forma paralela.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.14.1": {
+   "ref": "30:14",
+   "palabra": "דודימ",
+   "masoretico": "דודאימ",
+   "texto": "El aparato lo da por fonética: el samaritano escribe «דודימ» y el masorético «דודאימ», pero el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-sin-sentido"
+  },
+  "SP-30.14.2": {
+   "ref": "30:14",
+   "palabra": "דודי",
+   "masoretico": "דודאי",
+   "texto": "El samaritano escribe «מדודי» donde el masorético escribe «מדודאי». Difiere en la pronunciación: solo cambian las letras de lectura (א ה ו י): se escribe distinto y se lee casi igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-30.14.3": {
+   "ref": "30:14",
+   "palabra": "בניכ",
+   "masoretico": "בנכ",
+   "texto": "El samaritano escribe «בניכ» donde el masorético escribe «בנכ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.15.1": {
+   "ref": "30:15",
+   "palabra": "קחתיכ",
+   "masoretico": "קחתכ",
+   "texto": "El aparato lo da por fonética: el samaritano escribe «קחתיכ» y el masorético «קחתכ», pero el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-sin-sentido"
+  },
+  "SP-30.15.2": {
+   "ref": "30:15",
+   "palabra": "קחתי",
+   "masoretico": "קחת",
+   "texto": "El samaritano escribe «ולקחתי» donde el masorético escribe «ולקחת». Difiere en la pronunciación: solo cambian las letras de lectura (א ה ו י): se escribe distinto y se lee casi igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-30.15.3": {
+   "ref": "30:15",
+   "palabra": "דודי",
+   "masoretico": "דודאי",
+   "texto": "El samaritano escribe «דודי» donde el masorético escribe «דודאי». Difiere en la pronunciación: solo cambian las letras de lectura (א ה ו י): se escribe distinto y se lee casi igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-30.15.4": {
+   "ref": "30:15",
+   "palabra": "עמיכ",
+   "masoretico": "עמכ",
+   "texto": "El samaritano escribe «עמיכ» donde el masorético escribe «עמכ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.15.5": {
+   "ref": "30:15",
+   "palabra": "דודי",
+   "masoretico": "דודאי",
+   "texto": "El samaritano escribe «דודי» donde el masorético escribe «דודאי». Difiere en la pronunciación: solo cambian las letras de lectura (א ה ו י): se escribe distinto y se lee casi igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-30.15.6": {
+   "ref": "30:15",
+   "palabra": "בניכ",
+   "masoretico": "בנכ",
+   "texto": "El samaritano escribe «בניכ» donde el masorético escribe «בנכ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.16.1": {
+   "ref": "30:16",
+   "palabra": "דודי",
+   "masoretico": "דודאי",
+   "texto": "El samaritano escribe «בדודי» donde el masorético escribe «בדודאי». Difiere en la pronunciación: solo cambian las letras de lectura (א ה ו י): se escribe distinto y se lee casi igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-30.20.1": {
+   "ref": "30:20",
+   "palabra": "זבולנ",
+   "masoretico": "זבלונ",
+   "texto": "El samaritano escribe el nombre «זבולנ» donde el masorético escribe «זבלונ»: cambia «ל» por «ו», «ו» por «ל». El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-30.26.1": {
+   "ref": "30:26",
+   "palabra": "ילידי",
+   "masoretico": "ילדי",
+   "texto": "El aparato lo da por morfología: el samaritano escribe «ילידי» y el masorético «ילדי», pero el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-sin-sentido"
+  },
+  "SP-30.29.1": {
+   "ref": "30:29",
+   "palabra": "מקניכ",
+   "masoretico": "מקנכ",
+   "texto": "El aparato da el samaritano como variante del mismo binyan: admite la lectura del masorético. «מקניכ» frente a «מקנכ», sin cambio de sentido.",
+   "origen": "regla",
+   "regla": "binyan-alternativo"
+  },
+  "SP-30.32.1": {
+   "ref": "30:32",
+   "palabra": "הסיר",
+   "masoretico": "הסר",
+   "texto": "El samaritano escribe «הסיר» donde el masorético escribe «הסר». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.32.2": {
+   "ref": "30:32",
+   "palabra": "נקוד",
+   "masoretico": "נקד",
+   "texto": "El samaritano escribe «נקוד» donde el masorético escribe «נקד». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.32.3": {
+   "ref": "30:32",
+   "palabra": "נקוד",
+   "masoretico": "נקד",
+   "texto": "El samaritano escribe «ונקוד» donde el masorético escribe «ונקד». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.33.1": {
+   "ref": "30:33",
+   "palabra": "צדיקתי",
+   "masoretico": "צדקתי",
+   "texto": "El aparato solo remite a otro verso. El samaritano escribe «צדיקתי» y el masorético «צדקתי»; no señala cambio de sentido.",
+   "origen": "aparato",
+   "regla": "aparato-solo-transcripcion"
+  },
+  "SP-30.33.2": {
+   "ref": "30:33",
+   "palabra": "נקוד",
+   "masoretico": "נקד",
+   "texto": "El samaritano escribe «נקוד» donde el masorético escribe «נקד». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.34.1": {
+   "ref": "30:34",
+   "palabra": "לא",
+   "masoretico": "לו",
+   "texto": "El samaritano lee «y he aquí, no sea según tu palabra» (והן לא … כדבריך); el masorético tiene הן לו … כדברך.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.34.2": {
+   "ref": "30:34",
+   "palabra": "יהיה",
+   "masoretico": "יהי",
+   "texto": "El samaritano escribe «יהיה» donde el masorético escribe «יהי». Difiere en la forma: es la forma larga frente a la breve, que se dice igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-30.35.1": {
+   "ref": "30:35",
+   "palabra": "עקודימ",
+   "masoretico": "עקדימ",
+   "texto": "El samaritano escribe «העקודימ» donde el masorético escribe «העקדימ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.35.2": {
+   "ref": "30:35",
+   "palabra": "טלואימ",
+   "masoretico": "טלאימ",
+   "texto": "El samaritano escribe «והטלואימ» donde el masorético escribe «והטלאימ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.35.3": {
+   "ref": "30:35",
+   "palabra": "נקודות",
+   "masoretico": "נקדות",
+   "texto": "El samaritano escribe «הנקודות» donde el masorético escribe «הנקדות». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.35.4": {
+   "ref": "30:35",
+   "palabra": "טלואות",
+   "masoretico": "טלאת",
+   "texto": "El samaritano escribe «והטלואות» donde el masorético escribe «והטלאת». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.36.1": {
+   "ref": "30:36",
+   "palabra": "בינמ",
+   "masoretico": "בינו",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.2": {
+   "ref": "30:36",
+   "palabra": "רעי",
+   "masoretico": "רעה",
+   "texto": "El samaritano escribe «רעי» donde el masorético escribe «רעה». Difiere en la pronunciación: solo cambian las letras de lectura (א ה ו י): se escribe distinto y se lee casi igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-30.36.3": {
+   "ref": "30:36",
+   "palabra": "ויאמר",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.4": {
+   "ref": "30:36",
+   "palabra": "מלאכ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.5": {
+   "ref": "30:36",
+   "palabra": "אלהימ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.6": {
+   "ref": "30:36",
+   "palabra": "אל",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.7": {
+   "ref": "30:36",
+   "palabra": "יעקב",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.8": {
+   "ref": "30:36",
+   "palabra": "בחלומ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.9": {
+   "ref": "30:36",
+   "palabra": "ויאמר",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.10": {
+   "ref": "30:36",
+   "palabra": "יעקב",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.11": {
+   "ref": "30:36",
+   "palabra": "ויאמר",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.12": {
+   "ref": "30:36",
+   "palabra": "הנני",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.13": {
+   "ref": "30:36",
+   "palabra": "ויאמר",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.14": {
+   "ref": "30:36",
+   "palabra": "שא",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.15": {
+   "ref": "30:36",
+   "palabra": "נא",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.16": {
+   "ref": "30:36",
+   "palabra": "עיניכ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.17": {
+   "ref": "30:36",
+   "palabra": "וראה",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.18": {
+   "ref": "30:36",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.19": {
+   "ref": "30:36",
+   "palabra": "כל",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.20": {
+   "ref": "30:36",
+   "palabra": "העתודימ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.21": {
+   "ref": "30:36",
+   "palabra": "העלימ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.22": {
+   "ref": "30:36",
+   "palabra": "על",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.23": {
+   "ref": "30:36",
+   "palabra": "הצאנ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.24": {
+   "ref": "30:36",
+   "palabra": "עקודימ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.25": {
+   "ref": "30:36",
+   "palabra": "נקודימ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.26": {
+   "ref": "30:36",
+   "palabra": "וברודימ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.27": {
+   "ref": "30:36",
+   "palabra": "כי",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.28": {
+   "ref": "30:36",
+   "palabra": "ראיתי",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.29": {
+   "ref": "30:36",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.30": {
+   "ref": "30:36",
+   "palabra": "כל",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.31": {
+   "ref": "30:36",
+   "palabra": "אשר",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.32": {
+   "ref": "30:36",
+   "palabra": "לבנ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.33": {
+   "ref": "30:36",
+   "palabra": "עשה",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.34": {
+   "ref": "30:36",
+   "palabra": "לכ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.35": {
+   "ref": "30:36",
+   "palabra": "אנכי",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.36": {
+   "ref": "30:36",
+   "palabra": "האל",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.37": {
+   "ref": "30:36",
+   "palabra": "בית",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.38": {
+   "ref": "30:36",
+   "palabra": "אל",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.39": {
+   "ref": "30:36",
+   "palabra": "אשר",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.40": {
+   "ref": "30:36",
+   "palabra": "משחת",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.41": {
+   "ref": "30:36",
+   "palabra": "שמ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.42": {
+   "ref": "30:36",
+   "palabra": "מצבה",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.43": {
+   "ref": "30:36",
+   "palabra": "ואשר",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.44": {
+   "ref": "30:36",
+   "palabra": "נדרת",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.45": {
+   "ref": "30:36",
+   "palabra": "לי",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.46": {
+   "ref": "30:36",
+   "palabra": "שמ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.47": {
+   "ref": "30:36",
+   "palabra": "נדר",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.48": {
+   "ref": "30:36",
+   "palabra": "ועתה",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.49": {
+   "ref": "30:36",
+   "palabra": "קומ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.50": {
+   "ref": "30:36",
+   "palabra": "צא",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.51": {
+   "ref": "30:36",
+   "palabra": "מנ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.52": {
+   "ref": "30:36",
+   "palabra": "הארצ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.53": {
+   "ref": "30:36",
+   "palabra": "הזאת",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.54": {
+   "ref": "30:36",
+   "palabra": "ושוב",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.55": {
+   "ref": "30:36",
+   "palabra": "אל",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.56": {
+   "ref": "30:36",
+   "palabra": "ארצ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.57": {
+   "ref": "30:36",
+   "palabra": "אביכ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.58": {
+   "ref": "30:36",
+   "palabra": "ואיטיב",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.36.59": {
+   "ref": "30:36",
+   "palabra": "עמכ",
+   "masoretico": "",
+   "texto": "El samaritano añade aquí el discurso del ángel de 'Elohim en sueño (paralelo a Gén 31:11-13 del masorético).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.38.1": {
+   "ref": "30:38",
+   "palabra": "רחטימ",
+   "masoretico": "רהטימ",
+   "texto": "El aparato lo da por fonética: el samaritano escribe «ברחטימ» y el masorético «ברהטימ», pero el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-sin-sentido"
+  },
+  "SP-30.38.2": {
+   "ref": "30:38",
+   "palabra": "תבאהנ",
+   "masoretico": "תבאנ",
+   "texto": "El samaritano escribe «תבאהנ» donde el masorético escribe «תבאנ». Difiere en la pronunciación: solo cambian las letras de lectura (א ה ו י): se escribe distinto y se lee casi igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-30.38.3": {
+   "ref": "30:38",
+   "palabra": "באהנ",
+   "masoretico": "באנ",
+   "texto": "El samaritano escribe «בבאהנ» donde el masorético escribe «בבאנ». Difiere en la pronunciación: solo cambian las letras de lectura (א ה ו י): se escribe distinto y se lee casi igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-30.39.1": {
+   "ref": "30:39",
+   "palabra": "על",
+   "masoretico": "אל",
+   "texto": "El samaritano lee על donde el masorético tiene una forma paralela.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.39.2": {
+   "ref": "30:39",
+   "palabra": "תלדנה",
+   "masoretico": "תלדנ",
+   "texto": "El samaritano escribe «ותלדנה» donde el masorético escribe «ותלדנ». Difiere en la forma: es la forma larga frente a la breve, que se dice igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-30.39.3": {
+   "ref": "30:39",
+   "palabra": "עקודימ",
+   "masoretico": "עקדימ",
+   "texto": "El samaritano escribe «עקודימ» donde el masorético escribe «עקדימ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.39.4": {
+   "ref": "30:39",
+   "palabra": "נקודימ",
+   "masoretico": "נקדימ",
+   "texto": "El samaritano escribe «נקודימ» donde el masorético escribe «נקדימ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.39.5": {
+   "ref": "30:39",
+   "palabra": "טלואימ",
+   "masoretico": "טלאימ",
+   "texto": "El samaritano escribe «וטלואימ» donde el masorético escribe «וטלאימ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.40.1": {
+   "ref": "30:40",
+   "palabra": "איל",
+   "masoretico": "אל",
+   "texto": "El samaritano lee «carnero» (איל); el masorético tiene אל («hacia»). La LXX también lee «carnero».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.40.2": {
+   "ref": "30:40",
+   "palabra": "עקוד",
+   "masoretico": "עקד",
+   "texto": "El samaritano escribe «עקוד» donde el masorético escribe «עקד». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.41.1": {
+   "ref": "30:41",
+   "palabra": "ו",
+   "masoretico": "ו",
+   "texto": "El samaritano lee ישים sin la conjunción ו del masorético.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-30.41.2": {
+   "ref": "30:41",
+   "palabra": "רחטימ",
+   "masoretico": "רהטימ",
+   "texto": "El samaritano escribe «ברחטימ» donde el masorético escribe «ברהטימ». Difiere en la pronunciación: cambia «ה» por «ח», dos guturales que el samaritano pronuncia igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-30.42.1": {
+   "ref": "30:42",
+   "palabra": "עטופימ",
+   "masoretico": "עטפימ",
+   "texto": "El samaritano escribe «העטופימ» donde el masorético escribe «העטפימ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.42.2": {
+   "ref": "30:42",
+   "palabra": "קשורימ",
+   "masoretico": "קשרימ",
+   "texto": "El samaritano escribe «והקשורימ» donde el masorético escribe «והקשרימ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-30.43.1": {
+   "ref": "30:43",
+   "palabra": "חמורימ",
+   "masoretico": "חמרימ",
+   "texto": "El samaritano escribe «וחמורימ» donde el masorético escribe «וחמרימ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
   }
  },
  "glosas": {
@@ -6146,9 +8338,9 @@
    "palabra": "להאיר",
    "masoretico": "",
    "es": "para alumbrar",
-   "razon": null,
+   "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-1.14.2"
   },
   "GL-1.14.2": {
    "ref": "1:14",
@@ -6157,16 +8349,16 @@
    "es": "sobre",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-1.14.3"
   },
   "GL-1.14.3": {
    "ref": "1:14",
    "palabra": "הארצ",
    "masoretico": "",
    "es": "la tierra",
-   "razon": null,
+   "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-1.14.4"
   },
   "GL-1.14.4": {
    "ref": "1:14",
@@ -6175,7 +8367,7 @@
    "es": "y",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-1.14.5"
   },
   "GL-1.22.1": {
    "ref": "1:22",
@@ -6310,7 +8502,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-2.9.2"
   },
   "GL-2.12.1": {
    "ref": "2:12",
@@ -6337,7 +8529,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-2.19.1"
   },
   "GL-2.21.1": {
    "ref": "2:21",
@@ -6373,7 +8565,7 @@
    "es": "de ellos dos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-2.24.2"
   },
   "GL-2.25.1": {
    "ref": "2:25",
@@ -6544,7 +8736,7 @@
    "es": "vamos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-4.8.1"
   },
   "GL-4.8.2": {
    "ref": "4:8",
@@ -6553,7 +8745,7 @@
    "es": "al",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-4.8.2"
   },
   "GL-4.8.3": {
    "ref": "4:8",
@@ -6562,7 +8754,7 @@
    "es": "campo",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-4.8.3"
   },
   "GL-4.9.1": {
    "ref": "4:9",
@@ -6625,7 +8817,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-4.17.1"
   },
   "GL-4.25.1": {
    "ref": "4:25",
@@ -7012,7 +9204,7 @@
    "es": "que",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-6.20.4"
   },
   "GL-6.20.6": {
    "ref": "6:20",
@@ -7028,9 +9220,9 @@
    "palabra": "על",
    "masoretico": "",
    "es": "sobre",
-   "razon": null,
+   "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-6.20.5"
   },
   "GL-6.20.8": {
    "ref": "6:20",
@@ -7039,7 +9231,7 @@
    "es": "según sus especies",
    "razon": "fijado",
    "caso": "cambia",
-   "nota": "SP-6.20.4"
+   "nota": "SP-6.20.6"
   },
   "GL-7.1.1": {
    "ref": "7:1",
@@ -7129,7 +9321,7 @@
    "es": "las puras",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-7.3.2"
   },
   "GL-7.3.3": {
    "ref": "7:3",
@@ -7336,7 +9528,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-8.9.1"
   },
   "GL-8.11.1": {
    "ref": "8:11",
@@ -7642,7 +9834,7 @@
    "es": "que",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-9.15.3"
   },
   "GL-9.15.3": {
    "ref": "9:15",
@@ -7651,7 +9843,7 @@
    "es": "con ustedes",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-9.15.4"
   },
   "GL-9.15.4": {
    "ref": "9:15",
@@ -7957,7 +10149,7 @@
    "es": "islas",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-10.32.2"
   },
   "GL-10.32.3": {
    "ref": "10:32",
@@ -8020,7 +10212,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.7.3"
   },
   "GL-11.8.1": {
    "ref": "11:8",
@@ -8029,7 +10221,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.8.2"
   },
   "GL-11.8.2": {
    "ref": "11:8",
@@ -8038,7 +10230,7 @@
    "es": "y",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.8.3"
   },
   "GL-11.8.3": {
    "ref": "11:8",
@@ -8047,7 +10239,7 @@
    "es": "la torre",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.8.4"
   },
   "GL-11.9.1": {
    "ref": "11:9",
@@ -8056,7 +10248,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.9.1"
   },
   "GL-11.10.1": {
    "ref": "11:10",
@@ -8074,7 +10266,7 @@
    "es": "y fueron",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.11.2"
   },
   "GL-11.11.2": {
    "ref": "11:11",
@@ -8083,7 +10275,7 @@
    "es": "todos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.11.3"
   },
   "GL-11.11.3": {
    "ref": "11:11",
@@ -8092,7 +10284,7 @@
    "es": "los días de",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.11.4"
   },
   "GL-11.11.4": {
    "ref": "11:11",
@@ -8101,7 +10293,7 @@
    "es": "Shem",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.11.5"
   },
   "GL-11.11.5": {
    "ref": "11:11",
@@ -8110,7 +10302,7 @@
    "es": "seis",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.11.6"
   },
   "GL-11.11.6": {
    "ref": "11:11",
@@ -8119,7 +10311,7 @@
    "es": "cientos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.11.7"
   },
   "GL-11.11.7": {
    "ref": "11:11",
@@ -8128,7 +10320,7 @@
    "es": "años",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.11.8"
   },
   "GL-11.11.8": {
    "ref": "11:11",
@@ -8137,7 +10329,7 @@
    "es": "y murió",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.11.9"
   },
   "GL-11.12.1": {
    "ref": "11:12",
@@ -8164,7 +10356,7 @@
    "es": "y fueron",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.13.3"
   },
   "GL-11.13.3": {
    "ref": "11:13",
@@ -8173,7 +10365,7 @@
    "es": "todos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.13.4"
   },
   "GL-11.13.4": {
    "ref": "11:13",
@@ -8182,7 +10374,7 @@
    "es": "los días de",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.13.5"
   },
   "GL-11.13.5": {
    "ref": "11:13",
@@ -8191,7 +10383,7 @@
    "es": "'Arpajshad",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.13.6"
   },
   "GL-11.13.6": {
    "ref": "11:13",
@@ -8200,7 +10392,7 @@
    "es": "ocho",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.13.7"
   },
   "GL-11.13.7": {
    "ref": "11:13",
@@ -8209,7 +10401,7 @@
    "es": "y treinta",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.13.8"
   },
   "GL-11.13.8": {
    "ref": "11:13",
@@ -8218,7 +10410,7 @@
    "es": "años",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.13.9"
   },
   "GL-11.13.9": {
    "ref": "11:13",
@@ -8227,7 +10419,7 @@
    "es": "y cuatro",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.13.10"
   },
   "GL-11.13.10": {
    "ref": "11:13",
@@ -8236,7 +10428,7 @@
    "es": "cientos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.13.11"
   },
   "GL-11.13.11": {
    "ref": "11:13",
@@ -8245,7 +10437,7 @@
    "es": "años",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.13.12"
   },
   "GL-11.13.12": {
    "ref": "11:13",
@@ -8254,7 +10446,7 @@
    "es": "y murió",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.13.13"
   },
   "GL-11.14.1": {
    "ref": "11:14",
@@ -8308,7 +10500,7 @@
    "es": "y fueron",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.15.3"
   },
   "GL-11.15.3": {
    "ref": "11:15",
@@ -8317,7 +10509,7 @@
    "es": "todos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.15.4"
   },
   "GL-11.15.4": {
    "ref": "11:15",
@@ -8326,7 +10518,7 @@
    "es": "los días de",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.15.5"
   },
   "GL-11.15.5": {
    "ref": "11:15",
@@ -8335,7 +10527,7 @@
    "es": "Shélaj",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.15.6"
   },
   "GL-11.15.6": {
    "ref": "11:15",
@@ -8344,7 +10536,7 @@
    "es": "tres",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.15.7"
   },
   "GL-11.15.7": {
    "ref": "11:15",
@@ -8353,7 +10545,7 @@
    "es": "y treinta",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.15.8"
   },
   "GL-11.15.8": {
    "ref": "11:15",
@@ -8362,7 +10554,7 @@
    "es": "años",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.15.9"
   },
   "GL-11.15.9": {
    "ref": "11:15",
@@ -8371,7 +10563,7 @@
    "es": "y cuatro",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.15.10"
   },
   "GL-11.15.10": {
    "ref": "11:15",
@@ -8380,7 +10572,7 @@
    "es": "cientos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.15.11"
   },
   "GL-11.15.11": {
    "ref": "11:15",
@@ -8389,7 +10581,7 @@
    "es": "años",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.15.12"
   },
   "GL-11.15.12": {
    "ref": "11:15",
@@ -8398,7 +10590,7 @@
    "es": "y murió",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.15.13"
   },
   "GL-11.16.1": {
    "ref": "11:16",
@@ -8434,7 +10626,7 @@
    "es": "y fueron",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.17.6"
   },
   "GL-11.17.4": {
    "ref": "11:17",
@@ -8443,7 +10635,7 @@
    "es": "todos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.17.7"
   },
   "GL-11.17.5": {
    "ref": "11:17",
@@ -8452,7 +10644,7 @@
    "es": "los días de",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.17.8"
   },
   "GL-11.17.6": {
    "ref": "11:17",
@@ -8461,7 +10653,7 @@
    "es": "'Éver",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.17.9"
   },
   "GL-11.17.7": {
    "ref": "11:17",
@@ -8470,7 +10662,7 @@
    "es": "cuatro",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.17.10"
   },
   "GL-11.17.8": {
    "ref": "11:17",
@@ -8479,7 +10671,7 @@
    "es": "años",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.17.11"
   },
   "GL-11.17.9": {
    "ref": "11:17",
@@ -8488,7 +10680,7 @@
    "es": "y cuatro",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.17.12"
   },
   "GL-11.17.10": {
    "ref": "11:17",
@@ -8497,7 +10689,7 @@
    "es": "cientos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.17.13"
   },
   "GL-11.17.11": {
    "ref": "11:17",
@@ -8506,7 +10698,7 @@
    "es": "años",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.17.14"
   },
   "GL-11.17.12": {
    "ref": "11:17",
@@ -8515,7 +10707,7 @@
    "es": "y murió",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.17.15"
   },
   "GL-11.18.1": {
    "ref": "11:18",
@@ -8551,7 +10743,7 @@
    "es": "y fueron",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.19.3"
   },
   "GL-11.19.3": {
    "ref": "11:19",
@@ -8560,7 +10752,7 @@
    "es": "todos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.19.4"
   },
   "GL-11.19.4": {
    "ref": "11:19",
@@ -8569,7 +10761,7 @@
    "es": "los días de",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.19.5"
   },
   "GL-11.19.5": {
    "ref": "11:19",
@@ -8578,7 +10770,7 @@
    "es": "Péleg",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.19.6"
   },
   "GL-11.19.6": {
    "ref": "11:19",
@@ -8587,7 +10779,7 @@
    "es": "nueve",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.19.7"
   },
   "GL-11.19.7": {
    "ref": "11:19",
@@ -8596,7 +10788,7 @@
    "es": "y treinta",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.19.8"
   },
   "GL-11.19.8": {
    "ref": "11:19",
@@ -8605,7 +10797,7 @@
    "es": "y doscientos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.19.9"
   },
   "GL-11.19.9": {
    "ref": "11:19",
@@ -8614,7 +10806,7 @@
    "es": "años",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.19.10"
   },
   "GL-11.19.10": {
    "ref": "11:19",
@@ -8623,7 +10815,7 @@
    "es": "y murió",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.19.11"
   },
   "GL-11.20.1": {
    "ref": "11:20",
@@ -8650,7 +10842,7 @@
    "es": "y fueron",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.21.3"
   },
   "GL-11.21.3": {
    "ref": "11:21",
@@ -8659,7 +10851,7 @@
    "es": "todos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.21.4"
   },
   "GL-11.21.4": {
    "ref": "11:21",
@@ -8668,7 +10860,7 @@
    "es": "los días de",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.21.5"
   },
   "GL-11.21.5": {
    "ref": "11:21",
@@ -8677,7 +10869,7 @@
    "es": "Re'ú",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.21.6"
   },
   "GL-11.21.6": {
    "ref": "11:21",
@@ -8686,7 +10878,7 @@
    "es": "nueve",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.21.7"
   },
   "GL-11.21.7": {
    "ref": "11:21",
@@ -8695,7 +10887,7 @@
    "es": "y treinta",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.21.8"
   },
   "GL-11.21.8": {
    "ref": "11:21",
@@ -8704,7 +10896,7 @@
    "es": "y doscientos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.21.9"
   },
   "GL-11.21.9": {
    "ref": "11:21",
@@ -8713,7 +10905,7 @@
    "es": "años",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.21.10"
   },
   "GL-11.21.10": {
    "ref": "11:21",
@@ -8722,7 +10914,7 @@
    "es": "y murió",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.21.11"
   },
   "GL-11.22.1": {
    "ref": "11:22",
@@ -8758,7 +10950,7 @@
    "es": "y fueron",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.23.3"
   },
   "GL-11.23.3": {
    "ref": "11:23",
@@ -8767,7 +10959,7 @@
    "es": "todos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.23.4"
   },
   "GL-11.23.4": {
    "ref": "11:23",
@@ -8776,7 +10968,7 @@
    "es": "los días de",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.23.5"
   },
   "GL-11.23.5": {
    "ref": "11:23",
@@ -8785,7 +10977,7 @@
    "es": "Serug",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.23.6"
   },
   "GL-11.23.6": {
    "ref": "11:23",
@@ -8794,7 +10986,7 @@
    "es": "treinta",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.23.7"
   },
   "GL-11.23.7": {
    "ref": "11:23",
@@ -8803,7 +10995,7 @@
    "es": "años",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.23.8"
   },
   "GL-11.23.8": {
    "ref": "11:23",
@@ -8812,7 +11004,7 @@
    "es": "y doscientos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.23.9"
   },
   "GL-11.23.9": {
    "ref": "11:23",
@@ -8821,7 +11013,7 @@
    "es": "años",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.23.10"
   },
   "GL-11.23.10": {
    "ref": "11:23",
@@ -8830,7 +11022,7 @@
    "es": "y murió",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.23.11"
   },
   "GL-11.24.1": {
    "ref": "11:24",
@@ -8884,7 +11076,7 @@
    "es": "y fueron",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.25.9"
   },
   "GL-11.25.6": {
    "ref": "11:25",
@@ -8893,7 +11085,7 @@
    "es": "todos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.25.10"
   },
   "GL-11.25.7": {
    "ref": "11:25",
@@ -8902,7 +11094,7 @@
    "es": "los días de",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.25.11"
   },
   "GL-11.25.8": {
    "ref": "11:25",
@@ -8911,7 +11103,7 @@
    "es": "Najor",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.25.12"
   },
   "GL-11.25.9": {
    "ref": "11:25",
@@ -8920,7 +11112,7 @@
    "es": "ocho",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.25.13"
   },
   "GL-11.25.10": {
    "ref": "11:25",
@@ -8929,7 +11121,7 @@
    "es": "y cuarenta",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.25.14"
   },
   "GL-11.25.11": {
    "ref": "11:25",
@@ -8938,7 +11130,7 @@
    "es": "años",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.25.15"
   },
   "GL-11.25.12": {
    "ref": "11:25",
@@ -8947,7 +11139,7 @@
    "es": "y cien",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.25.16"
   },
   "GL-11.25.13": {
    "ref": "11:25",
@@ -8956,7 +11148,7 @@
    "es": "años",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.25.17"
   },
   "GL-11.25.14": {
    "ref": "11:25",
@@ -8965,7 +11157,7 @@
    "es": "y murió",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.25.18"
   },
   "GL-11.27.1": {
    "ref": "11:27",
@@ -8992,7 +11184,7 @@
    "es": "y",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-11.31.1"
   },
   "GL-11.31.2": {
    "ref": "11:31",
@@ -9001,7 +11193,7 @@
    "es": "Milkáh",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": "SP-11.31.1"
+   "nota": "SP-11.31.2"
   },
   "GL-11.31.3": {
    "ref": "11:31",
@@ -9019,7 +11211,7 @@
    "es": "y Najor",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": "SP-11.31.2"
+   "nota": "SP-11.31.3"
   },
   "GL-11.31.5": {
    "ref": "11:31",
@@ -9028,7 +11220,7 @@
    "es": "sus hijos",
    "razon": "fijado",
    "caso": "cambia",
-   "nota": "SP-11.31.3"
+   "nota": "SP-11.31.4"
   },
   "GL-11.31.6": {
    "ref": "11:31",
@@ -9037,7 +11229,7 @@
    "es": "sacó",
    "razon": "fijado",
    "caso": "cambia",
-   "nota": "SP-11.31.4"
+   "nota": "SP-11.31.5"
   },
   "GL-11.31.7": {
    "ref": "11:31",
@@ -9046,7 +11238,7 @@
    "es": "a ellos",
    "razon": "fijado",
    "caso": "cambia",
-   "nota": "SP-11.31.5"
+   "nota": "SP-11.31.6"
   },
   "GL-11.32.1": {
    "ref": "11:32",
@@ -9082,7 +11274,7 @@
    "es": "a él",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-12.7.1"
   },
   "GL-12.9.1": {
    "ref": "12:9",
@@ -9118,7 +11310,7 @@
    "es": "ganado",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-12.16.1"
   },
   "GL-12.16.3": {
    "ref": "12:16",
@@ -9127,7 +11319,7 @@
    "es": "pesado",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-12.16.2"
   },
   "GL-12.16.4": {
    "ref": "12:16",
@@ -9136,7 +11328,7 @@
    "es": "en gran manera",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-12.16.3"
   },
   "GL-12.16.5": {
    "ref": "12:16",
@@ -9163,7 +11355,7 @@
    "es": "asnos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": "SP-12.16.3"
+   "nota": "SP-12.16.6"
   },
   "GL-12.19.1": {
    "ref": "12:19",
@@ -9179,18 +11371,18 @@
    "palabra": "ולוט",
    "masoretico": "",
    "es": "y Lot",
-   "razon": null,
+   "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-12.20.1"
   },
   "GL-12.20.2": {
    "ref": "12:20",
    "palabra": "עמו",
    "masoretico": "",
    "es": "con él",
-   "razon": null,
+   "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-12.20.2"
   },
   "GL-13.6.1": {
    "ref": "13:6",
@@ -9370,7 +11562,7 @@
    "es": "rey de",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-14.10.5"
   },
   "GL-14.10.2": {
    "ref": "14:10",
@@ -9397,7 +11589,7 @@
    "es": "todo",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-14.12.1"
   },
   "GL-14.12.2": {
    "ref": "14:12",
@@ -9406,7 +11598,7 @@
    "es": "se fue",
    "razon": "fijado",
    "caso": "cambia",
-   "nota": "SP-14.12.2"
+   "nota": "SP-14.12.3"
   },
   "GL-14.14.1": {
    "ref": "14:14",
@@ -9442,7 +11634,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-14.19.2"
   },
   "GL-14.19.3": {
    "ref": "14:19",
@@ -9451,7 +11643,7 @@
    "es": "'Avram",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": "SP-14.19.2"
+   "nota": "SP-14.19.3"
   },
   "GL-14.22.1": {
    "ref": "14:22",
@@ -9460,7 +11652,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-14.22.2"
   },
   "GL-14.22.2": {
    "ref": "14:22",
@@ -9469,7 +11661,7 @@
    "es": "'Elohim",
    "razon": "fijado",
    "caso": "cambia",
-   "nota": "SP-14.22.2"
+   "nota": "SP-14.22.3"
   },
   "GL-14.23.1": {
    "ref": "14:23",
@@ -9568,7 +11760,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-15.10.1"
   },
   "GL-15.10.3": {
    "ref": "15:10",
@@ -9577,7 +11769,7 @@
    "es": "las aves",
    "razon": "fijado",
    "caso": "cambia",
-   "nota": "SP-15.10.1"
+   "nota": "SP-15.10.2"
   },
   "GL-15.11.1": {
    "ref": "15:11",
@@ -9631,7 +11823,7 @@
    "es": "y",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-15.21.1"
   },
   "GL-15.21.2": {
    "ref": "15:21",
@@ -9640,7 +11832,7 @@
    "es": "el Jiví",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-15.21.2"
   },
   "GL-16.8.1": {
    "ref": "16:8",
@@ -9667,7 +11859,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-16.11.1"
   },
   "GL-16.12.1": {
    "ref": "16:12",
@@ -9721,7 +11913,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-16.15.1"
   },
   "GL-17.4.1": {
    "ref": "17:4",
@@ -9809,9 +12001,9 @@
    "palabra": "ביומ",
    "masoretico": "",
    "es": "en el día",
-   "razon": null,
+   "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-17.14.1"
   },
   "GL-17.14.3": {
    "ref": "17:14",
@@ -9820,7 +12012,7 @@
    "es": "octavo",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-17.14.2"
   },
   "GL-17.16.1": {
    "ref": "17:16",
@@ -9874,7 +12066,7 @@
    "es": "he aquí",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-17.19.1"
   },
   "GL-17.24.1": {
    "ref": "17:24",
@@ -9901,7 +12093,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-17.24.2"
   },
   "GL-17.25.1": {
    "ref": "17:25",
@@ -9991,7 +12183,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-18.8.1"
   },
   "GL-18.8.3": {
    "ref": "18:8",
@@ -10018,7 +12210,7 @@
    "es": "a ella",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-18.15.1"
   },
   "GL-18.16.1": {
    "ref": "18:16",
@@ -10117,7 +12309,7 @@
    "es": "a él",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-18.29.1"
   },
   "GL-18.29.2": {
    "ref": "18:29",
@@ -10126,7 +12318,7 @@
    "es": "destruiré",
    "razon": "fijado",
    "caso": "cambia",
-   "nota": "SP-18.29.1"
+   "nota": "SP-18.29.2"
   },
   "GL-18.30.1": {
    "ref": "18:30",
@@ -10189,7 +12381,7 @@
    "es": "también",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-19.9.2"
   },
   "GL-19.10.1": {
    "ref": "19:10",
@@ -10225,7 +12417,7 @@
    "es": "este",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-19.12.4"
   },
   "GL-19.13.1": {
    "ref": "19:13",
@@ -10340,9 +12532,9 @@
    "palabra": "עמו",
    "masoretico": "",
    "es": "con él",
-   "razon": null,
+   "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-19.30.3"
   },
   "GL-19.32.1": {
    "ref": "19:32",
@@ -10405,7 +12597,7 @@
    "es": "causa de",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-20.3.1"
   },
   "GL-20.5.1": {
    "ref": "20:5",
@@ -10432,7 +12624,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-20.7.2"
   },
   "GL-20.8.1": {
    "ref": "20:8",
@@ -10441,7 +12633,7 @@
    "es": "todos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-20.8.1"
   },
   "GL-20.8.2": {
    "ref": "20:8",
@@ -10468,7 +12660,7 @@
    "es": "porque",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-20.11.1"
   },
   "GL-20.11.2": {
    "ref": "20:11",
@@ -10477,7 +12669,7 @@
    "es": "temí",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-20.11.2"
   },
   "GL-20.12.1": {
    "ref": "20:12",
@@ -10549,7 +12741,7 @@
    "es": "y de la tierra de",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-20.13.1"
   },
   "GL-20.13.3": {
    "ref": "20:13",
@@ -10558,7 +12750,7 @@
    "es": "mi parentela",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-20.13.2"
   },
   "GL-20.14.1": {
    "ref": "20:14",
@@ -10567,7 +12759,7 @@
    "es": "mil",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-20.14.1"
   },
   "GL-20.14.2": {
    "ref": "20:14",
@@ -10576,7 +12768,7 @@
    "es": "plata",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-20.14.2"
   },
   "GL-20.14.3": {
    "ref": "20:14",
@@ -10585,7 +12777,7 @@
    "es": "y rebaño",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-20.14.3"
   },
   "GL-20.16.1": {
    "ref": "20:16",
@@ -10657,7 +12849,7 @@
    "es": "a él",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-21.7.1"
   },
   "GL-21.8.1": {
    "ref": "21:8",
@@ -10666,7 +12858,7 @@
    "es": "su hijo",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-21.8.1"
   },
   "GL-21.10.1": {
    "ref": "21:10",
@@ -10675,7 +12867,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-21.10.1"
   },
   "GL-21.10.2": {
    "ref": "21:10",
@@ -10693,7 +12885,7 @@
    "es": "esta",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-21.13.1"
   },
   "GL-21.13.2": {
    "ref": "21:13",
@@ -10702,7 +12894,7 @@
    "es": "grande",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-21.13.2"
   },
   "GL-21.16.1": {
    "ref": "21:16",
@@ -10799,7 +12991,7 @@
    "palabra": "אברהמ",
    "masoretico": "",
    "es": "'Avraham",
-   "razon": null,
+   "razon": "fijado",
    "caso": "anexa",
    "nota": "SP-21.30.1"
   },
@@ -10882,7 +13074,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-22.14.1"
   },
   "GL-22.14.2": {
    "ref": "22:14",
@@ -10900,7 +13092,7 @@
    "es": "de mí",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-22.16.2"
   },
   "GL-22.17.1": {
    "ref": "22:17",
@@ -10954,7 +13146,7 @@
    "es": "al",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-23.2.2"
   },
   "GL-23.2.2": {
    "ref": "23:2",
@@ -10963,7 +13155,7 @@
    "es": "valle",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-23.2.3"
   },
   "GL-23.3.1": {
    "ref": "23:3",
@@ -10981,7 +13173,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-23.4.1"
   },
   "GL-23.4.2": {
    "ref": "23:4",
@@ -11044,7 +13236,7 @@
    "es": "Jití",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-23.8.3"
   },
   "GL-23.11.1": {
    "ref": "23:11",
@@ -11107,7 +13299,7 @@
    "es": "si",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-24.4.1"
   },
   "GL-24.8.1": {
    "ref": "24:8",
@@ -11134,7 +13326,7 @@
    "es": "'Avraham",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-24.14.4"
   },
   "GL-24.15.1": {
    "ref": "24:15",
@@ -11143,7 +13335,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-24.15.1"
   },
   "GL-24.15.2": {
    "ref": "24:15",
@@ -11152,7 +13344,7 @@
    "es": "su corazón",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-24.15.2"
   },
   "GL-24.20.1": {
    "ref": "24:20",
@@ -11197,7 +13389,7 @@
    "es": "abrió paso",
    "razon": "el masorético pregunta (he interrogativo) y el samaritano enuncia",
    "caso": "cambia",
-   "nota": null
+   "nota": "SP-24.21.1"
   },
   "GL-24.22.1": {
    "ref": "24:22",
@@ -11206,7 +13398,7 @@
    "es": "y puso",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-24.22.1"
   },
   "GL-24.22.2": {
    "ref": "24:22",
@@ -11215,7 +13407,7 @@
    "es": "sobre",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-24.22.2"
   },
   "GL-24.22.3": {
    "ref": "24:22",
@@ -11224,7 +13416,7 @@
    "es": "su nariz",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-24.22.3"
   },
   "GL-24.23.1": {
    "ref": "24:23",
@@ -11251,7 +13443,7 @@
    "es": "'Avraham",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-24.27.1"
   },
   "GL-24.27.2": {
    "ref": "24:27",
@@ -11359,7 +13551,7 @@
    "es": "un poco de",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-24.45.1"
   },
   "GL-24.45.3": {
    "ref": "24:45",
@@ -11368,7 +13560,7 @@
    "es": "agua",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-24.45.2"
   },
   "GL-24.45.4": {
    "ref": "24:45",
@@ -11377,7 +13569,7 @@
    "es": "de tu cántaro",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-24.45.3"
   },
   "GL-24.49.1": {
    "ref": "24:49",
@@ -11467,7 +13659,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-24.56.2"
   },
   "GL-24.56.2": {
    "ref": "24:56",
@@ -11548,7 +13740,7 @@
    "es": "su hijo",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-25.5.1"
   },
   "GL-25.8.1": {
    "ref": "25:8",
@@ -11557,7 +13749,7 @@
    "es": "de días",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-25.8.1"
   },
   "GL-25.8.2": {
    "ref": "25:8",
@@ -11674,7 +13866,7 @@
    "es": "tu padre",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-26.5.1"
   },
   "GL-26.7.1": {
    "ref": "26:7",
@@ -11701,7 +13893,7 @@
    "es": "ella",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-26.7.3"
   },
   "GL-26.8.1": {
    "ref": "26:8",
@@ -11917,7 +14109,7 @@
    "es": "lleno",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-27.27.2"
   },
   "GL-27.28.1": {
    "ref": "27:28",
@@ -11962,7 +14154,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-27.35.1"
   },
   "GL-27.36.1": {
    "ref": "27:36",
@@ -12025,7 +14217,7 @@
    "es": "tu padre",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-28.4.1"
   },
   "GL-28.4.2": {
    "ref": "28:4",
@@ -12043,7 +14235,7 @@
    "es": "Hashem",
    "razon": "fijado",
    "caso": "cambia",
-   "nota": "SP-28.4.1"
+   "nota": "SP-28.4.2"
   },
   "GL-28.6.1": {
    "ref": "28:6",
@@ -12124,7 +14316,7 @@
    "es": "a ellos",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-29.7.1"
   },
   "GL-29.8.1": {
    "ref": "29:8",
@@ -12160,7 +14352,7 @@
    "es": "Ya'aqov",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-29.23.1"
   },
   "GL-29.24.1": {
    "ref": "29:24",
@@ -12196,7 +14388,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-29.32.1"
   },
   "GL-29.33.1": {
    "ref": "29:33",
@@ -12205,7 +14397,7 @@
    "es": "a",
    "razon": "fijado",
    "caso": "anexa",
-   "nota": null
+   "nota": "SP-29.33.1"
   },
   "GL-29.34.1": {
    "ref": "29:34",
@@ -12215,9 +14407,765 @@
    "razon": "fijado",
    "caso": "mismo",
    "nota": null
+  },
+  "GL-30.2.1": {
+   "ref": "30:2",
+   "palabra": "ממעיכ",
+   "masoretico": "ממכ",
+   "es": "tus entrañas",
+   "razon": null,
+   "caso": "cambia",
+   "nota": null
+  },
+  "GL-30.3.1": {
+   "ref": "30:3",
+   "palabra": "ברכי",
+   "masoretico": "ברכי",
+   "es": "mis rodillas",
+   "razon": null,
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-30.8.1": {
+   "ref": "30:8",
+   "palabra": "וגמ",
+   "masoretico": "גמ",
+   "es": "y también",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-30.8.3"
+  },
+  "GL-30.8.2": {
+   "ref": "30:8",
+   "palabra": "את",
+   "masoretico": "",
+   "es": "a",
+   "razon": null,
+   "caso": "anexa",
+   "nota": null
+  },
+  "GL-30.11.1": {
+   "ref": "30:11",
+   "palabra": "בגד",
+   "masoretico": "גד",
+   "es": "vestido",
+   "razon": null,
+   "caso": "cambia",
+   "nota": null
+  },
+  "GL-30.16.1": {
+   "ref": "30:16",
+   "palabra": "הלילה",
+   "masoretico": "",
+   "es": "noche",
+   "razon": null,
+   "caso": "anexa",
+   "nota": null
+  },
+  "GL-30.16.2": {
+   "ref": "30:16",
+   "palabra": "ההוא",
+   "masoretico": "הוא",
+   "es": "aquella",
+   "razon": null,
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-30.18.1": {
+   "ref": "30:18",
+   "palabra": "את",
+   "masoretico": "",
+   "es": "a",
+   "razon": null,
+   "caso": "anexa",
+   "nota": null
+  },
+  "GL-30.25.1": {
+   "ref": "30:25",
+   "palabra": "",
+   "masoretico": "ארצי",
+   "es": "mi tierra",
+   "razon": null,
+   "caso": "vocales",
+   "nota": null
+  },
+  "GL-30.25.2": {
+   "ref": "30:25",
+   "palabra": "ואל",
+   "masoretico": "",
+   "es": "a",
+   "razon": "aprendizaje",
+   "caso": "anexa",
+   "nota": null
+  },
+  "GL-30.25.3": {
+   "ref": "30:25",
+   "palabra": "ארצי",
+   "masoretico": "",
+   "es": "mi tierra",
+   "razon": "anexo: F-T «and to my country»",
+   "caso": "anexa",
+   "nota": null
+  },
+  "GL-30.26.1": {
+   "ref": "30:26",
+   "palabra": "אתכ",
+   "masoretico": "אתכ",
+   "es": "para ti",
+   "razon": null,
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-30.31.1": {
+   "ref": "30:31",
+   "palabra": "את",
+   "masoretico": "",
+   "es": "a",
+   "razon": null,
+   "caso": "anexa",
+   "nota": null
+  },
+  "GL-30.33.1": {
+   "ref": "30:33",
+   "palabra": "יבוא",
+   "masoretico": "תבוא",
+   "es": "vengas",
+   "razon": null,
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-30.34.1": {
+   "ref": "30:34",
+   "palabra": "והנ",
+   "masoretico": "הנ",
+   "es": "he aquí",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-30.34.2": {
+   "ref": "30:34",
+   "palabra": "לא",
+   "masoretico": "לו",
+   "es": "no",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-30.34.1"
+  },
+  "GL-30.34.3": {
+   "ref": "30:34",
+   "palabra": "דבריכ",
+   "masoretico": "דברכ",
+   "es": "tu palabra",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-30.36.1": {
+   "ref": "30:36",
+   "palabra": "בינמ",
+   "masoretico": "בינו",
+   "es": "entre ellos",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-30.36.1"
+  },
+  "GL-30.36.2": {
+   "ref": "30:36",
+   "palabra": "נותרת",
+   "masoretico": "נותרת",
+   "es": "restantes",
+   "razon": null,
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-30.36.3": {
+   "ref": "30:36",
+   "palabra": "ויאמר",
+   "masoretico": "",
+   "es": "y dijo",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.3"
+  },
+  "GL-30.36.4": {
+   "ref": "30:36",
+   "palabra": "מלאכ",
+   "masoretico": "",
+   "es": "el ángel de",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.4"
+  },
+  "GL-30.36.5": {
+   "ref": "30:36",
+   "palabra": "אלהימ",
+   "masoretico": "",
+   "es": "'Elohim",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.5"
+  },
+  "GL-30.36.6": {
+   "ref": "30:36",
+   "palabra": "אל",
+   "masoretico": "",
+   "es": "a",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.6"
+  },
+  "GL-30.36.7": {
+   "ref": "30:36",
+   "palabra": "יעקב",
+   "masoretico": "",
+   "es": "Ya'aqov",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.7"
+  },
+  "GL-30.36.8": {
+   "ref": "30:36",
+   "palabra": "בחלומ",
+   "masoretico": "",
+   "es": "en sueño",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.8"
+  },
+  "GL-30.36.9": {
+   "ref": "30:36",
+   "palabra": "ויאמר",
+   "masoretico": "",
+   "es": "y dijo",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.9"
+  },
+  "GL-30.36.10": {
+   "ref": "30:36",
+   "palabra": "יעקב",
+   "masoretico": "",
+   "es": "Ya'aqov",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.10"
+  },
+  "GL-30.36.11": {
+   "ref": "30:36",
+   "palabra": "ויאמר",
+   "masoretico": "",
+   "es": "y dijo",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.11"
+  },
+  "GL-30.36.12": {
+   "ref": "30:36",
+   "palabra": "הנני",
+   "masoretico": "",
+   "es": "heme aquí",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.12"
+  },
+  "GL-30.36.13": {
+   "ref": "30:36",
+   "palabra": "ויאמר",
+   "masoretico": "",
+   "es": "y dijo",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.13"
+  },
+  "GL-30.36.14": {
+   "ref": "30:36",
+   "palabra": "שא",
+   "masoretico": "",
+   "es": "alza",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.14"
+  },
+  "GL-30.36.15": {
+   "ref": "30:36",
+   "palabra": "נא",
+   "masoretico": "",
+   "es": "ahora",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.15"
+  },
+  "GL-30.36.16": {
+   "ref": "30:36",
+   "palabra": "עיניכ",
+   "masoretico": "",
+   "es": "tus ojos",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.16"
+  },
+  "GL-30.36.17": {
+   "ref": "30:36",
+   "palabra": "וראה",
+   "masoretico": "",
+   "es": "y mira",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.17"
+  },
+  "GL-30.36.18": {
+   "ref": "30:36",
+   "palabra": "את",
+   "masoretico": "",
+   "es": "a",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.18"
+  },
+  "GL-30.36.19": {
+   "ref": "30:36",
+   "palabra": "כל",
+   "masoretico": "",
+   "es": "todos",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.19"
+  },
+  "GL-30.36.20": {
+   "ref": "30:36",
+   "palabra": "העתודימ",
+   "masoretico": "",
+   "es": "los machos",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.20"
+  },
+  "GL-30.36.21": {
+   "ref": "30:36",
+   "palabra": "העלימ",
+   "masoretico": "",
+   "es": "que suben",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.21"
+  },
+  "GL-30.36.22": {
+   "ref": "30:36",
+   "palabra": "על",
+   "masoretico": "",
+   "es": "sobre",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.22"
+  },
+  "GL-30.36.23": {
+   "ref": "30:36",
+   "palabra": "הצאנ",
+   "masoretico": "",
+   "es": "el rebaño",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.23"
+  },
+  "GL-30.36.24": {
+   "ref": "30:36",
+   "palabra": "עקודימ",
+   "masoretico": "",
+   "es": "listados",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.24"
+  },
+  "GL-30.36.25": {
+   "ref": "30:36",
+   "palabra": "נקודימ",
+   "masoretico": "",
+   "es": "moteados",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.25"
+  },
+  "GL-30.36.26": {
+   "ref": "30:36",
+   "palabra": "וברודימ",
+   "masoretico": "",
+   "es": "y salpicados",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.26"
+  },
+  "GL-30.36.27": {
+   "ref": "30:36",
+   "palabra": "כי",
+   "masoretico": "",
+   "es": "porque",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.27"
+  },
+  "GL-30.36.28": {
+   "ref": "30:36",
+   "palabra": "ראיתי",
+   "masoretico": "",
+   "es": "he visto",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.28"
+  },
+  "GL-30.36.29": {
+   "ref": "30:36",
+   "palabra": "את",
+   "masoretico": "",
+   "es": "a",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.29"
+  },
+  "GL-30.36.30": {
+   "ref": "30:36",
+   "palabra": "כל",
+   "masoretico": "",
+   "es": "todo",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.30"
+  },
+  "GL-30.36.31": {
+   "ref": "30:36",
+   "palabra": "אשר",
+   "masoretico": "",
+   "es": "lo que",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.31"
+  },
+  "GL-30.36.32": {
+   "ref": "30:36",
+   "palabra": "לבנ",
+   "masoretico": "",
+   "es": "Laván",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.32"
+  },
+  "GL-30.36.33": {
+   "ref": "30:36",
+   "palabra": "עשה",
+   "masoretico": "",
+   "es": "hace",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.33"
+  },
+  "GL-30.36.34": {
+   "ref": "30:36",
+   "palabra": "לכ",
+   "masoretico": "",
+   "es": "a ti",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.34"
+  },
+  "GL-30.36.35": {
+   "ref": "30:36",
+   "palabra": "אנכי",
+   "masoretico": "",
+   "es": "yo soy",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.35"
+  },
+  "GL-30.36.36": {
+   "ref": "30:36",
+   "palabra": "האל",
+   "masoretico": "",
+   "es": "el Dios de",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.36"
+  },
+  "GL-30.36.37": {
+   "ref": "30:36",
+   "palabra": "בית",
+   "masoretico": "",
+   "es": "casa de",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.37"
+  },
+  "GL-30.36.38": {
+   "ref": "30:36",
+   "palabra": "אל",
+   "masoretico": "",
+   "es": "El",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.38"
+  },
+  "GL-30.36.39": {
+   "ref": "30:36",
+   "palabra": "אשר",
+   "masoretico": "",
+   "es": "que",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.39"
+  },
+  "GL-30.36.40": {
+   "ref": "30:36",
+   "palabra": "משחת",
+   "masoretico": "",
+   "es": "ungiste",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.40"
+  },
+  "GL-30.36.41": {
+   "ref": "30:36",
+   "palabra": "שמ",
+   "masoretico": "",
+   "es": "allí",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.41"
+  },
+  "GL-30.36.42": {
+   "ref": "30:36",
+   "palabra": "מצבה",
+   "masoretico": "",
+   "es": "una estela",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.42"
+  },
+  "GL-30.36.43": {
+   "ref": "30:36",
+   "palabra": "ואשר",
+   "masoretico": "",
+   "es": "y que",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.43"
+  },
+  "GL-30.36.44": {
+   "ref": "30:36",
+   "palabra": "נדרת",
+   "masoretico": "",
+   "es": "prometiste",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.44"
+  },
+  "GL-30.36.45": {
+   "ref": "30:36",
+   "palabra": "לי",
+   "masoretico": "",
+   "es": "a mí",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.45"
+  },
+  "GL-30.36.46": {
+   "ref": "30:36",
+   "palabra": "שמ",
+   "masoretico": "",
+   "es": "allí",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.46"
+  },
+  "GL-30.36.47": {
+   "ref": "30:36",
+   "palabra": "נדר",
+   "masoretico": "",
+   "es": "un voto",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.47"
+  },
+  "GL-30.36.48": {
+   "ref": "30:36",
+   "palabra": "ועתה",
+   "masoretico": "",
+   "es": "y ahora",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.48"
+  },
+  "GL-30.36.49": {
+   "ref": "30:36",
+   "palabra": "קומ",
+   "masoretico": "",
+   "es": "levántate",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.49"
+  },
+  "GL-30.36.50": {
+   "ref": "30:36",
+   "palabra": "צא",
+   "masoretico": "",
+   "es": "sal",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.50"
+  },
+  "GL-30.36.51": {
+   "ref": "30:36",
+   "palabra": "מנ",
+   "masoretico": "",
+   "es": "de",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.51"
+  },
+  "GL-30.36.52": {
+   "ref": "30:36",
+   "palabra": "הארצ",
+   "masoretico": "",
+   "es": "la tierra",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.52"
+  },
+  "GL-30.36.53": {
+   "ref": "30:36",
+   "palabra": "הזאת",
+   "masoretico": "",
+   "es": "esta",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.53"
+  },
+  "GL-30.36.54": {
+   "ref": "30:36",
+   "palabra": "ושוב",
+   "masoretico": "",
+   "es": "y vuelve",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.54"
+  },
+  "GL-30.36.55": {
+   "ref": "30:36",
+   "palabra": "אל",
+   "masoretico": "",
+   "es": "a",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.55"
+  },
+  "GL-30.36.56": {
+   "ref": "30:36",
+   "palabra": "ארצ",
+   "masoretico": "",
+   "es": "la tierra de",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.56"
+  },
+  "GL-30.36.57": {
+   "ref": "30:36",
+   "palabra": "אביכ",
+   "masoretico": "",
+   "es": "tu padre",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.57"
+  },
+  "GL-30.36.58": {
+   "ref": "30:36",
+   "palabra": "ואיטיב",
+   "masoretico": "",
+   "es": "y te haré bien",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.58"
+  },
+  "GL-30.36.59": {
+   "ref": "30:36",
+   "palabra": "עמכ",
+   "masoretico": "",
+   "es": "contigo",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-30.36.59"
+  },
+  "GL-30.37.1": {
+   "ref": "30:37",
+   "palabra": "בהמ",
+   "masoretico": "בהנ",
+   "es": "en ellas",
+   "razon": null,
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-30.38.1": {
+   "ref": "30:38",
+   "palabra": "השקות",
+   "masoretico": "שקתות",
+   "es": "abrevar",
+   "razon": "mudada del anexo duplicado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-30.39.1": {
+   "ref": "30:39",
+   "palabra": "יחמנה",
+   "masoretico": "יחמו",
+   "es": "procreaban",
+   "razon": null,
+   "caso": "cambia",
+   "nota": null
+  },
+  "GL-30.39.2": {
+   "ref": "30:39",
+   "palabra": "על",
+   "masoretico": "אל",
+   "es": "sobre",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-30.39.1"
+  },
+  "GL-30.40.1": {
+   "ref": "30:40",
+   "palabra": "איל",
+   "masoretico": "אל",
+   "es": "carnero",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-30.40.1"
+  },
+  "GL-30.41.1": {
+   "ref": "30:41",
+   "palabra": "יהי",
+   "masoretico": "היה",
+   "es": "aconteció",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-30.41.2": {
+   "ref": "30:41",
+   "palabra": "ישימ",
+   "masoretico": "שמ",
+   "es": "ponía",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-30.42.1": {
+   "ref": "30:42",
+   "palabra": "היו",
+   "masoretico": "היה",
+   "es": "y sirvan",
+   "razon": "mudada del anexo duplicado",
+   "caso": "mismo",
+   "nota": null
   }
  },
  "_share": {
-  "chapters": "1-29"
+  "chapters": "1-30"
  }
 }
