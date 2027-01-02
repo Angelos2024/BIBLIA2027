@@ -6,7 +6,7 @@
   "doi": "https://doi.org/10.11647/OBP.0415.01",
   "nota": "El texto masorético, la morfología, la LXX y la traducción al español son trabajo propio de Angelos."
  },
- "_generado": "2026-12-25T21:19:03Z",
+ "_generado": "2027-01-02T00:53:01Z",
  "_leyenda": {
   "SP-": "nota del panel",
   "GL-": "glosa española del samaritano (la que resalta)",
@@ -4326,7 +4326,7 @@
    "ref": "17:19",
    "palabra": "הנה",
    "masoretico": "",
-   "texto": "El samaritano añade «he aquí» (הנה) ante Saráh.",
+   "texto": "El samaritano añade הנה ante Saráh: «ahí tienes» (como en 17:20 y 18:10).",
    "origen": "angelos",
    "regla": null
   },
@@ -7742,7 +7742,7 @@
    "ref": "30:34",
    "palabra": "והנ",
    "masoretico": "הנ",
-   "texto": "El samaritano lee והן, «y si» («y si no, sea…»); el masorético, הן, «he aquí».",
+   "texto": "El samaritano lee והן, «y si» («y si no, sea…»); el masorético, הן, «ahí tienes» (Laván acepta el trato).",
    "origen": "angelos",
    "regla": null
   },
@@ -9703,6 +9703,1382 @@
    "palabra": "היא",
    "masoretico": "הוא",
    "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, ortografía): el samaritano escribe «היא» y el masorético «הוא»; el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-36.1.1": {
+   "ref": "36:1",
+   "palabra": "תולדת",
+   "masoretico": "תלדות",
+   "texto": "El samaritano escribe «תולדת» donde el masorético escribe «תלדות». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-36.2.1": {
+   "ref": "36:2",
+   "palabra": "בנ",
+   "masoretico": "בת",
+   "texto": "El samaritano lee «hijo de» (בן): 'Anáh es hijo de Tziv'ón, como en 36:24; el masorético, «hija de» (בת).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.3.1": {
+   "ref": "36:3",
+   "palabra": "מחלת",
+   "masoretico": "בשמת",
+   "texto": "El samaritano llama a esta mujer «Majalat» (מחלת), como en 28:9; el masorético, «Basmat» (בשמת).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.3.2": {
+   "ref": "36:3",
+   "palabra": "נבאות",
+   "masoretico": "נביות",
+   "texto": "El samaritano escribe el nombre «נבאות» donde el masorético escribe «נביות»: cambia «י» por «א», mismas consonantes. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.4.1": {
+   "ref": "36:4",
+   "palabra": "מחלת",
+   "masoretico": "בשמת",
+   "texto": "El samaritano lee «Majalat» (מחלת); el masorético, «Basmat» (בשמת).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.6.1": {
+   "ref": "36:6",
+   "palabra": "קניניו",
+   "masoretico": "קנינו",
+   "texto": "Florentin–Tal: el manuscrito escribe el plural «קניניו», pero la lectura oral samaritana es singular («qinyā̊nu»), como el masorético «קנינו». No lo pintan en rojo: el sentido es el mismo.",
+   "origen": "tabla",
+   "regla": "tabla-a-mano"
+  },
+  "SP-36.6.2": {
+   "ref": "36:6",
+   "palabra": "אל",
+   "masoretico": "אל",
+   "texto": "El samaritano no trae «a» (אל): lee «de la tierra de Kena'an».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.6.3": {
+   "ref": "36:6",
+   "palabra": "מארצ",
+   "masoretico": "ארצ",
+   "texto": "El samaritano lee «de la tierra de Kena'an» (מארץ כנען); el masorético, «a tierra» (אל־ארץ).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.6.4": {
+   "ref": "36:6",
+   "palabra": "כנענ",
+   "masoretico": "",
+   "texto": "El samaritano añade «Kena'an» (כנען): «de la tierra de Kena'an».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.7.1": {
+   "ref": "36:7",
+   "palabra": "מגריהמ",
+   "masoretico": "מגוריהמ",
+   "texto": "El samaritano escribe «מגריהמ» donde el masorético escribe «מגוריהמ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-36.9.1": {
+   "ref": "36:9",
+   "palabra": "תולדת",
+   "masoretico": "תלדות",
+   "texto": "El samaritano escribe «תולדת» donde el masorético escribe «תלדות». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-36.10.1": {
+   "ref": "36:10",
+   "palabra": "ו",
+   "masoretico": "",
+   "texto": "El samaritano añade «y» (ו): «y estos son los nombres…».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.10.2": {
+   "ref": "36:10",
+   "palabra": "מחלת",
+   "masoretico": "בשמת",
+   "texto": "El samaritano lee «Majalat» (מחלת); el masorético, «Basmat» (בשמת).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.11.1": {
+   "ref": "36:11",
+   "palabra": "ו",
+   "masoretico": "",
+   "texto": "El samaritano añade «y» (ו) ante «'Omar».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.11.2": {
+   "ref": "36:11",
+   "palabra": "אמר",
+   "masoretico": "אומר",
+   "texto": "El samaritano escribe el nombre «אמר» donde el masorético escribe «אומר»: el samaritano pierde 1 letra. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.13.1": {
+   "ref": "36:13",
+   "palabra": "שמח",
+   "masoretico": "שמה",
+   "texto": "El samaritano escribe el nombre «שמח» donde el masorético escribe «שמה»: cambia «ה» por «ח», mismas consonantes. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.13.2": {
+   "ref": "36:13",
+   "palabra": "מחלת",
+   "masoretico": "בשמת",
+   "texto": "El samaritano lee «Majalat» (מחלת); el masorético, «Basmat» (בשמת).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.14.1": {
+   "ref": "36:14",
+   "palabra": "בנ",
+   "masoretico": "בת",
+   "texto": "El samaritano lee «hijo de» (בן); el masorético, «hija de» (בת).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.15.1": {
+   "ref": "36:15",
+   "palabra": "אמר",
+   "masoretico": "אומר",
+   "texto": "El samaritano escribe el nombre «אמר» donde el masorético escribe «אומר»: el samaritano pierde 1 letra. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.16.1": {
+   "ref": "36:16",
+   "palabra": "אלופ",
+   "masoretico": "אלופ",
+   "texto": "El samaritano no trae «jefe Qóraj» (אלוף קרח).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.16.2": {
+   "ref": "36:16",
+   "palabra": "קרח",
+   "masoretico": "קרח",
+   "texto": "El samaritano no trae a Qóraj (קרח) entre los jefes de 'Elífaz.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.17.1": {
+   "ref": "36:17",
+   "palabra": "שמח",
+   "masoretico": "שמה",
+   "texto": "El samaritano escribe el nombre «שמח» donde el masorético escribe «שמה»: cambia «ה» por «ח», mismas consonantes. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.17.2": {
+   "ref": "36:17",
+   "palabra": "מחלת",
+   "masoretico": "בשמת",
+   "texto": "El samaritano lee «Majalat» (מחלת); el masorético, «Basmat» (בשמת).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.19.1": {
+   "ref": "36:19",
+   "palabra": "עשו",
+   "masoretico": "",
+   "texto": "El samaritano repite «'Esav» (עשו) ante «él es 'Edom».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.20.1": {
+   "ref": "36:20",
+   "palabra": "ו",
+   "masoretico": "",
+   "texto": "El samaritano añade «y» (ו): «y estos son…».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.21.1": {
+   "ref": "36:21",
+   "palabra": "דישונ",
+   "masoretico": "דשונ",
+   "texto": "El samaritano escribe el nombre «ודישונ» donde el masorético escribe «ודשונ»: el samaritano añade 1 letra. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.24.1": {
+   "ref": "36:24",
+   "palabra": "ו",
+   "masoretico": "ו",
+   "texto": "El samaritano lee איה sin la conjunción ו del masorético.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.24.2": {
+   "ref": "36:24",
+   "palabra": "אימימ",
+   "masoretico": "יממ",
+   "texto": "Florentin–Tal lo leen como nombre propio (//): el samaritano escribe «האימימ» y el masorético «היממ».",
+   "origen": "aparato",
+   "regla": "aparato-nombre"
+  },
+  "SP-36.24.3": {
+   "ref": "36:24",
+   "palabra": "חמורימ",
+   "masoretico": "חמרימ",
+   "texto": "El samaritano escribe «החמורימ» donde el masorético escribe «החמרימ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-36.25.1": {
+   "ref": "36:25",
+   "palabra": "דישונ",
+   "masoretico": "דשנ",
+   "texto": "El samaritano escribe el nombre «דישונ» donde el masorético escribe «דשנ»: el samaritano añade 2 letras. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.26.1": {
+   "ref": "36:26",
+   "palabra": "דישונ",
+   "masoretico": "דישנ",
+   "texto": "El samaritano escribe el nombre «דישונ» donde el masorético escribe «דישנ»: el samaritano añade 1 letra. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.26.2": {
+   "ref": "36:26",
+   "palabra": "ו",
+   "masoretico": "ו",
+   "texto": "El samaritano lee יתרן sin la conjunción ו del masorético.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.27.1": {
+   "ref": "36:27",
+   "palabra": "ו",
+   "masoretico": "",
+   "texto": "El samaritano añade «y» (ו): «y estos son…».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.27.2": {
+   "ref": "36:27",
+   "palabra": "זוענ",
+   "masoretico": "זעונ",
+   "texto": "El samaritano escribe el nombre «וזוענ» donde el masorético escribe «וזעונ»: invierte el orden de «ע» y «ו». El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.28.1": {
+   "ref": "36:28",
+   "palabra": "ו",
+   "masoretico": "",
+   "texto": "El samaritano añade «y» (ו): «y estos son…».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.28.2": {
+   "ref": "36:28",
+   "palabra": "אדנ",
+   "masoretico": "ארנ",
+   "texto": "El samaritano escribe el nombre «ואדנ» donde el masorético escribe «וארנ»: cambia «ר» por «ד», mismas consonantes. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.30.1": {
+   "ref": "36:30",
+   "palabra": "דישונ",
+   "masoretico": "דשנ",
+   "texto": "El samaritano escribe el nombre «דישונ» donde el masorético escribe «דשנ»: el samaritano añade 2 letras. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.30.2": {
+   "ref": "36:30",
+   "palabra": "אלופיהמ",
+   "masoretico": "אלפיהמ",
+   "texto": "El samaritano escribe «לאלופיהמ» donde el masorético escribe «לאלפיהמ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-36.32.1": {
+   "ref": "36:32",
+   "palabra": "דינבה",
+   "masoretico": "דנהבה",
+   "texto": "El samaritano escribe el nombre «דינבה» donde el masorético escribe «דנהבה»: no trae «ה» y añade «י». El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.35.1": {
+   "ref": "36:35",
+   "palabra": "המדיני",
+   "masoretico": "מדינ",
+   "texto": "El samaritano lee el gentilicio «el Midyaní» (המדיני); el masorético, el nombre «Midyán» (מדין).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.39.1": {
+   "ref": "36:39",
+   "palabra": "בנ",
+   "masoretico": "בנ",
+   "texto": "El samaritano no trae «hijo de 'Ajbor» (בן־עכבור).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.39.2": {
+   "ref": "36:39",
+   "palabra": "עכבור",
+   "masoretico": "עכבור",
+   "texto": "El samaritano no trae el nombre del padre, «'Ajbor» (עכבור).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-36.39.3": {
+   "ref": "36:39",
+   "palabra": "הדד",
+   "masoretico": "הדר",
+   "texto": "El samaritano escribe el nombre «הדד» donde el masorético escribe «הדר»: cambia «ר» por «ד», mismas consonantes. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.39.4": {
+   "ref": "36:39",
+   "palabra": "מחיטבאל",
+   "masoretico": "מהיטבאל",
+   "texto": "El samaritano escribe el nombre «מחיטבאל» donde el masorético escribe «מהיטבאל»: cambia «ה» por «ח», mismas consonantes. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.40.1": {
+   "ref": "36:40",
+   "palabra": "משפחותמ",
+   "masoretico": "משפחתמ",
+   "texto": "El samaritano escribe «למשפחותמ» donde el masorético escribe «למשפחתמ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-36.40.2": {
+   "ref": "36:40",
+   "palabra": "מקומותמ",
+   "masoretico": "מקמתמ",
+   "texto": "El samaritano escribe «למקומותמ» donde el masorético escribe «למקמתמ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-36.40.3": {
+   "ref": "36:40",
+   "palabra": "שמותמ",
+   "masoretico": "שמתמ",
+   "texto": "El samaritano escribe «בשמותמ» donde el masorético escribe «בשמתמ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-36.43.1": {
+   "ref": "36:43",
+   "palabra": "מגדאל",
+   "masoretico": "מגדיאל",
+   "texto": "El samaritano escribe el nombre «מגדאל» donde el masorético escribe «מגדיאל»: el samaritano pierde 1 letra. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-36.43.2": {
+   "ref": "36:43",
+   "palabra": "משפחותמ",
+   "masoretico": "משבתמ",
+   "texto": "El samaritano lee «por sus familias» (למשפחותם), como en 36:40; el masorético, «por sus moradas» (למשבתם).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.1.1": {
+   "ref": "37:1",
+   "palabra": "מגרי",
+   "masoretico": "מגורי",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «מגרי» y el masorético «מגורי»; el sentido es el mismo. Se lee «mēgarri».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.2.1": {
+   "ref": "37:2",
+   "palabra": "תולדת",
+   "masoretico": "תלדות",
+   "texto": "El samaritano escribe «תולדת» donde el masorético escribe «תלדות». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.2.2": {
+   "ref": "37:2",
+   "palabra": "רעי",
+   "masoretico": "רעה",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, fonética): el samaritano escribe «רעי» y el masorético «רעה»; el sentido es el mismo. Se lee «rāʿi».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.3.1": {
+   "ref": "37:3",
+   "palabra": "כיתנת",
+   "masoretico": "כתנת",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «כיתנת» y el masorético «כתנת»; el sentido es el mismo. Se lee «kittā̊nǝt».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.4.1": {
+   "ref": "37:4",
+   "palabra": "בניו",
+   "masoretico": "אחיו",
+   "texto": "El samaritano lee «de todos sus hijos» (בניו); el masorético, «de todos sus hermanos» (אחיו).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.4.2": {
+   "ref": "37:4",
+   "palabra": "שלומ",
+   "masoretico": "שלמ",
+   "texto": "El samaritano escribe «לשלומ» donde el masorético escribe «לשלמ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.5.1": {
+   "ref": "37:5",
+   "palabra": "יוסיפו",
+   "masoretico": "יוספו",
+   "texto": "El samaritano escribe «ויוסיפו» donde el masorético escribe «ויוספו». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.7.1": {
+   "ref": "37:7",
+   "palabra": "תסבנה",
+   "masoretico": "תסבינה",
+   "texto": "El samaritano escribe «תסבנה» donde el masorético escribe «תסבינה». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.7.2": {
+   "ref": "37:7",
+   "palabra": "תשתחוינה",
+   "masoretico": "תשתחוינ",
+   "texto": "El samaritano escribe «ותשתחוינה» donde el masorético escribe «ותשתחוינ». Difiere en la forma: es la forma larga frente a la breve, que se dice igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-37.8.1": {
+   "ref": "37:8",
+   "palabra": "מלוכ",
+   "masoretico": "מלכ",
+   "texto": "El samaritano escribe «המלוכ» donde el masorético escribe «המלכ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.8.2": {
+   "ref": "37:8",
+   "palabra": "משל",
+   "masoretico": "משול",
+   "texto": "El samaritano escribe «משל» donde el masorético escribe «משול». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.8.3": {
+   "ref": "37:8",
+   "palabra": "יוסיפו",
+   "masoretico": "יוספו",
+   "texto": "El samaritano escribe «ויוסיפו» donde el masorético escribe «ויוספו». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.8.4": {
+   "ref": "37:8",
+   "palabra": "חלמיו",
+   "masoretico": "חלמתיו",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «חלמיו» y el masorético «חלמתיו»; el sentido es el mismo. Se lee «ēlā̊mo».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.10.1": {
+   "ref": "37:10",
+   "palabra": "בא",
+   "masoretico": "בוא",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, fonética): el samaritano escribe «הבא» y el masorético «הבוא»; el sentido es el mismo. Se lee «ā̊ba».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.13.1": {
+   "ref": "37:13",
+   "palabra": "לוא",
+   "masoretico": "לוא",
+   "texto": "El samaritano lee הלוא como interjección, como hinnéh (Florentin–Tal: «Behold»): «ahora mismo tus hermanos pastorean…»; el masorético pregunta: «¿acaso no…?».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.13.2": {
+   "ref": "37:13",
+   "palabra": "לכ",
+   "masoretico": "לכה",
+   "texto": "El samaritano pierde el he direccional. En español se dice igual.",
+   "origen": "regla",
+   "regla": "he-direccional"
+  },
+  "SP-37.14.1": {
+   "ref": "37:14",
+   "palabra": "ו",
+   "masoretico": "",
+   "texto": "El samaritano añade «y» (ו): «ve ahora y ve…».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.14.2": {
+   "ref": "37:14",
+   "palabra": "השיבני",
+   "masoretico": "השבני",
+   "texto": "El samaritano escribe «והשיבני» donde el masorético escribe «והשבני». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.15.1": {
+   "ref": "37:15",
+   "palabra": "האיש",
+   "masoretico": "איש",
+   "texto": "El samaritano lee «el hombre» (האיש), con artículo; el masorético, «un hombre» (איש).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.17.1": {
+   "ref": "37:17",
+   "palabra": "שמעתמ",
+   "masoretico": "שמעתי",
+   "texto": "El samaritano lee «los escuché» (שמעתם, con el pronombre); el masorético, «escuché» (שמעתי).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.17.2": {
+   "ref": "37:17",
+   "palabra": "דותינה",
+   "masoretico": "דתינה",
+   "texto": "El samaritano escribe el nombre «דותינה» donde el masorético escribe «דתינה»: el samaritano añade 1 letra. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-37.17.3": {
+   "ref": "37:17",
+   "palabra": "דותינ",
+   "masoretico": "דתנ",
+   "texto": "El samaritano escribe el nombre «בדותינ» donde el masorético escribe «בדתנ»: el samaritano añade 2 letras. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-37.20.1": {
+   "ref": "37:20",
+   "palabra": "נשליכהו",
+   "masoretico": "נשלכהו",
+   "texto": "El samaritano escribe «ונשליכהו» donde el masorético escribe «ונשלכהו». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.20.2": {
+   "ref": "37:20",
+   "palabra": "בורות",
+   "masoretico": "ברות",
+   "texto": "El samaritano escribe «הבורות» donde el masorético escribe «הברות». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.20.3": {
+   "ref": "37:20",
+   "palabra": "אמרנו",
+   "masoretico": "אמרנו",
+   "texto": "El samaritano lee ואמרנו con el pronombre: «diremos de él» (Florentin–Tal: «we will say about him»); el masorético, «diremos».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.20.4": {
+   "ref": "37:20",
+   "palabra": "אכלתו",
+   "masoretico": "אכלתהו",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, fonética): el samaritano escribe «אכלתו» y el masorético «אכלתהו»; el sentido es el mismo. Se lee «ā̊kā̊littu».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.20.5": {
+   "ref": "37:20",
+   "palabra": "יהיה",
+   "masoretico": "יהיו",
+   "texto": "El samaritano lee el singular «será» (יהיה); el masorético, el plural «serán» (יהיו).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.21.1": {
+   "ref": "37:21",
+   "palabra": "יצלו",
+   "masoretico": "יצלהו",
+   "texto": "El samaritano escribe «ויצלו» donde el masorético escribe «ויצלהו». Difiere en la pronunciación: solo cambian las letras de lectura (א ה ו י): se escribe distinto y se lee casi igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-37.22.1": {
+   "ref": "37:22",
+   "palabra": "אליהמ",
+   "masoretico": "אלהמ",
+   "texto": "El samaritano escribe «אליהמ» donde el masorético escribe «אלהמ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.23.1": {
+   "ref": "37:23",
+   "palabra": "כיתנתו",
+   "masoretico": "כתנתו",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «כיתנתו» y el masorético «כתנתו»; el sentido es el mismo. Se lee «kittåntu».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.23.2": {
+   "ref": "37:23",
+   "palabra": "כיתנת",
+   "masoretico": "כתנת",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «כיתנת» y el masorético «כתנת»; el sentido es el mismo. Se lee «kittånǝt».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.24.1": {
+   "ref": "37:24",
+   "palabra": "יקחו",
+   "masoretico": "יקחהו",
+   "texto": "El samaritano lee «tomaron» (ויקחו), sin el pronombre: Florentin–Tal entienden «tomaron [la túnica]»; el masorético, «lo tomaron» (ויקחהו).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.24.2": {
+   "ref": "37:24",
+   "palabra": "ישליכו",
+   "masoretico": "ישלכו",
+   "texto": "El samaritano escribe «וישליכו» donde el masorético escribe «וישלכו». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.24.3": {
+   "ref": "37:24",
+   "palabra": "בור",
+   "masoretico": "ברה",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, he direccional): el samaritano escribe «הבור» y el masorético «הברה»; el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.25.1": {
+   "ref": "37:25",
+   "palabra": "לוט",
+   "masoretico": "לט",
+   "texto": "El samaritano escribe «ולוט» donde el masorético escribe «ולט». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.27.1": {
+   "ref": "37:27",
+   "palabra": "תהיה",
+   "masoretico": "תהי",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma larga frente a breve): el samaritano escribe «תהיה» y el masorético «תהי»; el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.27.2": {
+   "ref": "37:27",
+   "palabra": "ו",
+   "masoretico": "",
+   "texto": "El samaritano añade «y» (ו): «nuestro hermano y nuestra carne».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.30.1": {
+   "ref": "37:30",
+   "palabra": "הנה",
+   "masoretico": "אנה",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, ortografía): el samaritano escribe «הנה» y el masorético «אנה»; el sentido es el mismo. Se lee «ā̊na».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.31.1": {
+   "ref": "37:31",
+   "palabra": "כיתנת",
+   "masoretico": "כתנת",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «כיתנת» y el masorético «כתנת»; el sentido es el mismo. Se lee «kittånǝt».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.31.2": {
+   "ref": "37:31",
+   "palabra": "כיתנת",
+   "masoretico": "כתנת",
+   "texto": "Florentin–Tal lo marcan como diferencia sustancial (]): el samaritano escribe «הכיתנת» y el masorético «הכתנת».",
+   "origen": "aparato",
+   "regla": "aparato-sustancial"
+  },
+  "SP-37.32.1": {
+   "ref": "37:32",
+   "palabra": "כיתנת",
+   "masoretico": "כתנת",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «כיתנת» y el masorético «כתנת»; el sentido es el mismo. Se lee «kittånǝt».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.32.2": {
+   "ref": "37:32",
+   "palabra": "כיתנת",
+   "masoretico": "כתנת",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «הכיתנת» y el masorético «הכתנת»; el sentido es el mismo. Se lee «akkittånǝt».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.32.3": {
+   "ref": "37:32",
+   "palabra": "היא",
+   "masoretico": "הוא",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, ortografía): el samaritano escribe «היא» y el masorético «הוא»; el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.33.1": {
+   "ref": "37:33",
+   "palabra": "יכרה",
+   "masoretico": "יכירה",
+   "texto": "El samaritano escribe «ויכרה» donde el masorético escribe «ויכירה». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.33.2": {
+   "ref": "37:33",
+   "palabra": "כיתנת",
+   "masoretico": "כתנת",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «כיתנת» y el masorético «כתנת»; el sentido es el mismo. Se lee «kittånǝt».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.33.3": {
+   "ref": "37:33",
+   "palabra": "היא",
+   "masoretico": "",
+   "texto": "El samaritano añade היא, «es»: «túnica de mi hijo es»; el masorético no trae la palabra.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.33.4": {
+   "ref": "37:33",
+   "palabra": "אכלתו",
+   "masoretico": "אכלתהו",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, fonética): el samaritano escribe «אכלתו» y el masorético «אכלתהו»; el sentido es el mismo. Se lee «ā̊kā̊littu».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.35.1": {
+   "ref": "37:35",
+   "palabra": "על",
+   "masoretico": "אל",
+   "texto": "El samaritano lee על, «sobre»; el masorético, אל, «a».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.35.2": {
+   "ref": "37:35",
+   "palabra": "אביל",
+   "masoretico": "אבל",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «אביל» y el masorético «אבל»; el sentido es el mismo. Se lee «ēbǝl».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-37.35.3": {
+   "ref": "37:35",
+   "palabra": "שאולה",
+   "masoretico": "שאלה",
+   "texto": "El samaritano escribe «שאולה» donde el masorético escribe «שאלה». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-37.36.1": {
+   "ref": "37:36",
+   "palabra": "מדינימ",
+   "masoretico": "מדנימ",
+   "texto": "El samaritano escribe el nombre «והמדינימ» donde el masorético escribe «והמדנימ»: el samaritano añade 1 letra. El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-37.36.2": {
+   "ref": "37:36",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano escribe את ante «Yosef» (את יוסף).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.36.3": {
+   "ref": "37:36",
+   "palabra": "יוספ",
+   "masoretico": "אתו",
+   "texto": "El samaritano lee «a Yosef» (את יוסף); el masorético, «a él» (אתו).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.36.4": {
+   "ref": "37:36",
+   "palabra": "אל",
+   "masoretico": "אל",
+   "texto": "El samaritano no trae אל: lee «Mitzráymah» (מצרימה), con he direccional.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-37.36.5": {
+   "ref": "37:36",
+   "palabra": "מצרימה",
+   "masoretico": "מצרימ",
+   "texto": "El samaritano lee «Mitzráymah» (מצרימה), con he direccional; el masorético, «a Mitzrayim» (אל־מצרים).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-38.1.1": {
+   "ref": "38:1",
+   "palabra": "היא",
+   "masoretico": "הוא",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, ortografía): el samaritano escribe «ההיא» y el masorético «ההוא»; el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-38.5.1": {
+   "ref": "38:5",
+   "palabra": "כזבה",
+   "masoretico": "כזיב",
+   "texto": "El samaritano escribe el nombre «בכזבה» donde el masorético escribe «בכזיב»: no trae «י» y añade «ה». El aparato no transcribe la lectura samaritana, así que el nombre se deja como lo escribes tú.",
+   "origen": "regla",
+   "regla": "nombre-propio-sin-transcripcion"
+  },
+  "SP-38.8.1": {
+   "ref": "38:8",
+   "palabra": "הקימ",
+   "masoretico": "הקמ",
+   "texto": "El samaritano escribe «והקימ» donde el masorético escribe «והקמ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-38.10.1": {
+   "ref": "38:10",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «lo que hizo».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-38.13.1": {
+   "ref": "38:13",
+   "palabra": "כלתו",
+   "masoretico": "",
+   "texto": "El samaritano añade «su nuera» (כלתו): «a Tamar, su nuera»; el masorético no trae la palabra.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-38.14.1": {
+   "ref": "38:14",
+   "palabra": "פתע",
+   "masoretico": "פתח",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, fonética): el samaritano escribe «בפתע» y el masorético «בפתח»; el sentido es el mismo. Se lee «bā̊fēta».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-38.14.2": {
+   "ref": "38:14",
+   "palabra": "היא",
+   "masoretico": "הוא",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, ortografía): el samaritano escribe «והיא» y el masorético «והוא»; el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-38.16.1": {
+   "ref": "38:16",
+   "palabra": "הבא",
+   "masoretico": "הבה",
+   "texto": "El samaritano escribe «הבא» donde el masorético escribe «הבה». Difiere en la pronunciación: solo cambian las letras de lectura (א ה ו י): se escribe distinto y se lee casi igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-38.16.2": {
+   "ref": "38:16",
+   "palabra": "ו",
+   "masoretico": "",
+   "texto": "El manuscrito samaritano añade «y» (ואבוא): «y que entre a ti»; su lectura oral va sin la «y», como el masorético.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-38.16.3": {
+   "ref": "38:16",
+   "palabra": "היא",
+   "masoretico": "הוא",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, ortografía): el samaritano escribe «היא» y el masorético «הוא»; el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-38.18.1": {
+   "ref": "38:18",
+   "palabra": "ליכ",
+   "masoretico": "לכ",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, morfología): el samaritano escribe «ליכ» y el masorético «לכ»; el sentido es el mismo. Se lee «lek».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-38.18.2": {
+   "ref": "38:18",
+   "palabra": "חתימכ",
+   "masoretico": "חתמכ",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «חתימכ» y el masorético «חתמכ»; el sentido es el mismo. Se lee «ʿātīmåk».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-38.21.1": {
+   "ref": "38:21",
+   "palabra": "המקומ",
+   "masoretico": "מקמה",
+   "texto": "El samaritano lee «el lugar» (המקום), con artículo; el masorético, «su lugar» (מקמה).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-38.23.1": {
+   "ref": "38:23",
+   "palabra": "בז",
+   "masoretico": "בוז",
+   "texto": "El samaritano escribe «לבז» donde el masorético escribe «לבוז». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-38.23.2": {
+   "ref": "38:23",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «el cabrito».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-38.25.1": {
+   "ref": "38:25",
+   "palabra": "היא",
+   "masoretico": "הוא",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, ortografía): el samaritano escribe «היא» y el masorético «הוא»; el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-38.27.1": {
+   "ref": "38:27",
+   "palabra": "תאמימ",
+   "masoretico": "תאומימ",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «תאמימ» y el masorético «תאומימ»; el sentido es el mismo. Se lee «tiyyā̊mǝm».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-38.29.1": {
+   "ref": "38:29",
+   "palabra": "עלינו",
+   "masoretico": "עליכ",
+   "texto": "El samaritano lee עלינו, «sobre nosotros»: «¡qué brecha nos has abierto!»; el masorético, עליך, «para ti»: «¡qué brecha te has abierto!».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-38.29.2": {
+   "ref": "38:29",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «su nombre».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-38.30.1": {
+   "ref": "38:30",
+   "palabra": "כנ",
+   "masoretico": "",
+   "texto": "El samaritano lee «y después de eso» (ואחרי כן); el masorético, «y después» (ואחר).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.1.1": {
+   "ref": "39:1",
+   "palabra": "הורידהו",
+   "masoretico": "הורדהו",
+   "texto": "El samaritano escribe «הורידהו» donde el masorético escribe «הורדהו». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-39.1.2": {
+   "ref": "39:1",
+   "palabra": "שמ",
+   "masoretico": "שמה",
+   "texto": "El samaritano pierde el he direccional. En español se dice igual.",
+   "origen": "regla",
+   "regla": "he-direccional"
+  },
+  "SP-39.2.1": {
+   "ref": "39:2",
+   "palabra": "ב",
+   "masoretico": "ב",
+   "texto": "El samaritano no trae la ב de בבית (lee בית אדניו, «casa de su señor»); Florentin–Tal lo traducen igual: «en casa de».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.4.1": {
+   "ref": "39:4",
+   "palabra": "עיני",
+   "masoretico": "עיניו",
+   "texto": "El samaritano lee «en ojos de su señor» (בעיני אדניו); el masorético, «en sus ojos» (בעיניו).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.4.2": {
+   "ref": "39:4",
+   "palabra": "אדניו",
+   "masoretico": "",
+   "texto": "El samaritano añade «su señor» (אדניו): «halló gracia en ojos de su señor».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.4.3": {
+   "ref": "39:4",
+   "palabra": "אשר",
+   "masoretico": "",
+   "texto": "El samaritano añade אשר, «que»: «y todo lo que hay para él» (וכל אשר יש לו); el masorético no lo trae (וכל יש לו) y en español se lee igual.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.6.1": {
+   "ref": "39:6",
+   "palabra": "אכל",
+   "masoretico": "אוכל",
+   "texto": "El samaritano escribe «אכל» donde el masorético escribe «אוכל». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-39.8.1": {
+   "ref": "39:8",
+   "palabra": "מאומה",
+   "masoretico": "מה",
+   "texto": "El samaritano lee מאומה, «nada»: «mi señor no sabe nada conmigo en su casa»; el masorético, מה, «qué»: «no sabe qué hay en la casa».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.8.2": {
+   "ref": "39:8",
+   "palabra": "ביתו",
+   "masoretico": "בית",
+   "texto": "El samaritano lee «en su casa» (בביתו); el masorético, «en la casa» (בבית).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.9.1": {
+   "ref": "39:9",
+   "palabra": "אתיכ",
+   "masoretico": "אותכ",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, morfología): el samaritano escribe «אתיכ» y el masorético «אותכ»; el sentido es el mismo. Se lee «ūtǝk».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-39.9.2": {
+   "ref": "39:9",
+   "palabra": "אתי",
+   "masoretico": "את",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «אתי» y el masorético «את»; el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-39.10.1": {
+   "ref": "39:10",
+   "palabra": "ו",
+   "masoretico": "",
+   "texto": "El samaritano añade «y» (ויום): «día y día».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.11.1": {
+   "ref": "39:11",
+   "palabra": "יומ",
+   "masoretico": "יומ",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, fonética): el samaritano escribe «כיומ» y el masorético «כהיומ»; el sentido es el mismo. Se lee «kayyom».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-39.11.2": {
+   "ref": "39:11",
+   "palabra": "יוספ",
+   "masoretico": "",
+   "texto": "El samaritano añade «Yosef»: «y entró Yosef a la casa».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.11.3": {
+   "ref": "39:11",
+   "palabra": "בבית",
+   "masoretico": "",
+   "texto": "El samaritano añade «en casa» (בבית): «para hacer su labor en casa».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.12.1": {
+   "ref": "39:12",
+   "palabra": "בגדיו",
+   "masoretico": "בגדו",
+   "texto": "El samaritano lee «sus ropas» (בבגדיו), en plural; el masorético, «su ropa» (בבגדו).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.12.2": {
+   "ref": "39:12",
+   "palabra": "בגדיו",
+   "masoretico": "בגדו",
+   "texto": "El samaritano lee «sus ropas» (בגדיו), en plural; el masorético, «su ropa» (בגדו).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.13.1": {
+   "ref": "39:13",
+   "palabra": "בגדיו",
+   "masoretico": "בגדו",
+   "texto": "El samaritano lee «sus ropas» (בגדיו), en plural; el masorético, «su ropa» (בגדו).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.13.2": {
+   "ref": "39:13",
+   "palabra": "ויצא",
+   "masoretico": "",
+   "texto": "El samaritano añade «y salió» (ויצא), como en 39:12 y 39:15.",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.15.1": {
+   "ref": "39:15",
+   "palabra": "בגדיו",
+   "masoretico": "בגדו",
+   "texto": "El samaritano lee «sus ropas» (בגדיו), en plural; el masorético, «su ropa» (בגדו).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.15.2": {
+   "ref": "39:15",
+   "palabra": "בידי",
+   "masoretico": "אצלי",
+   "texto": "El samaritano lee «en mi mano» (בידי); el masorético, «junto a mí» (אצלי).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.16.1": {
+   "ref": "39:16",
+   "palabra": "בגדיו",
+   "masoretico": "בגדו",
+   "texto": "El samaritano lee «sus ropas» (בגדיו), en plural; el masorético, «su ropa» (בגדו).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.16.2": {
+   "ref": "39:16",
+   "palabra": "בא",
+   "masoretico": "בוא",
+   "texto": "El samaritano escribe «בא» donde el masorético escribe «בוא». Difiere en la pronunciación: solo cambian las letras de lectura (א ה ו י): se escribe distinto y se lee casi igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-39.18.1": {
+   "ref": "39:18",
+   "palabra": "הרמי",
+   "masoretico": "הרימי",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, fonética): el samaritano escribe «כהרמי» y el masorético «כהרימי»; el sentido es el mismo. Se lee «kā̊rēmi».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-39.18.2": {
+   "ref": "39:18",
+   "palabra": "בגדיו",
+   "masoretico": "בגדו",
+   "texto": "El samaritano lee «sus ropas» (בגדיו), en plural; el masorético, «su ropa» (בגדו).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-39.20.1": {
+   "ref": "39:20",
+   "palabra": "אסורי",
+   "masoretico": "אסירי",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «אסורי» y el masorético «אסירי»; el sentido es el mismo. Se lee «ā̊sūri».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-39.22.1": {
+   "ref": "39:22",
+   "palabra": "אסורימ",
+   "masoretico": "אסירמ",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «האסורימ» y el masorético «האסירמ»; el sentido es el mismo. Se lee «ā̊ːsūrǝm».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-39.23.1": {
+   "ref": "39:23",
+   "palabra": "כל",
+   "masoretico": "",
+   "texto": "El samaritano añade כל, «todo»: «y todo lo que él hacía» (וכל אשר); el masorético, «y lo que él hacía» (ואשר).",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-40.2.1": {
+   "ref": "40:2",
+   "palabra": "אפימ",
+   "masoretico": "אופימ",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, morfología): el samaritano escribe «האפימ» y el masorético «האופימ»; el sentido es el mismo. Se lee «ā̊ːfǝm».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-40.8.1": {
+   "ref": "40:8",
+   "palabra": "אליהמ",
+   "masoretico": "אלהמ",
+   "texto": "El samaritano escribe «אליהמ» donde el masorético escribe «אלהמ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-40.8.2": {
+   "ref": "40:8",
+   "palabra": "לוא",
+   "masoretico": "לוא",
+   "texto": "El samaritano lee הלוא como interjección, como hinnéh (Florentin–Tal: «Behold»): «ya que de 'Elohim son las interpretaciones, cuenten ahora a mí»; el masorético pregunta: «¿acaso no…?».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-40.9.1": {
+   "ref": "40:9",
+   "palabra": "חלמי",
+   "masoretico": "חלומי",
+   "texto": "Florentin–Tal lo marcan como diferencia sustancial (]): el samaritano escribe «בחלמי» y el masorético «בחלומי».",
+   "origen": "aparato",
+   "regla": "aparato-sustancial"
+  },
+  "SP-40.10.1": {
+   "ref": "40:10",
+   "palabra": "שרוגימ",
+   "masoretico": "שריגמ",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «שרוגימ» y el masorético «שריגמ»; el sentido es el mismo. Se lee «širrūgǝm».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-40.10.2": {
+   "ref": "40:10",
+   "palabra": "אפרחת",
+   "masoretico": "פרחת",
+   "texto": "El samaritano lee כאפרחת, «como un brote» (sustantivo; Florentin–Tal: «as a bud»); el masorético, כְפֹרַחַת, «como brotando».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-40.11.1": {
+   "ref": "40:11",
+   "palabra": "על",
+   "masoretico": "אל",
+   "texto": "El samaritano lee על, «sobre»; el masorético, אל, «en».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-40.12.1": {
+   "ref": "40:12",
+   "palabra": "שרוגימ",
+   "masoretico": "שרגימ",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «השרוגימ» y el masorético «השרגימ»; el sentido es el mismo. Se lee «ašširrūgǝm».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-40.13.1": {
+   "ref": "40:13",
+   "palabra": "נתתה",
+   "masoretico": "נתת",
+   "texto": "El samaritano escribe «ונתתה» donde el masorético escribe «ונתת». Difiere en la forma: es la forma larga frente a la breve, que se dice igual. Florentin-Tal no lo comenta.",
+   "origen": "regla",
+   "regla": "sin-aparato-forma"
+  },
+  "SP-40.13.2": {
+   "ref": "40:13",
+   "palabra": "ראישונ",
+   "masoretico": "ראשונ",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, fonética): el samaritano escribe «הראישונ» y el masorético «הראשונ»; el sentido es el mismo. Se lee «ā̊rā̊ʾīšon».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-40.15.1": {
+   "ref": "40:15",
+   "palabra": "גנוב",
+   "masoretico": "גנב",
+   "texto": "El samaritano lo lee en qal y el masorético en pasivo. La LXX pone «κλοπῇ ἐκλάπην», que mantiene el infinitivo absoluto reforzando al verbo: la construcción es la misma y el español no cambia.",
+   "origen": "tabla",
+   "regla": "tabla-a-mano"
+  },
+  "SP-40.15.2": {
+   "ref": "40:15",
+   "palabra": "נגנבתי",
+   "masoretico": "גנבתי",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, binyan): el samaritano escribe «נגנבתי» y el masorético «גנבתי»; el sentido es el mismo. Se lee «niggā̊nåbti».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-40.16.1": {
+   "ref": "40:16",
+   "palabra": "חלמי",
+   "masoretico": "חלומי",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, forma): el samaritano escribe «בחלמי» y el masorético «בחלומי»; el sentido es el mismo. Se lee «bēlmi».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-40.17.1": {
+   "ref": "40:17",
+   "palabra": "מעל",
+   "masoretico": "מנ",
+   "texto": "El samaritano lee מעל, «de encima de»; el masorético, מן, «de».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-40.19.1": {
+   "ref": "40:19",
+   "palabra": "תלא",
+   "masoretico": "תלה",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, ortografía): el samaritano escribe «ותלא» y el masorético «ותלה»; el sentido es el mismo. Se lee «wtā̊lå».",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-40.19.2": {
+   "ref": "40:19",
+   "palabra": "אתכ",
+   "masoretico": "אותכ",
+   "texto": "El samaritano escribe «אתכ» donde el masorético escribe «אותכ». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-40.19.3": {
+   "ref": "40:19",
+   "palabra": "העצ",
+   "masoretico": "עצ",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, artículo): el samaritano escribe «העצ» y el masorético «עצ»; el sentido es el mismo.",
+   "origen": "aparato",
+   "regla": "aparato-no-sustancial"
+  },
+  "SP-40.20.1": {
+   "ref": "40:20",
+   "palabra": "הולדת",
+   "masoretico": "הלדת",
+   "texto": "El samaritano escribe «הולדת» donde el masorético escribe «הלדת». Es solo la escritura: el sentido es el mismo.",
+   "origen": "regla",
+   "regla": "solo-escritura"
+  },
+  "SP-40.21.1": {
+   "ref": "40:21",
+   "palabra": "את",
+   "masoretico": "",
+   "texto": "El samaritano añade את ante «la copa».",
+   "origen": "angelos",
+   "regla": null
+  },
+  "SP-40.22.1": {
+   "ref": "40:22",
+   "palabra": "תלא",
+   "masoretico": "תלה",
+   "texto": "Florentin–Tal lo marcan como diferencia no sustancial (≈, ortografía): el samaritano escribe «תלא» y el masorético «תלה»; el sentido es el mismo. Se lee «tā̊lå».",
    "origen": "aparato",
    "regla": "aparato-no-sustancial"
   }
@@ -13447,7 +14823,7 @@
    "ref": "17:19",
    "palabra": "הנה",
    "masoretico": "",
-   "es": "he aquí",
+   "es": "ahí tienes",
    "razon": "fijado",
    "caso": "anexa",
    "nota": "SP-17.19.1"
@@ -13942,7 +15318,7 @@
    "ref": "19:34",
    "palabra": "הנה",
    "masoretico": "הנ",
-   "es": "he aquí",
+   "es": "ya que",
    "razon": null,
    "caso": "mismo",
    "nota": null
@@ -15436,7 +16812,7 @@
    "ref": "27:11",
    "palabra": "הנה",
    "masoretico": "הנ",
-   "es": "he aquí",
+   "es": "ya que",
    "razon": "fijado",
    "caso": "mismo",
    "nota": null
@@ -15562,7 +16938,7 @@
    "ref": "27:39",
    "palabra": "הנ",
    "masoretico": "הנה",
-   "es": "he aquí",
+   "es": "ahí tienes",
    "razon": "fijado",
    "caso": "mismo",
    "nota": null
@@ -16039,7 +17415,7 @@
    "ref": "30:36",
    "palabra": "הנני",
    "masoretico": "",
-   "es": "heme aquí",
+   "es": "aquí estoy",
    "razon": "fijado",
    "caso": "anexa",
    "nota": "SP-30.36.12"
@@ -17175,7 +18551,7 @@
    "masoretico": "אתה",
    "es": "con ella",
    "razon": null,
-   "caso": "mismo",
+   "caso": "vocales",
    "nota": null
   },
   "GL-34.3.1": {
@@ -17310,7 +18686,7 @@
    "masoretico": "לוא",
    "es": "no serán",
    "razon": null,
-   "caso": "mismo",
+   "caso": "vocales",
    "nota": null
   },
   "GL-34.24.1": {
@@ -17319,7 +18695,7 @@
    "masoretico": "ימלו",
    "es": "fueron circuncidados",
    "razon": null,
-   "caso": "mismo",
+   "caso": "vocales",
    "nota": null
   },
   "GL-34.27.1": {
@@ -17355,7 +18731,7 @@
    "masoretico": "כ",
    "es": "como",
    "razon": "fijado",
-   "caso": "mismo",
+   "caso": "vocales",
    "nota": null
   },
   "GL-34.31.3": {
@@ -17364,7 +18740,7 @@
    "masoretico": "זונה",
    "es": "prostituta",
    "razon": "fijado",
-   "caso": "mismo",
+   "caso": "vocales",
    "nota": null
   },
   "GL-34.31.4": {
@@ -17382,7 +18758,7 @@
    "masoretico": "הוא",
    "es": "que es",
    "razon": null,
-   "caso": "mismo",
+   "caso": "vocales",
    "nota": null
   },
   "GL-35.7.1": {
@@ -17447,9 +18823,792 @@
    "razon": null,
    "caso": "mismo",
    "nota": null
+  },
+  "GL-36.2.1": {
+   "ref": "36:2",
+   "palabra": "בנ",
+   "masoretico": "בת",
+   "es": "hijo de",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-36.2.1"
+  },
+  "GL-36.3.1": {
+   "ref": "36:3",
+   "palabra": "מחלת",
+   "masoretico": "בשמת",
+   "es": "Majalat",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-36.3.1"
+  },
+  "GL-36.4.1": {
+   "ref": "36:4",
+   "palabra": "מחלת",
+   "masoretico": "בשמת",
+   "es": "Majalat",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-36.4.1"
+  },
+  "GL-36.6.1": {
+   "ref": "36:6",
+   "palabra": "מארצ",
+   "masoretico": "ארצ",
+   "es": "de la tierra de",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-36.6.3"
+  },
+  "GL-36.6.2": {
+   "ref": "36:6",
+   "palabra": "כנענ",
+   "masoretico": "",
+   "es": "Kena'an",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-36.6.4"
+  },
+  "GL-36.10.1": {
+   "ref": "36:10",
+   "palabra": "ו",
+   "masoretico": "",
+   "es": "y",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-36.10.1"
+  },
+  "GL-36.10.2": {
+   "ref": "36:10",
+   "palabra": "מחלת",
+   "masoretico": "בשמת",
+   "es": "Majalat",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-36.10.2"
+  },
+  "GL-36.11.1": {
+   "ref": "36:11",
+   "palabra": "ו",
+   "masoretico": "",
+   "es": "y",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-36.11.1"
+  },
+  "GL-36.13.1": {
+   "ref": "36:13",
+   "palabra": "מחלת",
+   "masoretico": "בשמת",
+   "es": "Majalat",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-36.13.2"
+  },
+  "GL-36.14.1": {
+   "ref": "36:14",
+   "palabra": "בנ",
+   "masoretico": "בת",
+   "es": "hijo de",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-36.14.1"
+  },
+  "GL-36.17.1": {
+   "ref": "36:17",
+   "palabra": "מחלת",
+   "masoretico": "בשמת",
+   "es": "Majalat",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-36.17.2"
+  },
+  "GL-36.19.1": {
+   "ref": "36:19",
+   "palabra": "עשו",
+   "masoretico": "",
+   "es": "'Esav",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-36.19.1"
+  },
+  "GL-36.20.1": {
+   "ref": "36:20",
+   "palabra": "ו",
+   "masoretico": "",
+   "es": "y",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-36.20.1"
+  },
+  "GL-36.24.1": {
+   "ref": "36:24",
+   "palabra": "איה",
+   "masoretico": "איה",
+   "es": "'Ayáh",
+   "razon": null,
+   "caso": "vocales",
+   "nota": null
+  },
+  "GL-36.26.1": {
+   "ref": "36:26",
+   "palabra": "יתרנ",
+   "masoretico": "יתרנ",
+   "es": "Yitrán",
+   "razon": null,
+   "caso": "vocales",
+   "nota": null
+  },
+  "GL-36.27.1": {
+   "ref": "36:27",
+   "palabra": "ו",
+   "masoretico": "",
+   "es": "y",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-36.27.1"
+  },
+  "GL-36.28.1": {
+   "ref": "36:28",
+   "palabra": "ו",
+   "masoretico": "",
+   "es": "y",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-36.28.1"
+  },
+  "GL-36.35.1": {
+   "ref": "36:35",
+   "palabra": "המדיני",
+   "masoretico": "מדינ",
+   "es": "el Midyaní",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-36.35.1"
+  },
+  "GL-36.43.1": {
+   "ref": "36:43",
+   "palabra": "משפחותמ",
+   "masoretico": "משבתמ",
+   "es": "sus familias",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-36.43.2"
+  },
+  "GL-37.3.1": {
+   "ref": "37:3",
+   "palabra": "יעש",
+   "masoretico": "עשה",
+   "es": "hizo",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-37.4.1": {
+   "ref": "37:4",
+   "palabra": "בניו",
+   "masoretico": "אחיו",
+   "es": "sus hijos",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-37.4.1"
+  },
+  "GL-37.4.2": {
+   "ref": "37:4",
+   "palabra": "דברו",
+   "masoretico": "דברו",
+   "es": "hablarle",
+   "razon": "fijado",
+   "caso": "vocales",
+   "nota": null
+  },
+  "GL-37.10.1": {
+   "ref": "37:10",
+   "palabra": "ל",
+   "masoretico": "אל",
+   "es": "a",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-37.10.2": {
+   "ref": "37:10",
+   "palabra": "ל",
+   "masoretico": "אל",
+   "es": "a",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-37.13.1": {
+   "ref": "37:13",
+   "palabra": "לוא",
+   "masoretico": "לוא",
+   "es": "ahora mismo",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-37.13.1"
+  },
+  "GL-37.14.1": {
+   "ref": "37:14",
+   "palabra": "ו",
+   "masoretico": "",
+   "es": "y",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-37.14.1"
+  },
+  "GL-37.15.1": {
+   "ref": "37:15",
+   "palabra": "האיש",
+   "masoretico": "איש",
+   "es": "el hombre",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-37.15.1"
+  },
+  "GL-37.16.1": {
+   "ref": "37:16",
+   "palabra": "אני",
+   "masoretico": "אנכי",
+   "es": "yo",
+   "razon": null,
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-37.17.1": {
+   "ref": "37:17",
+   "palabra": "שמעתמ",
+   "masoretico": "שמעתי",
+   "es": "los escuché",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-37.17.1"
+  },
+  "GL-37.17.2": {
+   "ref": "37:17",
+   "palabra": "אחרי",
+   "masoretico": "אחר",
+   "es": "detrás de",
+   "razon": null,
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-37.19.1": {
+   "ref": "37:19",
+   "palabra": "הלז",
+   "masoretico": "הלזה",
+   "es": "aquel",
+   "razon": null,
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-37.20.1": {
+   "ref": "37:20",
+   "palabra": "אמרנו",
+   "masoretico": "אמרנו",
+   "es": "diremos de él",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-37.20.3"
+  },
+  "GL-37.20.2": {
+   "ref": "37:20",
+   "palabra": "יהיה",
+   "masoretico": "יהיו",
+   "es": "será",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-37.20.5"
+  },
+  "GL-37.24.1": {
+   "ref": "37:24",
+   "palabra": "יקחו",
+   "masoretico": "יקחהו",
+   "es": "tomaron",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-37.24.1"
+  },
+  "GL-37.25.1": {
+   "ref": "37:25",
+   "palabra": "ההלכימ",
+   "masoretico": "הולכימ",
+   "es": "yendo",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-37.27.1": {
+   "ref": "37:27",
+   "palabra": "ו",
+   "masoretico": "",
+   "es": "y",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-37.27.2"
+  },
+  "GL-37.33.1": {
+   "ref": "37:33",
+   "palabra": "היא",
+   "masoretico": "",
+   "es": "es",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-37.33.3"
+  },
+  "GL-37.35.1": {
+   "ref": "37:35",
+   "palabra": "על",
+   "masoretico": "אל",
+   "es": "sobre",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-37.35.1"
+  },
+  "GL-37.36.1": {
+   "ref": "37:36",
+   "palabra": "את",
+   "masoretico": "",
+   "es": "a",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-37.36.2"
+  },
+  "GL-37.36.2": {
+   "ref": "37:36",
+   "palabra": "יוספ",
+   "masoretico": "אתו",
+   "es": "Yosef",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-37.36.3"
+  },
+  "GL-37.36.3": {
+   "ref": "37:36",
+   "palabra": "מצרימה",
+   "masoretico": "מצרימ",
+   "es": "Mitzráymah",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-37.36.5"
+  },
+  "GL-38.3.1": {
+   "ref": "38:3",
+   "palabra": "תקרא",
+   "masoretico": "יקרא",
+   "es": "llamó",
+   "razon": null,
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-38.5.1": {
+   "ref": "38:5",
+   "palabra": "יהי",
+   "masoretico": "היה",
+   "es": "fue",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-38.10.1": {
+   "ref": "38:10",
+   "palabra": "את",
+   "masoretico": "",
+   "es": "a",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-38.10.1"
+  },
+  "GL-38.13.1": {
+   "ref": "38:13",
+   "palabra": "כלתו",
+   "masoretico": "",
+   "es": "su nuera",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-38.13.1"
+  },
+  "GL-38.14.1": {
+   "ref": "38:14",
+   "palabra": "תתכס",
+   "masoretico": "תכס",
+   "es": "cubrió",
+   "razon": null,
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-38.16.1": {
+   "ref": "38:16",
+   "palabra": "ו",
+   "masoretico": "",
+   "es": "y",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-38.16.2"
+  },
+  "GL-38.21.1": {
+   "ref": "38:21",
+   "palabra": "המקומ",
+   "masoretico": "מקמה",
+   "es": "el lugar",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-38.21.1"
+  },
+  "GL-38.21.2": {
+   "ref": "38:21",
+   "palabra": "ההיא",
+   "masoretico": "הוא",
+   "es": "aquella",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-38.23.1": {
+   "ref": "38:23",
+   "palabra": "את",
+   "masoretico": "",
+   "es": "a",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-38.23.2"
+  },
+  "GL-38.24.1": {
+   "ref": "38:24",
+   "palabra": "שלשת",
+   "masoretico": "שלש",
+   "es": "tres",
+   "razon": null,
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-38.24.2": {
+   "ref": "38:24",
+   "palabra": "זנימ",
+   "masoretico": "זנונימ",
+   "es": "prostitución",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-38.25.1": {
+   "ref": "38:25",
+   "palabra": "חתימ",
+   "masoretico": "חתמת",
+   "es": "prenda de garantía",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-38.25.2": {
+   "ref": "38:25",
+   "palabra": "פתיל",
+   "masoretico": "פתילימ",
+   "es": "cinturón",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-38.26.1": {
+   "ref": "38:26",
+   "palabra": "צדקה",
+   "masoretico": "צדקה",
+   "es": "justificada",
+   "razon": "fijado",
+   "caso": "vocales",
+   "nota": null
+  },
+  "GL-38.28.1": {
+   "ref": "38:28",
+   "palabra": "ראישונ",
+   "masoretico": "ראשנה",
+   "es": "primero",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-38.29.1": {
+   "ref": "38:29",
+   "palabra": "עלינו",
+   "masoretico": "עליכ",
+   "es": "sobre nosotros",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-38.29.1"
+  },
+  "GL-38.29.2": {
+   "ref": "38:29",
+   "palabra": "תקרא",
+   "masoretico": "יקרא",
+   "es": "llamó",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-38.29.3": {
+   "ref": "38:29",
+   "palabra": "את",
+   "masoretico": "",
+   "es": "a",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-38.29.2"
+  },
+  "GL-38.30.1": {
+   "ref": "38:30",
+   "palabra": "אחרי",
+   "masoretico": "אחר",
+   "es": "después",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-38.30.2": {
+   "ref": "38:30",
+   "palabra": "כנ",
+   "masoretico": "",
+   "es": "de eso",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-38.30.1"
+  },
+  "GL-38.30.3": {
+   "ref": "38:30",
+   "palabra": "תקרא",
+   "masoretico": "יקרא",
+   "es": "llamó",
+   "razon": null,
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-39.2.1": {
+   "ref": "39:2",
+   "palabra": "בית",
+   "masoretico": "בית",
+   "es": "casa de",
+   "razon": "fijado",
+   "caso": "vocales",
+   "nota": null
+  },
+  "GL-39.4.1": {
+   "ref": "39:4",
+   "palabra": "עיני",
+   "masoretico": "עיניו",
+   "es": "ojos de",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-39.4.1"
+  },
+  "GL-39.4.2": {
+   "ref": "39:4",
+   "palabra": "אדניו",
+   "masoretico": "",
+   "es": "su señor",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-39.4.2"
+  },
+  "GL-39.4.3": {
+   "ref": "39:4",
+   "palabra": "אשר",
+   "masoretico": "",
+   "es": "que",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-39.4.3"
+  },
+  "GL-39.8.1": {
+   "ref": "39:8",
+   "palabra": "מאומה",
+   "masoretico": "מה",
+   "es": "nada",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-39.8.1"
+  },
+  "GL-39.8.2": {
+   "ref": "39:8",
+   "palabra": "ביתו",
+   "masoretico": "בית",
+   "es": "su casa",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-39.8.2"
+  },
+  "GL-39.10.1": {
+   "ref": "39:10",
+   "palabra": "ו",
+   "masoretico": "",
+   "es": "y",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-39.10.1"
+  },
+  "GL-39.11.1": {
+   "ref": "39:11",
+   "palabra": "יוספ",
+   "masoretico": "",
+   "es": "Yosef",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-39.11.2"
+  },
+  "GL-39.11.2": {
+   "ref": "39:11",
+   "palabra": "בבית",
+   "masoretico": "",
+   "es": "en casa",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-39.11.3"
+  },
+  "GL-39.12.1": {
+   "ref": "39:12",
+   "palabra": "בגדיו",
+   "masoretico": "בגדו",
+   "es": "sus ropas",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-39.12.1"
+  },
+  "GL-39.12.2": {
+   "ref": "39:12",
+   "palabra": "בגדיו",
+   "masoretico": "בגדו",
+   "es": "sus ropas",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-39.12.2"
+  },
+  "GL-39.13.1": {
+   "ref": "39:13",
+   "palabra": "בגדיו",
+   "masoretico": "בגדו",
+   "es": "sus ropas",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-39.13.1"
+  },
+  "GL-39.13.2": {
+   "ref": "39:13",
+   "palabra": "ויצא",
+   "masoretico": "",
+   "es": "y salió",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-39.13.2"
+  },
+  "GL-39.15.1": {
+   "ref": "39:15",
+   "palabra": "הרמי",
+   "masoretico": "הרימתי",
+   "es": "levanté",
+   "razon": "fijado",
+   "caso": "mismo",
+   "nota": null
+  },
+  "GL-39.15.2": {
+   "ref": "39:15",
+   "palabra": "בגדיו",
+   "masoretico": "בגדו",
+   "es": "sus ropas",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-39.15.1"
+  },
+  "GL-39.15.3": {
+   "ref": "39:15",
+   "palabra": "בידי",
+   "masoretico": "אצלי",
+   "es": "en mi mano",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-39.15.2"
+  },
+  "GL-39.16.1": {
+   "ref": "39:16",
+   "palabra": "בגדיו",
+   "masoretico": "בגדו",
+   "es": "sus ropas",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-39.16.1"
+  },
+  "GL-39.18.1": {
+   "ref": "39:18",
+   "palabra": "בגדיו",
+   "masoretico": "בגדו",
+   "es": "sus ropas",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-39.18.2"
+  },
+  "GL-39.23.1": {
+   "ref": "39:23",
+   "palabra": "כל",
+   "masoretico": "",
+   "es": "todo",
+   "razon": "fijado",
+   "caso": "anexa",
+   "nota": "SP-39.23.1"
+  },
+  "GL-39.23.2": {
+   "ref": "39:23",
+   "palabra": "אשר",
+   "masoretico": "אשר",
+   "es": "lo que",
+   "razon": "fijado",
+   "caso": "vocales",
+   "nota": null
+  },
+  "GL-40.8.1": {
+   "ref": "40:8",
+   "palabra": "לוא",
+   "masoretico": "לוא",
+   "es": "ya que",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-40.8.2"
+  },
+  "GL-40.10.1": {
+   "ref": "40:10",
+   "palabra": "אפרחת",
+   "masoretico": "פרחת",
+   "es": "un brote",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-40.10.2"
+  },
+  "GL-40.11.1": {
+   "ref": "40:11",
+   "palabra": "על",
+   "masoretico": "אל",
+   "es": "sobre",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-40.11.1"
+  },
+  "GL-40.17.1": {
+   "ref": "40:17",
+   "palabra": "מעל",
+   "masoretico": "מנ",
+   "es": "de encima de",
+   "razon": "fijado",
+   "caso": "cambia",
+   "nota": "SP-40.17.1"
+  },
+  "GL-40.21.1": {
+   "ref": "40:21",
+   "palabra": "את",
+   "masoretico": "",
+   "es": "a",
+   "razon": null,
+   "caso": "anexa",
+   "nota": "SP-40.21.1"
   }
  },
  "_share": {
-  "chapters": "1-35"
+  "chapters": "1-40"
  }
 }

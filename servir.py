@@ -24,5 +24,5 @@ class Servidor(socketserver.ThreadingMixIn, socketserver.TCPServer):
 if __name__ == "__main__":
     with Servidor(("", PORT), Handler) as httpd:
         print(f"Visor solo lectura → http://127.0.0.1:{PORT}/")
-        print("  (Génesis 1–35 · sin ediciones)")
+        print("  (Génesis 1–40 · sin ediciones)")
         httpd.serve_forever()

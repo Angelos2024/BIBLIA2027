@@ -3,95 +3,154 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Génesis 1–35 · visor (solo lectura)</title>
+<link rel="icon" href="data:,"/>
+<title>Génesis 1–40 · visor (solo lectura)</title>
 <style>
-:root {
-  --morph-lang-size: 1.08rem;
-  --morph-hebrew-size: calc(1.08rem * 1.14);
-  --morph-label-size: calc(1.08rem * 0.66);
-  --bg: #edddce; --bd: #d5c1b1; --text: #2c1d1f; --muted: #6d5d52;
-  --primary: #4b2743; --gr: #395a93; --sp: #b42318;
+/* Colores de la muestra «Lectura primero» (BIBLIA_visor_estilos/03-lectura.html):
+   «Actual» es el del visor de siempre; «Penumbra» el navy oscuro. */
+:root, [data-tema="actual"] {
+  --bg:#edddce; --ink:#2c1d1f; --muted:#6d5d52; --line:#d5c1b1;
+  --paper:#ffffff; --top:#fffaf4; --gr:#395a93; --sp:#b42318; --ok:#1f6b3a;
+  --add:#eef3fb; --spadd:#fdeeee; --pri:#4b2743; --pri-ink:#fffaf4;
+  --morph:#9a6b3a;
+  --caja:#ffffff; --caja-borde:var(--line);
+  --enlace:var(--pri); --sombra:rgba(44,29,31,.16);
+  color-scheme: light;
+}
+[data-tema="penumbra"] {
+  --bg:#06060d; --ink:#f7f8fc; --muted:#c2c6d4; --line:#3d4a72;
+  --paper:#191a2e; --inter:#1c2858; --top:#12131f; --gr:#9ec0ff; --sp:#ff8f88; --ok:#7dcea0;
+  --add:#314a82; --spadd:#4a2c3c; --pri:#2f4db8; --pri-ink:#f7f8fc;
+  --morph:#d4c09a;
+  --caja:var(--inter); --caja-borde:#4a5d94;
+  --enlace:var(--gr); --sombra:rgba(0,0,0,.55);
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, "Segoe UI", sans-serif; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+.top, .toggles, summary, .meta, .kicker, .lxx-et, .pista, .creditos,
+.consulta, #leyenda, button, select { font-family: "Segoe UI", system-ui, sans-serif; }
 .top {
   position: sticky; top: 0; z-index: 8;
-  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px;
-  padding: 10px 18px; background: #fffaf4; border-bottom: 1px solid var(--bd);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  padding: 12px max(16px, calc((100% - 1120px) / 2));
+  background: var(--top); border-bottom: 1px solid var(--line);
 }
 .top b { font-size: 1rem; }
-.toggles { display: flex; gap: 14px; font-size: .9rem; }
-.toggles label { cursor: pointer; display: flex; align-items: center; gap: 5px; user-select: none; }
-select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-radius: 6px; background: #fff; }
-.nav-verse { display: flex; gap: 6px; }
-.nav-verse button {
-  font: inherit; font-size: .9rem; padding: 4px 10px; cursor: pointer;
-  border: 1px solid var(--bd); border-radius: 6px; background: #fff; color: var(--text);
+/* En el editor caben además «Cerrar cap.» y «Publicar Pages»: un poco menos de aire. */
+.top:has(.top-right) { gap: 8px; }
+.top label { display: flex; align-items: center; gap: 6px; font-size: .9rem; color: var(--muted); }
+.top select, .top button {
+  font: inherit; font-size: .95rem; min-height: 42px; padding: 6px 12px;
+  border: 1px solid var(--line); border-radius: 10px;
+  background: var(--paper); color: var(--ink); cursor: pointer;
 }
-.nav-verse button:hover:not(:disabled) { background: #fff4ea; }
+.top button:focus-visible, .top select:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.nav-verse { display: flex; gap: 8px; }
+.nav-verse button { min-width: 42px; }
+.nav-verse button.pri { background: var(--pri); color: var(--pri-ink); border-color: var(--pri); font-weight: 600; }
+.nav-verse button:hover:not(:disabled) { border-color: var(--muted); }
 .nav-verse button:disabled { opacity: .4; cursor: default; }
-#candado {
-  font: inherit; font-size: .9rem; padding: 4px 10px; cursor: pointer;
-  border: 1px solid var(--bd); border-radius: 6px; background: #fff; color: var(--text);
-}
 #candado.cerrado { background: #f3e6c8; border-color: #8a6a32; color: #6a4e16; }
 #candado:disabled { opacity: .45; cursor: default; }
-.wrap { max-width: 1180px; margin: 0 auto; padding: 18px; }
-.card {
-  background: #fff; border: 1px solid rgba(75,39,67,.14); border-radius: 18px;
-  overflow: hidden; box-shadow: 0 12px 28px rgba(15,23,42,.06);
+
+
+/* Interruptor Actual / Penumbra */
+.modo { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.modo-et { font-size: .82rem; color: var(--muted); cursor: pointer; user-select: none; }
+.modo-et.activo { color: var(--ink); font-weight: 700; }
+.top .interruptor {
+  position: relative; width: 52px; min-height: 32px; height: 32px; padding: 0;
+  border-radius: 999px; border: 1px solid var(--line); background: var(--bg);
 }
-.head {
-  display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start;
-  padding: .65rem 1.1rem .6rem;
-  background: linear-gradient(180deg, rgba(237,221,206,.42) 0%, rgba(255,255,255,.92) 100%);
-  border-bottom: 1px solid rgba(75,39,67,.12);
+.interruptor .pomo {
+  position: absolute; top: 3px; left: 3px; width: 24px; height: 24px;
+  border-radius: 50%; background: var(--pri); transition: transform .16s ease-out;
 }
-.ref { font-weight: 700; }
-.meta { font-size: .82rem; color: var(--muted); }
-.lxx-chip { font-size: .82rem; color: var(--gr); text-align: right; max-width: 62%; line-height: 1.4; }
-.lxx-chip span { opacity: .7; font-size: .72rem; display: block; }
+.interruptor[aria-checked="true"] .pomo { transform: translateX(20px); }
+
+.wrap { width: min(1120px, calc(100% - 48px)); margin: 0 auto; padding: 24px 0 28px; }
+.toggles { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.toggles label {
+  display: flex; gap: 6px; align-items: center; min-height: 40px; padding: 0 12px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--paper);
+  color: var(--ink); cursor: pointer; user-select: none; font-size: .92rem;
+}
+.toggles input { accent-color: var(--pri); }
+.card { display: flex; flex-direction: column; gap: 16px; }
+
+/* Bloque 1 · interlineal */
+details.interlineal {
+  background: var(--caja); border: 1px solid var(--caja-borde); border-radius: 14px;
+  padding: 8px 12px 14px; width: 100%;
+}
+summary {
+  cursor: pointer; min-height: 36px; display: flex; align-items: center; gap: 8px;
+  font-weight: 650; font-size: 1.05rem; list-style: none;
+}
+summary::-webkit-details-marker { display: none; }
+summary::before {
+  content: "▸"; color: var(--muted); font-size: .85rem; transition: transform .12s ease-out;
+}
+details[open] > summary::before { transform: rotate(90deg); }
+summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 6px; }
+.meta { font-size: .82rem; color: var(--muted); margin: 0 0 2px; }
+.p-chip {
+  display: inline-block; margin-left: 6px; padding: 0 8px; cursor: pointer;
+  color: var(--sp); border: 1px solid color-mix(in srgb, var(--sp) 45%, transparent);
+  border-radius: 999px; font-weight: 600;
+}
+.p-chip:focus-visible { outline: 2px solid var(--sp); outline-offset: 1px; }
 .strip {
   display: flex; flex-direction: row; flex-wrap: wrap; direction: rtl;
-  align-items: flex-start; padding: .85rem 1.1rem 1rem;
+  align-items: flex-start; margin-top: 8px; width: 100%;
 }
 .col {
-  min-width: 4.6rem; max-width: 6.8rem; padding: 6px 8px 8px;
-  text-align: center; border-right: 1px solid #efe6dc;
-  overflow: hidden; flex: 0 0 auto; isolation: isolate;
+  min-width: 5.1rem; max-width: 7.4rem; padding: 8px 6px;
+  text-align: center; overflow: hidden; flex: 0 0 auto; isolation: isolate;
+  border-radius: 6px;
 }
 .col.caso-difiere { max-width: 12rem; overflow: visible; }
-.col.add { background: #eef3fb; border-left: 2px solid rgba(57,90,147,.4); }
-.col.spadd { background: #fdeeee; border-left: 2px solid rgba(180,35,24,.35); }
+.col.add { background: var(--add); }
+.col.spadd { background: var(--spadd); }
 .he {
   font-family: "SBL Hebrew","Ezra SIL","Times New Roman",serif;
-  font-size: var(--morph-hebrew-size); direction: rtl; min-height: 1.5rem; color: #24181a;
+  font-size: 1.28rem; direction: rtl; min-height: 1.5rem; color: var(--ink);
 }
 .col.add .he, .marker {
-  font-family: system-ui, sans-serif; font-size: .65rem; font-weight: 700;
+  font-family: "Segoe UI", system-ui, sans-serif; font-size: .62rem; font-weight: 700;
   letter-spacing: .04em; text-transform: uppercase; color: var(--gr); min-height: auto;
 }
 .col.spadd .marker { color: var(--sp); }
 .morph {
-  font-size: var(--morph-label-size); color: #9a6b3a; margin: 2px auto 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: .68rem; color: var(--morph); margin: 2px auto 0;
   letter-spacing: .02em; font-weight: 600; line-height: 1.22;
   max-width: 11ch; word-break: break-all; overflow-wrap: anywhere;
 }
-.es { font-size: calc(var(--morph-lang-size) * .78); margin-top: 3px; min-height: 1.15em; direction: ltr; unicode-bidi: isolate; }
+.es {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: .84rem; margin-top: 3px; min-height: 1.15em; color: var(--ink);
+  direction: ltr; unicode-bidi: isolate;
+}
 .es-sp { color: var(--sp); font-weight: 700; }
-.sp.vacia { color: #9a9a9a; font-weight: 400; }
 .hide-sp .es-sp { display: none; }
 .gr {
   font-family: "SBL Greek","GFS Didot","Times New Roman",serif;
-  font-size: .82rem; color: var(--gr); margin-top: 3px;
+  font-size: .88rem; color: var(--gr); margin-top: 3px;
 }
 .sp {
   font-family: "SBL Hebrew","Ezra SIL","Times New Roman",serif;
-  font-size: 1.05rem; direction: rtl; margin-top: 5px; color: #6a5348;
+  font-size: 1.05rem; direction: rtl; margin-top: 5px; color: var(--muted);
 }
-.sp.eq { color: #d2c4b6; font-size: .7rem; }
+.sp.vacia { color: var(--muted); opacity: .55; font-weight: 400; }
+.sp.eq { color: var(--line); font-size: .7rem; }
 .sp-add {
-  margin-top: 6px; padding-top: 4px; border-top: 1px dashed rgba(180,35,24,.35);
+  margin-top: 6px; padding-top: 4px;
+  border-top: 1px dashed color-mix(in srgb, var(--sp) 40%, transparent);
   color: var(--sp);
 }
 .sp-unida { border: 0; margin: 0; padding: 0; min-height: 0; }
@@ -100,7 +159,7 @@ select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-ra
   font-size: 1.05rem; direction: rtl; font-weight: 700;
 }
 .hide-morph .morph { display: none; }
-.hide-lxx .gr, .hide-lxx .lxx-chip, .hide-lxx .col.add .marker { display: none; }
+.hide-lxx .gr, .hide-lxx .lxxbox, .hide-lxx .col.add .marker { display: none; }
 .hide-lxx .col.add > .morph { display: none; }
 .hide-lxx .col.add:not(.has-sp-plus) { display: none; }
 .hide-lxx.hide-sp .col.add { display: none; }
@@ -108,18 +167,35 @@ select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-ra
 /* orden: el hebreo SP va cruzado a propósito; el español MT no se oculta
    (lección 19:28 כל/פני). */
 .card:not(.hide-sp) .has-sp-plus:not(.caso-difiere):not(.caso-omite):not(.caso-orden) .es-mt { display: none; }
-.personal {
-  padding: .55rem 1.1rem .85rem; font-size: .95rem; line-height: 1.5;
-  border-top: 1px solid rgba(75,39,67,.1);
+
+/* Bloque 2 · lectura del verso (el texto personal) */
+.lectura-bloque {
+  background: var(--caja); border: 1px solid var(--caja-borde); border-radius: 14px;
+  padding: 16px 18px 14px; width: 100%;
 }
-.personal .lab { color: #1f6b3a; font-size: .72rem; font-weight: 700; letter-spacing: .08em; margin-right: 8px; }
+.kicker { font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+/* La marca verde «PERSONAL» del visor original: el texto es la traducción propia. */
+.kicker .lab { color: var(--ok); font-weight: 700; }
+.lectura { max-width: 68ch; margin: 8px 0 0; font-size: 1.35rem; line-height: 1.65; color: var(--ink); }
 [data-caso] { cursor: pointer; }
-.personal [data-caso] { border-bottom: 1px dotted rgba(180,35,24,.55); }
+.lectura [data-caso] { border-bottom: 1px dotted var(--sp); }
+.lectura .es-sp:focus-visible { outline: 2px solid color-mix(in srgb, var(--sp) 55%, transparent); outline-offset: 2px; border-radius: 3px; }
+.lectura .ap-abierta { background: color-mix(in srgb, var(--sp) 14%, transparent); border-radius: 3px; }
+
+/* Bloque 3 · LXX */
+.lxxbox {
+  background: var(--caja); border: 1px solid var(--caja-borde); border-radius: 14px;
+  padding: 12px 18px; width: 100%; color: var(--gr); font-size: 1rem; line-height: 1.5;
+}
+.lxx-et { color: var(--gr); }
+.lxxbox [lang="el"] { font-family: "SBL Greek","GFS Didot","Times New Roman",serif; font-size: 1.05rem; }
+.pista { margin: 14px 0 0; color: var(--muted); font-size: .88rem; }
+
 .consulta {
   margin-top: 18px;
   padding: .9rem 1.1rem 1rem;
-  background: #fffaf4;
-  border: 1px solid var(--bd);
+  background: var(--top);
+  border: 1px solid var(--line);
   border-radius: 14px;
 }
 .consulta form {
@@ -128,11 +204,11 @@ select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-ra
   gap: 10px;
   margin: 0;
   padding: 6px 6px 6px 18px;
-  background: #fff;
-  border: 1px solid var(--bd);
+  background: var(--paper);
+  border: 1px solid var(--line);
   border-radius: 999px;
 }
-.consulta form:focus-within { border-color: var(--primary); }
+.consulta form:focus-within { border-color: var(--pri); }
 .consulta label {
   position: absolute; width: 1px; height: 1px; overflow: hidden;
   clip: rect(0 0 0 0); clip-path: inset(50%);
@@ -151,7 +227,7 @@ select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-ra
   font: inherit;
   font-size: .95rem;
   line-height: 1.4;
-  color: var(--text);
+  color: var(--ink);
   outline: none;
 }
 .consulta textarea::placeholder { color: var(--muted); }
@@ -168,8 +244,8 @@ select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-ra
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background: var(--primary);
-  color: #fff;
+  background: var(--pri);
+  color: var(--pri-ink);
   display: grid;
   place-items: center;
   cursor: pointer;
@@ -178,8 +254,8 @@ select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-ra
 .consulta-resp {
   margin-top: .85rem;
   padding: .9rem 1rem 1rem;
-  background: #fff;
-  border: 1px solid rgba(75,39,67,.12);
+  background: var(--paper);
+  border: 1px solid var(--line);
   border-radius: 12px;
   line-height: 1.55;
   font-size: .95rem;
@@ -199,7 +275,7 @@ select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-ra
 .consulta-resp strong { font-weight: 700; }
 .consulta-resp hr {
   border: 0;
-  border-top: 1px solid rgba(75,39,67,.12);
+  border-top: 1px solid var(--line);
   margin: .85rem 0;
 }
 .consulta-resp .sigue { color: var(--muted); font-size: .9rem; }
@@ -208,28 +284,30 @@ select { font: inherit; padding: 3px 6px; border: 1px solid var(--bd); border-ra
 }
 /* ---- aparato critico de Florentin-Tal (anadido) ----------------------
    La palabra solo se ilumina al pasar por encima: el diseno no cambia. */
-.tiene-ap { cursor: pointer; border-radius: 4px; transition: background .12s; }
-.tiene-ap:hover { background: rgba(180,35,24,.10); }
-/* Marca permanente: el mismo punteado de .personal [data-caso]. Sin ella no
+.tiene-ap { cursor: pointer; transition: background .12s; }
+.tiene-ap:hover { background: color-mix(in srgb, var(--sp) 10%, transparent); }
+/* Marca permanente: el mismo punteado de la lectura [data-caso]. Sin ella no
    hay modo de ver que palabras abren el aparato. Para quitarla, borra las
    tres reglas siguientes. */
 .tiene-ap .sp, .tiene-ap .sp-add-he {
-  border-bottom: 1px dotted rgba(180,35,24,.55); padding-bottom: 1px;
+  border-bottom: 1px dotted color-mix(in srgb, var(--sp) 55%, transparent); padding-bottom: 1px;
 }
-.hide-sp .tiene-ap .he { border-bottom: 1px dotted rgba(180,35,24,.32); }
+.hide-sp .tiene-ap .he { border-bottom: 1px dotted color-mix(in srgb, var(--sp) 32%, transparent); }
 .tiene-ap.col.add .marker, .tiene-ap.col.spadd .marker {
-  border-bottom: 1px dotted rgba(180,35,24,.45);
+  border-bottom: 1px dotted color-mix(in srgb, var(--sp) 45%, transparent);
 }
-.tiene-ap:focus-visible { outline: 2px solid rgba(180,35,24,.45); outline-offset: 1px; }
-.col.ap-abierta { background: #fff6f3; }
+.tiene-ap:focus-visible { outline: 2px solid color-mix(in srgb, var(--sp) 45%, transparent); outline-offset: 1px; }
+.col.ap-abierta { background: color-mix(in srgb, var(--sp) 8%, var(--caja)); }
 #panel {
   position: fixed; top: 0; right: 0; bottom: 0; z-index: 60;
   width: min(25rem, 92vw); display: flex; flex-direction: column;
-  background: #fffaf4; border-left: 1px solid var(--bd);
-  box-shadow: -14px 0 34px rgba(44,29,31,.16);
+  background: var(--paper); color: var(--ink); border-left: 1px solid var(--line);
+  box-shadow: -14px 0 34px var(--sombra);
   transform: translateX(101%); transition: transform .18s ease-out;
 }
 #panel.abierto { transform: none; }
+/* Cerrado de verdad: si no, su sombra asoma en el borde derecho. */
+#panel[hidden] { display: none; }
 /* El panel EMPUJA el contenido en vez de taparlo: la tira va en RTL, asi
    que un panel flotante esconde justo el principio del verso. */
 body { transition: padding-right .18s ease-out; }
@@ -237,45 +315,54 @@ body.con-panel { padding-right: min(25rem, 92vw); }
 @media (max-width: 760px) { body.con-panel { padding-right: 0; } }
 #panel .p-top {
   display: flex; align-items: center; gap: 10px;
-  padding: .7rem .9rem .6rem; border-bottom: 1px solid var(--bd);
-  background: #fff;
+  padding: .7rem .9rem .6rem; border-bottom: 1px solid var(--line);
+  background: var(--paper);
 }
 #panel .p-ref { font-weight: 700; font-size: .95rem; }
 #panel .p-cerrar {
-  margin-left: auto; font: inherit; font-size: 1.1rem; line-height: 1;
-  padding: 2px 9px 4px; cursor: pointer;
-  border: 1px solid var(--bd); border-radius: 6px; background: #fff; color: var(--muted);
+  margin-left: auto; font-size: 1.2rem; line-height: 1;
+  min-width: 40px; min-height: 40px; padding: 0; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--muted);
 }
-#panel .p-cerrar:hover { background: #fff4ea; color: var(--text); }
+#panel .p-cerrar:hover { color: var(--ink); border-color: var(--muted); }
+#panel .p-cerrar:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 #panel .p-cuerpo { overflow: auto; padding: .85rem .95rem 1rem; }
 #panel .p-pal {
   font-family: "SBL Hebrew","Ezra SIL","Times New Roman",serif;
   font-size: 1.9rem; direction: rtl; color: var(--sp); line-height: 1.25;
 }
-#panel .p-lee { font-size: .95rem; color: var(--text); margin-top: 2px; }
+#panel .p-lee { font-size: .95rem; color: var(--ink); margin-top: 2px; }
 #panel .p-lee b { color: var(--sp); font-weight: 700; }
 #panel .p-aviso { font-size: .74rem; color: var(--muted); margin-top: 3px; line-height: 1.35; }
-#panel .p-bloque { margin-top: .95rem; padding-top: .7rem; border-top: 1px solid rgba(75,39,67,.12); }
+#panel .p-bloque { margin-top: .95rem; padding-top: .7rem; border-top: 1px solid var(--line); }
 #panel .p-rot {
+  font-family: "Segoe UI", system-ui, sans-serif;
   font-size: .68rem; font-weight: 700; letter-spacing: .09em;
   text-transform: uppercase; color: var(--muted); margin-bottom: 4px;
 }
 #panel .p-he {
   font-family: "SBL Hebrew","Ezra SIL","Times New Roman",serif;
-  font-size: 1.3rem; direction: rtl; color: #24181a;
+  font-size: 1.3rem; direction: rtl; color: var(--ink);
 }
-#panel .p-morph { font-size: .74rem; color: #9a6b3a; font-weight: 600; letter-spacing: .02em; }
+#panel .p-morph { font-family: "Segoe UI", system-ui, sans-serif; font-size: .74rem; color: var(--morph); font-weight: 600; letter-spacing: .02em; }
 #panel .p-gr { font-family: "SBL Greek","GFS Didot","Times New Roman",serif; color: var(--gr); font-size: 1rem; }
 #panel .p-es { font-size: .95rem; }
 #panel .p-es-sp { color: var(--sp); font-weight: 700; }
 #panel .p-caso {
-  display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .05em;
+  display: inline-block; font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: .7rem; font-weight: 700; letter-spacing: .05em;
   text-transform: uppercase; color: var(--sp);
-  border: 1px solid rgba(180,35,24,.4); border-radius: 999px; padding: 1px 8px;
+  border: 1px solid color-mix(in srgb, var(--sp) 40%, transparent); border-radius: 999px; padding: 1px 8px;
 }
-#panel .p-leyenda { font-size: .88rem; line-height: 1.45; margin-top: 5px; }
+#panel .p-leyenda { font-size: .9rem; line-height: 1.45; margin-top: 5px; }
 #panel .p-crit { font-size: .9rem; line-height: 1.5; }
-#panel .p-crit + .p-crit { margin-top: .5rem; padding-top: .5rem; border-top: 1px dotted rgba(75,39,67,.18); }
+#panel .p-crit + .p-crit { margin-top: .5rem; padding-top: .5rem; border-top: 1px dotted var(--line); }
+#panel .p-lema { font-family: "SBL Hebrew","Ezra SIL","Times New Roman",serif; font-size: 1.1rem; color: var(--sp); margin-left: 6px; }
+#panel .p-frente { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: .88rem; }
+#panel .p-frente td { padding: 4px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+#panel .p-frente .p-lado { font-family: "Segoe UI", system-ui, sans-serif; font-size: .74rem; color: var(--muted); white-space: nowrap; }
+#panel .p-frente .p-pal2 { font-family: "SBL Hebrew","Ezra SIL","Times New Roman",serif; font-size: 1.1rem; }
+#panel .p-frente tr.sp .p-pal2, #panel .p-frente tr.sp .p-glosa { color: var(--sp); }
 #panel .p-orig {
   font-size: .76rem; color: var(--muted); margin-top: 3px;
   font-family: ui-monospace, "Cascadia Code", Consolas, monospace; line-height: 1.4;
@@ -283,25 +370,30 @@ body.con-panel { padding-right: min(25rem, 92vw); }
 #panel .p-en { font-size: .9rem; line-height: 1.5; direction: ltr; }
 #panel .p-sin { font-size: .88rem; color: var(--muted); font-style: italic; }
 #panel .p-cred {
-  padding: .6rem .95rem .7rem; border-top: 1px solid var(--bd);
-  font-size: .7rem; line-height: 1.4; color: var(--muted); background: #fff;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  padding: .6rem .95rem .7rem; border-top: 1px solid var(--line);
+  font-size: .7rem; line-height: 1.4; color: var(--muted); background: var(--paper);
 }
-#panel .p-cred a { color: var(--primary); }
+#panel .p-cred a { color: var(--enlace); }
 .creditos {
-  max-width: 1180px; margin: 0 auto; padding: 0 18px 16px;
-  font-size: .7rem; line-height: 1.45; color: var(--muted);
+  width: min(1120px, calc(100% - 48px)); margin: 0 auto; padding: 0 0 20px;
+  font-size: .72rem; line-height: 1.45; color: var(--muted);
 }
-.creditos a { color: var(--primary); }
-@media (max-width: 640px) { #panel { width: 100vw; } }
+.creditos a { color: var(--enlace); }
+@media (max-width: 640px) {
+  #panel { width: 100vw; }
+  .wrap, .creditos { width: calc(100% - 24px); }
+  .modo { margin-left: 0; }
+}
 #leyenda {
   position: fixed; z-index: 40; display: none;
   max-width: 16rem; padding: .55rem .7rem;
-  background: #fffaf4; color: var(--sp);
-  border: 1px solid rgba(180,35,24,.45); border-radius: 8px;
+  background: var(--paper); color: var(--sp);
+  border: 1px solid color-mix(in srgb, var(--sp) 45%, transparent); border-radius: 8px;
   font-size: .82rem; line-height: 1.35; font-weight: 600;
-  box-shadow: 0 8px 20px rgba(44,29,31,.14);
+  box-shadow: 0 8px 20px var(--sombra);
 }
-#leyenda.pin { outline: 2px solid rgba(180,35,24,.25); }
+#leyenda.pin { outline: 2px solid color-mix(in srgb, var(--sp) 25%, transparent); }
 
 .badge-ro {
   font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
@@ -311,23 +403,32 @@ body.con-panel { padding-right: min(25rem, 92vw); }
 #candado, .consulta, #publicar-pages, .top-right { display: none !important; }
 </style>
 </head>
-<body>
+<body data-tema="actual">
+<script>try { if (localStorage.getItem('biblia-sp-tema') === 'penumbra') document.body.dataset.tema = 'penumbra'; } catch (e) {}</script>
 <div class="top">
-  <b>Génesis 1–35</b><span class="badge-ro">solo lectura</span>
-  <label>Cap. <select id="ch"></select></label>
-  <label>v. <select id="vs"></select></label>
+  <b>Génesis 1–40</b><span class="badge-ro">solo lectura</span>
+  <label>Cap. <select id="ch" aria-label="Capítulo"></select></label>
+  <label>v. <select id="vs" aria-label="Versículo"></select></label>
   <div class="nav-verse">
-    <button type="button" id="vs-prev">← Anterior</button>
-    <button type="button" id="vs-next">Siguiente →</button>
+    <button type="button" id="vs-prev" title="Verso anterior" aria-label="Verso anterior">←</button>
+    <button type="button" id="vs-next" class="pri">Siguiente →</button>
   </div>
+<div class="modo" role="group" aria-label="Modo de color">
+    <span class="modo-et" data-lado="actual">Actual</span>
+    <button type="button" class="interruptor" id="modo" role="switch" aria-checked="false" aria-label="Cambiar a Penumbra">
+      <span class="pomo" aria-hidden="true"></span>
+    </button>
+    <span class="modo-et" data-lado="penumbra">Penumbra</span>
+  </div>
+</div>
+<div class="wrap">
   <div class="toggles">
     <label><input type="checkbox" id="lay-morph"> Morfología</label>
     <label><input type="checkbox" id="lay-lxx" checked> LXX</label>
     <label><input type="checkbox" id="lay-sp" checked> Samaritano</label>
   </div>
-</div>
-<div class="wrap">
   <div class="card" id="card"></div>
+  <p class="pista">Pulsa lo subrayado en rojo para ver la nota samaritana y el aparato crítico.</p>
 </div>
 <aside id="panel" hidden aria-label="Aparato crítico">
   <div class="p-top">
@@ -355,7 +456,7 @@ body.con-panel { padding-right: min(25rem, 92vw); }
 </div>
 <div id="leyenda" role="tooltip" hidden></div>
 <script>
-const DATA_URL = 'genesis_1_35.json';
+const DATA_URL = 'genesis_1_40.json';
 const card = document.getElementById('card');
 const chSel = document.getElementById('ch');
 const vsSel = document.getElementById('vs');
@@ -375,7 +476,7 @@ const LEYENDA = {
 };
 const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
 let data = null;
-/** Instantánea de solo lectura (Génesis 1–35). Sin sync de editor. */
+/** Instantánea de solo lectura (Génesis 1–40). Sin sync de editor. */
 let payloadStamp = '';
 
 function stampPayload(json) {
@@ -393,6 +494,10 @@ function stampPayload(json) {
 
 
 let ch = 1, vs = 1;
+/** El interlineal se puede plegar; se recuerda entre versos. */
+const INTER = 'biblia-sp-inter';
+let interlinealAbierto = true;
+try { interlinealAbierto = localStorage.getItem(INTER) !== '0'; } catch (e) {}
 let pinEl = null;
 let candado = { cerrados: [] };
 
@@ -525,12 +630,43 @@ function casosPersonal(tokens) {
   return out;
 }
 
+/** Primer token con glosa de cada anexo de la lectura, en el mismo orden
+ *  que casosPersonal: asi cada marca roja sabe de que palabra es. */
+function runsPersonal(tokens) {
+  const out = [];
+  let first = -1;
+  const flush = () => { if (first >= 0) out.push(first); first = -1; };
+  tokens.forEach((t, i) => {
+    const plus = (t.k === 'add' || t.k === 'spadd') && (t.esSp || t.spRed);
+    if (plus) {
+      if ((t.esSp || '').trim() && first < 0) first = i;
+    } else {
+      flush();
+    }
+  });
+  flush();
+  return out;
+}
+
+/** Atributos para que una marca roja de la lectura abra la ficha de su
+ *  palabra, igual que su columna del interlineal (aparato o nota). */
+function attrAp(tokens, i) {
+  if (!Number.isInteger(i) || i < 0 || i >= tokens.length) return '';
+  const pal = clavesPalabra(tokens)[i];
+  if (!pal) return '';
+  const nota = idxTok(tokens[i], tokens).some(j => String(tokens[j].spNota || '').trim());
+  if (!infoAp(pal) && !nota) return '';
+  return ` data-ap="${escAttr(pal)}" data-tok="${i}" role="button"`;
+}
+
 function annotatePersonal(html, tokens) {
   const casos = casosPersonal(tokens);
+  const runs = runsPersonal(tokens);
   let i = 0;
   return String(html || '').replace(/<span class="es-sp">/g, () => {
-    const c = casos[i++] || 'anexa';
-    return `<span class="es-sp" data-caso="${c}" tabindex="0">`;
+    const k = i++;
+    const c = casos[k] || 'anexa';
+    return `<span class="es-sp" data-caso="${c}" tabindex="0"${attrAp(tokens, runs[k])}>`;
   });
 }
 
@@ -586,19 +722,19 @@ function marcarSentido(html, tokens) {
     const sp = frase || String(t.esSp || '').trim();
     if (!mt || mt === '—' || !sp || mismaGlosa(mt, sp)) return;
     const prev = tokens.slice(0, idx).filter(o => mismaGlosa(o.esAncla || o.es, mt)).length;
-    cambios.push({ mt, sp, nth: prev, nota: String(t.spNota || '').trim() });
+    cambios.push({ mt, sp, nth: prev, nota: String(t.spNota || '').trim(), idx });
   });
   if (!cambios.length) return html;
   const spots = [];
   cambios.forEach(c => {
     const pos = posGlosa(html, c.mt, c.nth);
-    if (pos >= 0) spots.push({ pos, sp: c.sp, nota: c.nota || '' });
+    if (pos >= 0) spots.push({ pos, sp: c.sp, nota: c.nota || '', idx: c.idx });
   });
   spots.sort((a, b) => b.pos - a.pos);
   let src = String(html || '');
   spots.forEach(s => {
     const nota = s.nota ? ` data-nota="${escAttr(s.nota)}"` : '';
-    const marcaRoja = `<span class="es-sp" data-caso="cambia" data-palabra="${escAttr(s.sp)}"${nota} tabindex="0">/${esc(s.sp)}</span>`;
+    const marcaRoja = `<span class="es-sp" data-caso="cambia" data-palabra="${escAttr(s.sp)}"${nota}${attrAp(tokens, s.idx)} tabindex="0">/${esc(s.sp)}</span>`;
     src = src.slice(0, s.pos) + marcaRoja + src.slice(s.pos);
   });
   return src;
@@ -1087,18 +1223,21 @@ function render() {
   if (!v) { card.innerHTML = ''; return; }
   const nAdd = v.nAdd || 0;
   card.innerHTML = `
-    <div class="head">
-      <div>
-        <div class="ref">Génesis ${ch}:${vs}</div>
-        <div class="meta">${nAdd ? nAdd + ' ADD LXX · ' : ''}${v.tokens.length} unidades${conAparato(v.tokens)}</div>
-      </div>
-      <div class="lxx-chip" dir="ltr" lang="el">
-        <span>LXX (GEN) ${ch}:${vs}</span>
-        ${esc(v.lxx || '')}
-      </div>
+    <details class="interlineal"${interlinealAbierto ? ' open' : ''}>
+      <summary><span class="ref">Génesis ${ch}:${vs}</span></summary>
+      <div class="meta">${nAdd ? nAdd + ' ADD LXX · ' : ''}${v.tokens.length} unidades${conAparato(v.tokens)}</div>
+      <div class="strip">${v.tokens.map(t => tokenHtml(t, v.tokens)).join('')}</div>
+    </details>
+    <div class="lectura-bloque">
+      <div class="kicker">Lectura del verso · <span class="lab">Personal</span></div>
+      <div class="lectura">${annotatePersonal(marcarSentido(v.personalHtml || esc(v.personal || ''), v.tokens), v.tokens)}</div>
     </div>
-    <div class="strip">${v.tokens.map(t => tokenHtml(t, v.tokens)).join('')}</div>
-    <div class="personal"><span class="lab">PERSONAL</span>${annotatePersonal(marcarSentido(v.personalHtml || esc(v.personal || ''), v.tokens), v.tokens)}</div>`;
+    ${v.lxx ? `<div class="lxxbox" dir="ltr"><strong class="lxx-et">LXX · </strong><span lang="el">${esc(v.lxx)}</span></div>` : ''}`;
+  const det = card.querySelector('details.interlineal');
+  if (det) det.addEventListener('toggle', () => {
+    interlinealAbierto = det.open;
+    try { localStorage.setItem(INTER, det.open ? '1' : '0'); } catch (e) {}
+  });
   layers();
   remember();
   pintarCandado();
@@ -1194,13 +1333,29 @@ async function init() {
   const chs = Object.keys(data.chapters).map(Number).sort((a,b)=>a-b);
   restorePos();
   restoreLayers();
-  candado = { cerrados: [] };
+  candado = { cerrados: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40] };
   chSel.innerHTML = chs.map(n => `<option value="${n}">${n}</option>`).join('');
   chSel.value = ch;
   fillVerses();
   render();
   chSel.onchange = () => { ch = +chSel.value; fillVerses(); render(); };
   vsSel.onchange = () => { vs = +vsSel.value; render(); };
+  // Un enlace #cap:vers abierto en la misma pestaña, o editado a mano en la
+  // barra de direcciones, también cambia de verso (antes solo al cargar).
+  window.addEventListener('hashchange', () => {
+    const m = /^#(\d+):(\d+)$/.exec(location.hash || '');
+    if (!m) return;
+    const c = +m[1], v = +m[2];
+    if (c === ch && v === vs) return;
+    const versos = data.chapters[String(c)];
+    if (!versos || !versos[String(v)]) return;
+    ch = c;
+    vs = v;
+    chSel.value = ch;
+    fillVerses();
+    vsSel.value = vs;
+    render();
+  });
   document.querySelectorAll('.toggles input').forEach(el => el.addEventListener('change', layers));
   document.getElementById('vs-prev').onclick = () => stepVerse(-1);
   document.getElementById('vs-next').onclick = () => stepVerse(1);
@@ -1252,9 +1407,21 @@ async function init() {
   });
   card.addEventListener('keydown', ev => {
     if (ev.key !== 'Enter' && ev.key !== ' ') return;
+    if (ev.target.closest('#p-chip-verso')) { ev.preventDefault(); abrirPanelVerso(); return; }
     const col = ev.target.closest('[data-ap]');
-    if (!col) return;
+    if (!col) {
+      // Una marca roja sin ficha: el teclado fija su globo, como el clic.
+      const el = ev.target.closest('[data-caso]');
+      if (!el) return;
+      ev.preventDefault();
+      pinEl = el;
+      showTip(el);
+      tip.classList.add('pin');
+      return;
+    }
     ev.preventDefault();
+    pinEl = null;
+    hideTip();
     abrirPanel(col.getAttribute('data-ap'), col, col.getAttribute('data-tok'));
   });
   card.addEventListener('click', ev => {
@@ -1285,6 +1452,31 @@ async function init() {
     if (ev.key === 'Escape') cerrarPanel();
   });
 }
+/* Modo de color: Actual / Penumbra (muestra «Lectura primero»). El tema se
+   pone antes de pintar (script al abrir <body>); aqui solo el interruptor. */
+const TEMA = 'biblia-sp-tema';
+const swTema = document.getElementById('modo');
+function setTema(nombre, guardar) {
+  const pen = nombre === 'penumbra';
+  document.body.dataset.tema = pen ? 'penumbra' : 'actual';
+  if (swTema) {
+    swTema.setAttribute('aria-checked', pen ? 'true' : 'false');
+    swTema.setAttribute('aria-label', pen ? 'Cambiar a Actual' : 'Cambiar a Penumbra');
+  }
+  document.querySelectorAll('.modo-et').forEach(el => {
+    el.classList.toggle('activo', el.dataset.lado === document.body.dataset.tema);
+  });
+  if (guardar) { try { localStorage.setItem(TEMA, document.body.dataset.tema); } catch (e) {} }
+}
+if (swTema) {
+  swTema.addEventListener('click', () => {
+    setTema(document.body.dataset.tema === 'penumbra' ? 'actual' : 'penumbra', true);
+  });
+  document.querySelectorAll('.modo-et').forEach(el => {
+    el.addEventListener('click', () => setTema(el.dataset.lado, true));
+  });
+}
+setTema(document.body.dataset.tema, false);
 init();
 </script>
 </body>
