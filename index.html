@@ -106,19 +106,21 @@ summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; bord
 .p-chip:focus-visible { outline: 2px solid var(--sp); outline-offset: 1px; }
 .strip {
   display: flex; flex-direction: row; flex-wrap: wrap; direction: rtl;
-  align-items: flex-start; margin-top: 8px; width: 100%;
+  align-items: flex-start; margin-top: 8px; width: 100%; gap: 6px 3px;
 }
 .col {
-  min-width: 5.1rem; max-width: 7.4rem; padding: 8px 6px;
-  text-align: center; overflow: hidden; flex: 0 0 auto; isolation: isolate;
+  /* Cada columna mide lo que su palabra más larga: angosta, pero sin cortar
+     ni encimar. Las frases de varias palabras parten entre palabras. */
+  min-width: 3.4rem; max-width: 9.5rem; padding: 7px 5px;
+  text-align: center; overflow: visible; flex: 0 0 auto; isolation: isolate;
   border-radius: 6px;
 }
-.col.caso-difiere { max-width: 12rem; overflow: visible; }
+.col.caso-difiere { max-width: 12rem; }
 .col.add { background: var(--add); }
 .col.spadd { background: var(--spadd); }
 .he {
   font-family: "SBL Hebrew","Ezra SIL","Times New Roman",serif;
-  font-size: 1.28rem; direction: rtl; min-height: 1.5rem; color: var(--ink);
+  font-size: 1.5rem; direction: rtl; min-height: 1.7rem; color: var(--ink); white-space: nowrap;
 }
 .col.add .he, .marker {
   font-family: "Segoe UI", system-ui, sans-serif; font-size: .62rem; font-weight: 700;
@@ -127,24 +129,24 @@ summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; bord
 .col.spadd .marker { color: var(--sp); }
 .morph {
   font-family: "Segoe UI", system-ui, sans-serif;
-  font-size: .68rem; color: var(--morph); margin: 2px auto 0;
+  font-size: .74rem; color: var(--morph); margin: 2px auto 0;
   letter-spacing: .02em; font-weight: 600; line-height: 1.22;
-  max-width: 11ch; word-break: break-all; overflow-wrap: anywhere;
+  max-width: 12ch; overflow-wrap: anywhere;
 }
 .es {
   font-family: "Segoe UI", system-ui, sans-serif;
-  font-size: .84rem; margin-top: 3px; min-height: 1.15em; color: var(--ink);
+  font-size: .98rem; margin-top: 3px; min-height: 1.15em; color: var(--ink); line-height: 1.25;
   direction: ltr; unicode-bidi: isolate;
 }
 .es-sp { color: var(--sp); font-weight: 700; }
 .hide-sp .es-sp { display: none; }
 .gr {
   font-family: "SBL Greek","GFS Didot","Times New Roman",serif;
-  font-size: .88rem; color: var(--gr); margin-top: 3px;
+  font-size: 1rem; color: var(--gr); margin-top: 3px; line-height: 1.25;
 }
 .sp {
   font-family: "SBL Hebrew","Ezra SIL","Times New Roman",serif;
-  font-size: 1.05rem; direction: rtl; margin-top: 5px; color: var(--muted);
+  font-size: 1.2rem; direction: rtl; margin-top: 5px; color: var(--muted); white-space: nowrap;
 }
 .sp.vacia { color: var(--muted); opacity: .55; font-weight: 400; }
 .sp.eq { color: var(--line); font-size: .7rem; }
