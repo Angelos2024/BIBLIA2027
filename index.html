@@ -59,17 +59,26 @@ body {
 
 
 /* Interruptor Actual / Penumbra */
-.modo { display: flex; align-items: center; gap: 8px; margin-left: auto; }
-.modo-et { font-size: .82rem; color: var(--muted); cursor: pointer; user-select: none; }
-.modo-et.activo { color: var(--ink); font-weight: 700; }
+.modo { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.fuente { display: flex; gap: 4px; }
+.top .fuente button { min-width: 42px; padding: 6px 8px; font-weight: 700; line-height: 1; }
+.top .fuente button span { font-size: .8em; margin-left: 1px; }
+#fuente-menos { font-size: .85rem; }
+#fuente-mas { font-size: 1.05rem; }
+.top .fuente button:disabled { opacity: .4; cursor: default; }
 .top .interruptor {
   position: relative; width: 52px; min-height: 32px; height: 32px; padding: 0;
   border-radius: 999px; border: 1px solid var(--line); background: var(--bg);
 }
 .interruptor .pomo {
   position: absolute; top: 3px; left: 3px; width: 24px; height: 24px;
-  border-radius: 50%; background: var(--pri); transition: transform .16s ease-out;
+  border-radius: 50%; background: var(--pri); color: var(--pri-ink);
+  display: grid; place-items: center; transition: transform .16s ease-out;
 }
+.interruptor .pomo svg { grid-area: 1 / 1; }
+.interruptor .ico-luna { display: none; }
+.interruptor[aria-checked="true"] .ico-sol { display: none; }
+.interruptor[aria-checked="true"] .ico-luna { display: block; }
 .interruptor[aria-checked="true"] .pomo { transform: translateX(20px); }
 
 .wrap { width: min(1120px, calc(100% - 48px)); margin: 0 auto; padding: 24px 0 28px; }
@@ -80,7 +89,12 @@ body {
   color: var(--ink); cursor: pointer; user-select: none; font-size: .92rem;
 }
 .toggles input { accent-color: var(--pri); }
-.card { display: flex; flex-direction: column; gap: 16px; }
+.card { display: flex; flex-direction: column; gap: 16px; font-size: calc(1rem * var(--escala, 1)); }
+/* Tamaño de letra: 2 niveles abajo y 2 arriba del normal (A− / A+). */
+[data-fuente="-2"] { --escala: .84; }
+[data-fuente="-1"] { --escala: .92; }
+[data-fuente="1"] { --escala: 1.1; }
+[data-fuente="2"] { --escala: 1.22; }
 
 /* Bloque 1 · interlineal */
 details.interlineal {
@@ -89,7 +103,7 @@ details.interlineal {
 }
 summary {
   cursor: pointer; min-height: 36px; display: flex; align-items: center; gap: 8px;
-  font-weight: 650; font-size: 1.05rem; list-style: none;
+  font-weight: 650; font-size: 1.05em; list-style: none;
 }
 summary::-webkit-details-marker { display: none; }
 summary::before {
@@ -97,7 +111,7 @@ summary::before {
 }
 details[open] > summary::before { transform: rotate(90deg); }
 summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 6px; }
-.meta { font-size: .82rem; color: var(--muted); margin: 0 0 2px; }
+.meta { font-size: .82em; color: var(--muted); margin: 0 0 2px; }
 .p-chip {
   display: inline-block; margin-left: 6px; padding: 0 8px; cursor: pointer;
   color: var(--sp); border: 1px solid color-mix(in srgb, var(--sp) 45%, transparent);
@@ -111,45 +125,45 @@ summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; bord
 .col {
   /* Cada columna mide lo que su palabra más larga: angosta, pero sin cortar
      ni encimar. Las frases de varias palabras parten entre palabras. */
-  min-width: 3.4rem; max-width: 9.5rem; padding: 7px 5px;
+  min-width: 3.4em; max-width: 9.5em; padding: 7px 5px;
   text-align: center; overflow: visible; flex: 0 0 auto; isolation: isolate;
   border-radius: 6px;
 }
-.col.caso-difiere { max-width: 12rem; }
+.col.caso-difiere { max-width: 12em; }
 .col.add { background: var(--add); }
 .col.spadd { background: var(--spadd); }
 .he {
   font-family: "SBL Hebrew","Ezra SIL","Times New Roman",serif;
-  font-size: 1.5rem; direction: rtl; min-height: 1.7rem; color: var(--ink); white-space: nowrap;
+  font-size: 1.5em; direction: rtl; min-height: 1.7em; color: var(--ink); white-space: nowrap;
 }
 .col.add .he, .marker {
-  font-family: "Segoe UI", system-ui, sans-serif; font-size: .62rem; font-weight: 700;
+  font-family: "Segoe UI", system-ui, sans-serif; font-size: .62em; font-weight: 700;
   letter-spacing: .04em; text-transform: uppercase; color: var(--gr); min-height: auto;
 }
 .col.spadd .marker { color: var(--sp); }
 .morph {
   font-family: "Segoe UI", system-ui, sans-serif;
-  font-size: .74rem; color: var(--morph); margin: 2px auto 0;
+  font-size: .74em; color: var(--morph); margin: 2px auto 0;
   letter-spacing: .02em; font-weight: 600; line-height: 1.22;
   max-width: 12ch; overflow-wrap: anywhere;
 }
 .es {
   font-family: "Segoe UI", system-ui, sans-serif;
-  font-size: .98rem; margin-top: 3px; min-height: 1.15em; color: var(--ink); line-height: 1.25;
+  font-size: .98em; margin-top: 3px; min-height: 1.15em; color: var(--ink); line-height: 1.25;
   direction: ltr; unicode-bidi: isolate;
 }
 .es-sp { color: var(--sp); font-weight: 700; }
 .hide-sp .es-sp { display: none; }
 .gr {
   font-family: "SBL Greek","GFS Didot","Times New Roman",serif;
-  font-size: 1rem; color: var(--gr); margin-top: 3px; line-height: 1.25;
+  font-size: 1em; color: var(--gr); margin-top: 3px; line-height: 1.25;
 }
 .sp {
   font-family: "SBL Hebrew","Ezra SIL","Times New Roman",serif;
-  font-size: 1.2rem; direction: rtl; margin-top: 5px; color: var(--muted); white-space: nowrap;
+  font-size: 1.2em; direction: rtl; margin-top: 5px; color: var(--muted); white-space: nowrap;
 }
 .sp.vacia { color: var(--muted); opacity: .55; font-weight: 400; }
-.sp.eq { color: var(--line); font-size: .7rem; }
+.sp.eq { color: var(--line); font-size: .7em; }
 .sp-add {
   margin-top: 6px; padding-top: 4px;
   border-top: 1px dashed color-mix(in srgb, var(--sp) 40%, transparent);
@@ -158,7 +172,7 @@ summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; bord
 .sp-unida { border: 0; margin: 0; padding: 0; min-height: 0; }
 .sp-add-he {
   font-family: "SBL Hebrew","Ezra SIL","Times New Roman",serif;
-  font-size: 1.05rem; direction: rtl; font-weight: 700;
+  font-size: 1.05em; direction: rtl; font-weight: 700;
 }
 .hide-morph .morph { display: none; }
 .hide-lxx .gr, .hide-lxx .lxxbox, .hide-lxx .col.add .marker { display: none; }
@@ -175,10 +189,10 @@ summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; bord
   background: var(--caja); border: 1px solid var(--caja-borde); border-radius: 14px;
   padding: 16px 18px 14px; width: 100%;
 }
-.kicker { font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.kicker { font-size: .78em; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 /* La marca verde «PERSONAL» del visor original: el texto es la traducción propia. */
 .kicker .lab { color: var(--ok); font-weight: 700; }
-.lectura { max-width: 68ch; margin: 8px 0 0; font-size: 1.35rem; line-height: 1.65; color: var(--ink); }
+.lectura { max-width: 68ch; margin: 8px 0 0; font-size: 1.35em; line-height: 1.65; color: var(--ink); }
 [data-caso] { cursor: pointer; }
 .lectura [data-caso] { border-bottom: 1px dotted var(--sp); }
 .lectura .es-sp:focus-visible { outline: 2px solid color-mix(in srgb, var(--sp) 55%, transparent); outline-offset: 2px; border-radius: 3px; }
@@ -187,10 +201,10 @@ summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; bord
 /* Bloque 3 · LXX */
 .lxxbox {
   background: var(--caja); border: 1px solid var(--caja-borde); border-radius: 14px;
-  padding: 12px 18px; width: 100%; color: var(--gr); font-size: 1rem; line-height: 1.5;
+  padding: 12px 18px; width: 100%; color: var(--gr); font-size: 1em; line-height: 1.5;
 }
 .lxx-et { color: var(--gr); }
-.lxxbox [lang="el"] { font-family: "SBL Greek","GFS Didot","Times New Roman",serif; font-size: 1.05rem; }
+.lxxbox [lang="el"] { font-family: "SBL Greek","GFS Didot","Times New Roman",serif; font-size: 1.05em; }
 .pista { margin: 14px 0 0; color: var(--muted); font-size: .88rem; }
 
 .consulta {
@@ -406,7 +420,7 @@ body.con-panel { padding-right: min(25rem, 92vw); }
 </style>
 </head>
 <body data-tema="actual">
-<script>try { if (localStorage.getItem('biblia-sp-tema') === 'penumbra') document.body.dataset.tema = 'penumbra'; } catch (e) {}</script>
+<script>try { if (localStorage.getItem('biblia-sp-tema') === 'penumbra') document.body.dataset.tema = 'penumbra'; const f = +localStorage.getItem('biblia-sp-fuente'); if (f >= -2 && f <= 2) document.body.dataset.fuente = String(f); } catch (e) {}</script>
 <div class="top">
   <b>Génesis 1–40</b><span class="badge-ro">solo lectura</span>
   <label>Cap. <select id="ch" aria-label="Capítulo"></select></label>
@@ -415,12 +429,17 @@ body.con-panel { padding-right: min(25rem, 92vw); }
     <button type="button" id="vs-prev" title="Verso anterior" aria-label="Verso anterior">←</button>
     <button type="button" id="vs-next" class="pri">Siguiente →</button>
   </div>
-<div class="modo" role="group" aria-label="Modo de color">
-    <span class="modo-et" data-lado="actual">Actual</span>
-    <button type="button" class="interruptor" id="modo" role="switch" aria-checked="false" aria-label="Cambiar a Penumbra">
-      <span class="pomo" aria-hidden="true"></span>
+<div class="modo" role="group" aria-label="Letra y modo de color">
+    <div class="fuente" role="group" aria-label="Tamaño de letra">
+      <button type="button" id="fuente-menos" title="Letra más chica" aria-label="Letra más chica">A<span aria-hidden="true">−</span></button>
+      <button type="button" id="fuente-mas" title="Letra más grande" aria-label="Letra más grande">A<span aria-hidden="true">+</span></button>
+    </div>
+    <button type="button" class="interruptor" id="modo" role="switch" aria-checked="false" aria-label="Cambiar a Penumbra" title="Modo claro / oscuro">
+      <span class="pomo" aria-hidden="true">
+        <svg class="ico-sol" viewBox="0 0 24 24" width="14" height="14"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg>
+        <svg class="ico-luna" viewBox="0 0 24 24" width="14" height="14"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z" fill="currentColor"/></svg>
+      </span>
     </button>
-    <span class="modo-et" data-lado="penumbra">Penumbra</span>
   </div>
 </div>
 <div class="wrap">
@@ -1465,20 +1484,28 @@ function setTema(nombre, guardar) {
     swTema.setAttribute('aria-checked', pen ? 'true' : 'false');
     swTema.setAttribute('aria-label', pen ? 'Cambiar a Actual' : 'Cambiar a Penumbra');
   }
-  document.querySelectorAll('.modo-et').forEach(el => {
-    el.classList.toggle('activo', el.dataset.lado === document.body.dataset.tema);
-  });
   if (guardar) { try { localStorage.setItem(TEMA, document.body.dataset.tema); } catch (e) {} }
 }
 if (swTema) {
   swTema.addEventListener('click', () => {
     setTema(document.body.dataset.tema === 'penumbra' ? 'actual' : 'penumbra', true);
   });
-  document.querySelectorAll('.modo-et').forEach(el => {
-    el.addEventListener('click', () => setTema(el.dataset.lado, true));
-  });
 }
 setTema(document.body.dataset.tema, false);
+/* Tamaño de letra del interlineal y la lectura: -2 … +2, se recuerda. */
+const FUENTE = 'biblia-sp-fuente';
+function setFuente(n, guardar) {
+  n = Math.max(-2, Math.min(2, n | 0));
+  if (n) document.body.dataset.fuente = String(n); else delete document.body.dataset.fuente;
+  const menos = document.getElementById('fuente-menos'), mas = document.getElementById('fuente-mas');
+  if (menos) menos.disabled = n <= -2;
+  if (mas) mas.disabled = n >= 2;
+  if (guardar) { try { localStorage.setItem(FUENTE, String(n)); } catch (e) {} }
+}
+const nivelFuente = () => +(document.body.dataset.fuente || 0);
+document.getElementById('fuente-menos')?.addEventListener('click', () => setFuente(nivelFuente() - 1, true));
+document.getElementById('fuente-mas')?.addEventListener('click', () => setFuente(nivelFuente() + 1, true));
+setFuente(nivelFuente(), false);
 init();
 </script>
 </body>
